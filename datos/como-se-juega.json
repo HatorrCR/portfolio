@@ -6741,10 +6741,22 @@
     "tema": "Dificultad y equilibrio",
     "formato": "Estudio",
     "idioma": "Inglés",
-    "resumen": "Hunicke describe Hamlet, un sistema de ajuste dinámico para juegos de disparos. El proyecto explora cómo modificar recursos y condiciones durante la partida.",
-    "referencia": "AI for Dynamic Difficulty Adjustment in Games",
+    "resumen": "Un prototipo sobre Half-Life anticipa cuándo un jugador se está quedando sin margen para sobrevivir y ajusta la economía de recursos durante la partida.",
+    "referencia": "Robin Hunicke y Vernell Chapman. AI for Dynamic Difficulty Adjustment in Games.",
     "fuente": "https://users.cs.northwestern.edu/~hunicke/pubs/Hamlet.pdf",
-    "cuerpo": "Hunicke describe Hamlet, un sistema de ajuste dinámico para juegos de disparos. El proyecto explora cómo modificar recursos y condiciones durante la partida.\n\n## Aplicación al diseño\n\nDefine qué señal activaría el ajuste y registra si el jugador puede atribuir el cambio a sus decisiones."
+    "cuerpo": "## Resumen\n\nEl artículo describe Hamlet, un conjunto de bibliotecas integradas en el motor de Half-Life. Los autores modelan el juego de disparos como una economía. El escenario ofrece recursos, como munición o salud, y los encuentros generan demanda. El sistema observa estadísticas de la partida, estima el estado futuro del jugador e interviene si predice una situación desfavorable que todavía puede evitar.\n\nLa implementación distingue entre decidir cuándo actuar y elegir qué cambio hacer. El historial permite detectar una cadena de dificultades que una muerte aislada explicaría mal. El trabajo presenta la arquitectura y su razonamiento. Para saber si una intervención mejora la experiencia haría falta comparar sesiones con y sin ese ajuste, incluida la percepción de justicia.\n\n## Qué probar en un proyecto\n\nPrueba una política que añada una pequeña reserva de salud antes del siguiente encuentro tras varios intentos fallidos. Registra cuándo actúa, cuánto reduce las repeticiones y si el jugador sigue atribuyendo el éxito a sus decisiones.",
+    "puntosClave": [
+      "La escasez se puede ajustar desde la oferta de recursos o desde lo que exige el encuentro.",
+      "El sistema estima una trayectoria a partir del historial de juego.",
+      "La intervención es una decisión de diseño que merece una prueba con jugadores."
+    ],
+    "juegos": [
+      {
+        "nombre": "Half-Life",
+        "observacion": "Su motor sirve de base para implementar Hamlet."
+      }
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "academico-polymorph",
@@ -6752,10 +6764,22 @@
     "tema": "Dificultad y equilibrio",
     "formato": "Estudio",
     "idioma": "Inglés",
-    "resumen": "El modelo combina generación de niveles y estimación del desempeño para producir tramos de plataformas adaptados.",
-    "referencia": "Polymorph: A Model for Dynamic Level Generation",
+    "resumen": "Un plataformas 2D genera el siguiente tramo al vuelo con un modelo entrenado a partir de valoraciones de dificultad de jugadores.",
+    "referencia": "Martin Jennings-Teats, Gillian Smith y Noah Wardrip-Fruin (2010). Polymorph: A Model for Dynamic Level Generation. AIIDE.",
     "fuente": "https://cdn.aaai.org/ojs/12417/12417-52-15945-1-2-20201228.pdf",
-    "cuerpo": "El modelo combina generación de niveles y estimación del desempeño para producir tramos de plataformas adaptados.\n\n## Aplicación al diseño\n\nPrueba a variar la dificultad de un tramo y registra qué habilidad concreta exige antes de usar el rendimiento como criterio de adaptación."
+    "cuerpo": "## Resumen\n\nEl equipo pidió a más de 200 personas que jugaran y valoraran tramos generados. A partir de esas valoraciones entrenó un modelo para estimar la dificultad de cada tramo según los elementos que combina. La unidad de análisis es la configuración completa: un desnivel, un hueco y un enemigo cercano pueden interactuar aunque cada pieza sea manejable por separado.\n\nDurante la partida, el generador propone varios tramos y el modelo estima su dificultad. Polymorph añade uno según la curva de reto y señales como las muertes recientes. La recogida de monedas pesa menos. Las valoraciones sirvieron para entrenar el modelo de los tramos. Medir si el nivel adaptativo reduce aburrimiento o frustración exigiría evaluar la experiencia completa.\n\n## Qué probar en un proyecto\n\nConstruye varias versiones de un tramo con el mismo salto y cambia solo la posición de la amenaza siguiente. Recoge valoraciones tras jugarlo y contrástalas con el lugar de cada caída. Luego comprueba si esas señales permiten escoger un tramo siguiente adecuado.",
+    "puntosClave": [
+      "El reto depende de cómo se combinan los obstáculos.",
+      "El generador crea candidatos y el modelo estima su dificultad.",
+      "Las muertes pueden orientar el siguiente tramo, aunque también reflejen exploración."
+    ],
+    "juegos": [
+      {
+        "nombre": "Polymorph",
+        "observacion": "Prototipo de plataformas 2D que implementa la generación adaptativa."
+      }
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "academico-gameflow",
@@ -6763,10 +6787,26 @@
     "tema": "Dificultad y equilibrio",
     "formato": "Estudio",
     "idioma": "Inglés",
-    "resumen": "Sweetser y Wyeth proponen un modelo de evaluación con criterios como objetivos claros, control, reto y retroalimentación.",
-    "referencia": "GameFlow: A Model for Evaluating Player Enjoyment in Games",
+    "resumen": "Una rúbrica para describir qué facilita o dificulta el disfrute, aplicada a dos juegos de estrategia en tiempo real.",
+    "referencia": "Penelope Sweetser y Peta Wyeth (2005). GameFlow: A Model for Evaluating Player Enjoyment in Games. ACM Computers in Entertainment.",
     "fuente": "https://doi.org/10.1145/1077246.1077253",
-    "cuerpo": "Sweetser y Wyeth proponen un modelo de evaluación con criterios como objetivos claros, control, reto y retroalimentación.\n\n## Aplicación al diseño\n\nUsa un criterio por observación y registra qué conducta lo respalda. El modelo no equivale a una medición directa del disfrute."
+    "cuerpo": "## Resumen\n\nGameFlow reúne criterios de revisión en ocho dimensiones: concentración, reto, habilidad, control, claridad de metas, retroalimentación, inmersión e interacción social. Cada dimensión se traduce en preguntas concretas. Para revisar el control puedes comprobar si las órdenes producen el resultado esperado. Para revisar las metas puedes observar si la misión permite identificar el objetivo inmediato.\n\nLas autoras aplicaron la rúbrica mediante revisión experta a dos juegos de estrategia en tiempo real con valoraciones previas dispares. Los criterios permitieron describir diferencias y localizar decisiones de diseño detrás de la comparación. El alcance es una evaluación inicial de dos juegos del mismo género. La experiencia de quien juega requiere observación o medidas recogidas directamente en la prueba.\n\n## Qué probar en un proyecto\n\nAl revisar una misión, documenta un episodio por criterio. Si el objetivo resulta confuso, anota qué información estaba a la vista antes de que el jugador actuara y qué terminó haciendo. Contrasta el diagnóstico con una prueba de la misma misión.",
+    "puntosClave": [
+      "La rúbrica ayuda a documentar observaciones concretas.",
+      "Control, objetivos y retroalimentación describen problemas distintos.",
+      "La revisión experta puede orientar qué medir en una prueba con jugadores."
+    ],
+    "juegos": [
+      {
+        "nombre": "Warcraft III",
+        "observacion": "Juego de estrategia en tiempo real con la valoración previa alta, revisado con la rúbrica."
+      },
+      {
+        "nombre": "Lords of EverQuest",
+        "observacion": "Segundo juego revisado, con la valoración previa más baja."
+      }
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "academico-rethink-dda",
@@ -7090,10 +7130,22 @@
     "tema": "Tutoriales y aprendizaje",
     "formato": "Estudio",
     "idioma": "Inglés",
-    "resumen": "El estudio presenta una estrategia de métodos mixtos para evaluar y mejorar cómo se diseñan retos de aprendizaje.",
-    "referencia": "A Mixed Method Approach for Evaluating and Improving the Design of Learning in Puzzle Games",
+    "resumen": "Un estudio de Portal combina registros de partida y experiencia del jugador para detectar en qué cámara se atasca el aprendizaje de una regla.",
+    "referencia": "Monica Scozzi, Ioanna Iacovides y Conor Linehan (2017). A Mixed Method Approach for Evaluating and Improving the Design of Learning in Puzzle Games. CHI PLAY. DOI 10.1145/3116595.3116628.",
     "fuente": "https://eprints.whiterose.ac.uk/id/eprint/130552/1/Learning_in_games_evaluation.pdf",
-    "cuerpo": "El estudio presenta una estrategia de métodos mixtos para evaluar y mejorar cómo se diseñan retos de aprendizaje.\n\n## Aplicación al diseño\n\nCombina un registro del recorrido por los niveles con una entrevista breve sobre la regla que interpretó el jugador."
+    "cuerpo": "## Resumen\n\nEl equipo estudió a 14 personas con distintos grados de experiencia en videojuegos. Comparó las soluciones óptimas previstas para los puzles con la actuación observada y añadió evidencia sobre lo que los participantes entendían o creían estar intentando. El cruce permite localizar dónde se desvía una partida y formular una explicación sobre la regla, pista o habilidad que la persona todavía está intentando aprender.\n\nEl artículo describe señales luminosas que debían orientar el disparo y que algunos jugadores podían pasar por alto. Una ruta larga, por sí sola, podría indicar exploración. Al revisar la conducta y el contexto de la cámara, el equipo pudo proponer un cambio concreto en la visibilidad de la pista. Con 14 participantes y un solo juego, el valor principal está en el método de diagnóstico.\n\n## Qué probar en un proyecto\n\nAntes del playtest, dibuja la solución y anota qué debe saber la persona en cada paso. Registra los primeros intentos y pregunta al terminar qué esperaba que ocurriera. Si varias personas prueban la misma alternativa, comprueba si una señal del entorno está reforzando esa interpretación.",
+    "puntosClave": [
+      "La solución óptima sirve como referencia para detectar desvíos.",
+      "La observación ayuda a distinguir exploración, problemas de ejecución y malentendidos.",
+      "La visibilidad de una pista se puede probar como variable de diseño."
+    ],
+    "juegos": [
+      {
+        "nombre": "Portal",
+        "observacion": "Caso central donde se aplica el procedimiento a la secuencia de puzles."
+      }
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "academico-problem-solving-stealth",
@@ -7198,10 +7250,22 @@
     "tema": "Música y sonido",
     "formato": "Estudio",
     "idioma": "Inglés",
-    "resumen": "El trabajo examina sonidos ambientales y de personaje como componentes diferenciados de la experiencia de juego.",
-    "referencia": "Exploring the Impact of Ambient and Character Sounds on Player Experience in Video Games",
+    "resumen": "Dos experimentos en League of Legends examinan qué cambia al activar el sonido del personaje o del entorno durante una tarea de precisión o de exploración.",
+    "referencia": "Luise Haehn, Sabine J. Schlittmeier y Christian Böffel (2024). Exploring the Impact of Ambient and Character Sounds on Player Experience in Video Games. Applied Sciences, 14(2), 583.",
     "fuente": "https://www.mdpi.com/2076-3417/14/2/583",
-    "cuerpo": "El trabajo examina sonidos ambientales y de personaje como componentes diferenciados de la experiencia de juego.\n\n## Aplicación al diseño\n\nSilencia cada capa por separado y pide que indiquen qué situación o acción se volvió más difícil de interpretar."
+    "cuerpo": "## Resumen\n\nEn cada experimento participaron 32 personas. Todas controlaban a Lux en el modo de entrenamiento y probaban distintas combinaciones de sonido del personaje y del entorno. El primer grupo se mantuvo en el carril central y buscó dar el golpe final al mayor número posible de súbditos. El segundo exploró el mapa libremente y respondió a los cuestionarios sin una medida de rendimiento.\n\nEn la tarea de precisión el estudio no detectó efectos significativos de las capas manipuladas. Durante la exploración, el sonido del personaje sí tuvo efectos significativos en la inmersión, la identificación con el avatar y la diversión. Los resultados provienen de sesiones individuales, sin la comunicación y los estímulos de una partida multijugador habitual. Los experimentos también cambiaron parte del procedimiento, de modo que la diferencia entre tareas orienta nuevas pruebas.\n\n## Qué probar en un proyecto\n\nPrueba por separado el sonido de movimiento y acciones y el fondo ambiental. Mantén el volumen y las reglas de la prueba y compara lo que la gente entiende del personaje durante un reto de precisión y durante un recorrido libre.",
+    "puntosClave": [
+      "El sonido del entorno y el del personaje fueron variables independientes.",
+      "El efecto observado apareció en los sonidos del personaje durante la exploración.",
+      "El modo de entrenamiento limita la generalización al juego competitivo."
+    ],
+    "juegos": [
+      {
+        "nombre": "League of Legends",
+        "observacion": "Los dos experimentos usaron a Lux en la Grieta del Invocador, en modo de entrenamiento."
+      }
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "academico-echoes-audio",

@@ -3393,7 +3393,6 @@ async function loadCatalog() {
       creatorList.append(item);
     }
     creatorShelf.append(creatorTitle, creatorList);
-    sections.append(creatorShelf);
     const collections = [
       ['Estudios', ['Estudio']],
       ['Charlas', ['Charla', 'Conferencia']],
@@ -3416,6 +3415,14 @@ async function loadCatalog() {
       shelfCards.set(book, formats);
       sections.append(book);
     }
+    sections.append(creatorShelf);
+    function placeCreatorList() {
+      if (!creatorShelf.open) return;
+      const available = document.documentElement.clientWidth - creatorShelf.getBoundingClientRect().right;
+      creatorShelf.classList.toggle('creativos-sin-espacio-lateral', available < creatorList.offsetWidth + 12);
+    }
+    creatorShelf.addEventListener('toggle', placeCreatorList);
+    window.addEventListener('resize', placeCreatorList);
     languageFilter.addEventListener('change', refresh);
     clear.addEventListener('click', () => {
       activeCollection = null;

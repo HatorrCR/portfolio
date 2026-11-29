@@ -22,13 +22,32 @@
     "formato": "Estudio",
     "resumen": "¿Sirve el mismo tutorial para un juego sencillo y para uno más complicado? Erik Andersen y su equipo probaron ocho diseños en tres juegos.",
     "fuente": "https://grail.cs.washington.edu/projects/game-abtesting/chi2012/",
-    "cuerpo": "En CHI 2012, Erik Andersen y sus colaboradores compararon ocho diseños de tutorial en tres juegos de distinta complejidad. El estudio reunió datos de más de 45.000 jugadores y examinó su relación con la participación y la retención.\n\nLos autores observaron que la utilidad de los tutoriales dependía de la complejidad del juego. El estudio ofrece un motivo para probar el tutorial en su contexto. Si tu objetivo es que la gente aprenda una regla y pueda aplicarla después, mide también esa transferencia: continuar jugando y entender cómo funciona la mecánica son resultados distintos.\n\nEn un prototipo, prueba primero la mecánica que más dudas provoca. Compara dos versiones cambiando una sola ayuda y observa qué hacen los jugadores cuando se enfrentan a la misma regla en una sala diferente.\n\n## Qué conviene medir\n\nTerminar el tutorial y aprender la regla son dos cosas distintas. Pide que se use la misma acción unos minutos después, esta vez sin el cartel. Si la gente completa la primera tarea pero se queda a medias en la segunda, quizá ha seguido instrucciones sin entender cuándo le sirve esa acción.",
+    "cuerpo": "## Qué estudia\n\nAndersen y sus colaboradores comparan ocho diseños de tutorial en tres juegos de distinta complejidad. Foldit mostró beneficios en participación con tutoriales. En Hello Worlds y Refraction, menos complejos dentro de la comparación, los cambios tuvieron un efecto pequeño sobre la participación. Los criterios de permanencia y avance del estudio no son una medida directa de si quien juega puede transferir una regla a una situación nueva.\n\n## Aplicación al diseño\n\nCompara ayuda contextual y ausencia de ayuda con la misma mecánica, y guarda un reto posterior sin instrucciones para comprobar qué se aprendió.\n\nTerminar el tutorial y aprender la regla son dos cosas distintas. Pide que se use la misma acción unos minutos después, esta vez sin el cartel. Si la gente completa la primera tarea pero se queda a medias en la segunda, quizá ha seguido instrucciones sin entender cuándo le sirve esa acción.",
     "idioma": "Inglés",
     "referencia": "Erik Andersen y colaboradores (2012). The Impact of Tutorials on Games of Varying Complexity. CHI 2012, 59–68.",
     "juegos": [
       {
-        "nombre": "Portal",
-        "observacion": "Mira cómo las primeras salas introducen una regla y te piden usarla enseguida."
+        "nombre": "Hello Worlds",
+        "observacion": "Caso que el texto utiliza en el análisis."
+      },
+      {
+        "nombre": "Refraction",
+        "observacion": "Caso que el texto utiliza en el análisis."
+      },
+      {
+        "nombre": "Foldit",
+        "observacion": "Caso que el texto utiliza en el análisis."
+      }
+    ],
+    "puntosClave": [
+      "La utilidad varió entre los tres juegos comparados.",
+      "La participación y el aprendizaje requieren medidas distintas."
+    ],
+    "juegosAnalizados": true,
+    "materiales": [
+      {
+        "nombre": "Texto completo de los autores",
+        "url": "https://grail.cs.washington.edu/wp-content/uploads/2015/08/andersen2012tio.pdf"
       }
     ]
   },
@@ -47,17 +66,13 @@
         "url": "https://experts.illinois.edu/en/publications/the-effects-of-juiciness-in-an-action-rpg/"
       }
     ],
-    "cuerpo": "## Método\n\nDominic Kao comparó cuatro versiones de un RPG de acción que variaban la cantidad de respuesta audiovisual: ninguna, media, alta y extrema. Participaron 3.018 personas.\n\n## Resultados y límites\n\nLas condiciones sin efectos y con efectos extremos obtuvieron resultados inferiores a las condiciones intermedias en tiempo de juego, experiencia, motivación y rendimiento. Los niveles son relativos al RPG del estudio. Sus resultados no fijan una intensidad óptima para otro género.\n\n## Qué probar en un proyecto\n\nMantén constantes el daño, la animación de ataque y el tiempo de recuperación. Cambia primero el volumen o el tamaño de un efecto. Pide a los jugadores que identifiquen qué golpe acertó con varias acciones simultáneas. Así puedes detectar cuándo se empieza a perder información.",
-    "juegos": [
-      {
-        "nombre": "Hades",
-        "observacion": "Fíjate en los destellos, el sonido y la pausa de impacto cuando aciertas varios golpes seguidos."
-      }
-    ],
+    "cuerpo": "## Qué estudia\n\nLas cuatro versiones comparadas tienen el mismo juego base y difieren en la cantidad de respuesta audiovisual. Entre las 3.018 personas de la muestra, las dos condiciones extremas obtuvieron resultados menos favorables que las intermedias en las medidas recogidas. El resultado describe la escala creada en ese RPG y depende de qué efectos se incluyeron y cómo se combinaron.\n\n## Aplicación al diseño\n\nFija enemigos, reglas y cámara, y toma una medida de ejecución y otra de experiencia. Cambia una capa cada vez si quieres identificar de dónde procede la diferencia percibida.\n\nMantén constantes el daño, la animación de ataque y el tiempo de recuperación. Cambia primero el volumen o el tamaño de un efecto. Pide a los jugadores que identifiquen qué golpe acertó con varias acciones simultáneas. Así puedes detectar cuándo se empieza a perder información.\n\n## Juegos mencionados\n\nLa descripción del estudio consultada no identifica un videojuego comercial como caso de análisis.",
+    "juegos": [],
     "puntosClave": [
-      "Se compararon cuatro intensidades de respuesta audiovisual en el mismo RPG de acción.",
-      "Las condiciones de intensidad nula y extrema rindieron peor que las intermedias en las medidas del estudio."
-    ]
+      "Las condiciones extremas rindieron peor que las intermedias en este experimento.",
+      "La intensidad se define dentro del prototipo evaluado."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "daltonismo-molina-medina",
@@ -128,11 +143,11 @@
         "url": "https://cdn.aaai.org/ojs/12379/12379-52-15907-1-2-20201228.pdf"
       }
     ],
-    "cuerpo": "## Qué presenta\n\nTanagra es un asistente para diseñar niveles de plataformas 2D. El diseñador modifica el nivel y el sistema responde con geometría que respeta un modelo de movimiento y restricciones entre tramos.\n\n## Cómo lo traduce a diseño\n\nUn salto sobre un hueco, una escalera o un foso se pueden expresar como patrones de geometría. Así, cambiar la capacidad de salto afecta a qué combinaciones de obstáculos tienen sentido.\n\n## Qué puedes sacar de aquí\n\nEs una demostración técnica. Que un tramo sea jugable según el modelo significa que se puede recorrer bajo sus supuestos. Queda por decidir qué tan fácil es leer el salto y qué ritmo tiene el nivel.\n\n## Pruébalo en tu juego\n\nDibuja dos huecos que el personaje pueda cruzar. Marca con claridad el despegue y la caída en uno de ellos y deja el otro más ambiguo. Observa en cuál se equivoca la gente y si falla al leer el espacio o al ejecutar el salto.\n\n## Qué puede comprobar el generador\n\nPara decidir si un hueco es viable, el asistente necesita una idea de cómo se mueve el personaje. Esa prueba puede detectar que dos plataformas están demasiado lejos. Saber si el salto apetece, si el borde se ve bien o si el reto encaja en ese momento exige jugar el tramo. Cambia el alcance del personaje y vuelve a mirar qué propuestas pasan el filtro.",
+    "cuerpo": "## Qué estudia\n\nLa demostración de Tanagra combina planificación reactiva y programación por restricciones. El diseñador modifica partes del plataformas y el sistema ajusta las secciones restantes para mantener la compatibilidad con su modelo de movimiento. La garantía depende de ese modelo y del conjunto de restricciones configuradas, por lo que resuelve un problema de validez geométrica dentro de esos supuestos.\n\n## Aplicación al diseño\n\nModifica la posición de una plataforma y registra qué tramos ajusta la herramienta y cuáles quedan fijos. Después prueba por separado si el recorrido que pasa todas las restricciones resulta claro y entretenido.\n\nPara decidir si un hueco es viable, el asistente necesita una idea de cómo se mueve el personaje. Esa prueba puede detectar que dos plataformas están demasiado lejos. Saber si el salto apetece, si el borde se ve bien o si el reto encaja en ese momento exige jugar el tramo. Cambia el alcance del personaje y vuelve a mirar qué propuestas pasan el filtro.",
     "juegos": [
       {
-        "nombre": "Super Mario Bros.",
-        "observacion": "Elige un foso y comprueba desde dónde puedes saltarlo con y sin carrera. Es la clase de restricción que modela Tanagra."
+        "nombre": "Tanagra",
+        "observacion": "Asistente y demostración experimental descritos en el artículo."
       }
     ],
     "esquemaBiblioteca": {
@@ -142,7 +157,12 @@
         "Tramo jugable"
       ],
       "pie": "Esquema propio. Las medidas del salto acotan qué huecos puede proponer el generador."
-    }
+    },
+    "puntosClave": [
+      "La edición humana y la generación se alternan.",
+      "Un trayecto viable sigue necesitando una evaluación de diseño."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "wave-quest-sonido",
@@ -236,13 +256,18 @@
         "url": "https://revistas.uma.es/index.php/trans/article/download/2966/5094"
       }
     ],
-    "cuerpo": "## Qué estudia\n\nMejías Climent compara el doblaje original en inglés y su localización al español peninsular. Parte de tres criterios del audiovisual: la sincronía con los labios, con los gestos y con la duración de la intervención.\n\n## Idea clave\n\nLa situación de juego cambia lo que exige el ajuste. Una conversación en primer plano permite apreciar la boca y los gestos. Una frase que suena mientras el jugador se mueve requiere considerar cuándo se activa y cuánto espacio tiene antes de que otra acción la interrumpa.\n\n## Qué puedes sacar de aquí\n\nEs un análisis exploratorio de un solo título. Sirve para identificar exigencias distintas entre situaciones de juego. La prioridad de cada tipo de ajuste depende de la cámara, la animación y el sistema de diálogos.\n\n## Cómo llevarlo a la práctica\n\nCompara una cinemática con una conversación durante la exploración. En ambas versiones apunta qué ves, cuándo empieza y acaba la voz y qué puede hacer el jugador mientras suena.\n\n## Qué sincronía importa en cada toma\n\nSepara lo que se ve de lo que se oye. En un primer plano merece la pena mirar los cierres de boca y el gesto que acompaña la frase. Si el jugador puede girar la cámara y alejarse, escucha si la réplica termina antes de la respuesta y si el ritmo conserva el sentido del intercambio. La revisión cambia según cómo se presenta la escena.",
+    "cuerpo": "## Qué estudia\n\nEl contraste se hace entre el inglés original y el doblaje al español peninsular. El análisis permite distinguir qué restricciones proceden del movimiento de los labios, cuáles de los gestos visibles y cuáles del tiempo que dura la intervención. Una misma frase puede presentarse durante el juego o dentro de una secuencia que fija la cámara.\n\n## Aplicación al diseño\n\nCompáralas manteniendo constante la traducción y registra en cuál se perciben los desajustes. Así puedes decidir qué tipo de sincronía merece prioridad en cada escena.\n\nSepara lo que se ve de lo que se oye. En un primer plano merece la pena mirar los cierres de boca y el gesto que acompaña la frase. Si el jugador puede girar la cámara y alejarse, escucha si la réplica termina antes de la respuesta y si el ritmo conserva el sentido del intercambio. La revisión cambia según cómo se presenta la escena.",
     "juegos": [
       {
         "nombre": "Assassin’s Creed Syndicate",
-        "observacion": "Compara una cinemática con una conversación durante el desplazamiento. ¿Cuánto te fijas en los labios en cada caso?"
+        "observacion": "Caso que el texto utiliza en el análisis."
       }
-    ]
+    ],
+    "puntosClave": [
+      "El encuadre determina qué desajustes se perciben.",
+      "El tiempo de la intervención también limita el ajuste."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "videojuego-memoria-venegas",
@@ -259,21 +284,26 @@
         "url": "https://e-revistas.uc3m.es/index.php/REVHISTO/es/article/view/5834"
       }
     ],
-    "cuerpo": "## Qué estudia\n\nVenegas propone estudiar el videojuego histórico como una forma de memoria. Combina observación de juegos con teoría sobre la memoria y compara Call of Duty WWII, 1979 Revolution: Black Friday y Path Out.\n\n## Idea clave\n\nLa distinción ayuda a preguntar quién mira el pasado, qué imágenes y episodios se privilegian y qué acciones están al alcance del jugador. En estos casos, una campaña bélica, una revolución y una huida ofrecen puntos de vista muy distintos sobre la historia.\n\n## Qué puedes sacar de aquí\n\nEl análisis interpreta representaciones. Para conocer qué recuerda el público tras jugar, haría falta estudiar su recepción.\n\n## Cómo llevarlo a la práctica\n\nToma una misma secuencia de dos juegos históricos y registra el punto de vista, la acción que se repite y el detalle histórico que queda fuera. Esa comparación dice más que una lista de aciertos y errores de ambientación.\n\n## Compara lo que cada juego deja ver\n\nApunta quién protagoniza el relato, qué lugares puedes visitar y qué acciones se repiten. Dos juegos pueden aludir a un mismo conflicto y dejar recuerdos muy distintos. En uno quizá recuerdes una batalla; en otro, a quien tuvo que huir. La comparación funciona mejor si dejas claro de qué escena sacas cada lectura.",
+    "cuerpo": "## Qué estudia\n\nEl estudio propone analizar el videojuego histórico como memoria y compara tres casos. En cada uno conviene atender a qué parte del pasado se vuelve visible, desde qué punto de vista se recorre y qué acciones puede realizar quien juega. La comparación sostiene una interpretación sobre cómo se construye el recuerdo en el medio.\n\n## Aplicación al diseño\n\nEn una escena histórica, anota qué información comunica una imagen, cuál se introduce mediante una acción y cuál queda fuera del recorrido. Contrasta el resultado con la selección de acontecimientos que hace cada juego.\n\nApunta quién protagoniza el relato, qué lugares puedes visitar y qué acciones se repiten. Dos juegos pueden aludir a un mismo conflicto y dejar recuerdos muy distintos. En uno quizá recuerdes una batalla; en otro, a quien tuvo que huir. La comparación funciona mejor si dejas claro de qué escena sacas cada lectura.",
     "juegos": [
       {
         "nombre": "Call of Duty: WWII",
-        "observacion": "Fíjate en qué batallas ocupan el primer plano y a quién sigues durante ellas."
+        "observacion": "Caso que el texto utiliza en el análisis."
       },
       {
         "nombre": "1979 Revolution: Black Friday",
-        "observacion": "Observa qué papel tienen la fotografía y el testimonio al presentar los hechos."
+        "observacion": "Caso que el texto utiliza en el análisis."
       },
       {
         "nombre": "Path Out",
-        "observacion": "Compara cómo cambia el relato histórico cuando el viaje se cuenta desde una experiencia personal."
+        "observacion": "Caso que el texto utiliza en el análisis."
       }
-    ]
+    ],
+    "puntosClave": [
+      "El punto de vista selecciona qué se recuerda.",
+      "Las acciones disponibles forman parte de esa selección."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "ludomusicologia-fernandez-cortes",
@@ -313,13 +343,18 @@
         "url": "https://www.revistaeic.eu/index.php/raeic/article/view/721"
       }
     ],
-    "cuerpo": "## Qué estudia\n\nEl estudio se basa en 14 entrevistas en profundidad a jugadores de alto nivel del circuito nacional de Super Smash Bros. Ultimate. Examina cómo construyen su identidad competitiva y consiguen reconocimiento.\n\n## Idea clave\n\nLos autores vinculan la identidad competitiva a una afición previa. El main, el personaje con el que compite habitualmente cada persona, también se convierte en una forma de expresar su estilo ante la comunidad.\n\n## Qué puedes sacar de aquí\n\nLa muestra describe la perspectiva de jugadores de alto nivel en un circuito concreto. Para saber cómo vive la pertenencia quien acaba de llegar, habría que incorporar su punto de vista.\n\n## Cómo llevarlo a la práctica\n\nAl analizar un torneo, compara lo que dicen las clasificaciones con lo que los jugadores cuentan sobre su personaje, su forma de competir y lo que valoran en otras personas.\n\n## Qué te cuentan las entrevistas\n\nUna clasificación te dice quién quedó por delante. Una entrevista puede contarte qué consideran un logro los jugadores y cuándo empiezan a sentirse parte de la escena. Lee estos testimonios como una mirada al circuito descrito en el estudio, con atención a qué experiencias se repiten y cuáles dependen de cada trayectoria.",
+    "cuerpo": "## Qué estudia\n\nLas catorce entrevistas se centran en participantes de alto nivel del circuito español. El análisis aborda cómo definen el mérito, cómo consiguen reconocimiento y qué papel cumple su personaje habitual en la presentación de su estilo de juego.\n\n## Aplicación al diseño\n\nSi estudias otra comunidad, contrasta entrevistas y observación de torneos. Registra qué cuenta como destreza para los propios jugadores y qué reconoce el formato de competición.\n\nUna clasificación te dice quién quedó por delante. Una entrevista puede contarte qué consideran un logro los jugadores y cuándo empiezan a sentirse parte de la escena. Lee estos testimonios como una mirada al circuito descrito en el estudio, con atención a qué experiencias se repiten y cuáles dependen de cada trayectoria.",
     "juegos": [
       {
         "nombre": "Super Smash Bros. Ultimate",
-        "observacion": "El estudio toma su circuito español como caso. Fíjate en cómo se habla del personaje principal de cada jugador y de los resultados de torneo."
+        "observacion": "Caso que el texto utiliza en el análisis."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La muestra permite describir un circuito específico.",
+      "La legitimidad competitiva también tiene una dimensión comunitaria."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "idiomas-esports-postigo",
@@ -359,13 +394,13 @@
         "url": "https://ojs.revistacontribuciones.com/ojs/index.php/clcs/article/view/20674"
       }
     ],
-    "cuerpo": "## Qué estudia\n\nEl artículo estudia la evolución del desarrollo de videojuegos en España entre 2016 y 2024. Revisa indicadores del sector y organiza su diagnóstico mediante un análisis de debilidades, amenazas, fortalezas y oportunidades.\n\n## Idea clave\n\nContar estudios, puestos de trabajo y euros facturados responde a preguntas diferentes. También importa dónde se concentra esa actividad y qué capacidades tienen los equipos para innovar o vender fuera.\n\n## Qué puedes sacar de aquí\n\nEl trabajo describe tendencias y propone un diagnóstico. Cada serie debe leerse con la definición y el período de su fuente. La evolución agregada tampoco describe por sí sola la situación de un estudio pequeño.\n\n## Cómo llevarlo a la práctica\n\nAl preparar una pieza sobre la industria, separa las cifras de producción de las ventas del mercado español. Junto a cada cifra añade el año, quién la publica y qué cuenta exactamente.\n\n## Lee cada cifra con su pregunta\n\nMás estudios registrados y más euros facturados apuntan a cosas distintas. Antes de comparar dos años, mira si se contó el mismo tipo de empresa y si las cifras cubren el mismo periodo. Para una lectura local comprueba además si el reparto por territorio se mueve igual que el total.",
-    "juegos": [
-      {
-        "nombre": "Blasphemous",
-        "observacion": "Úsalo para ubicar un caso de producción española en ese periodo. El artículo estudia el sector y sus indicadores."
-      }
-    ]
+    "cuerpo": "## Qué estudia\n\nEl estudio organiza los datos del desarrollo en España entre 2016 y 2024 y los interpreta mediante un DAFO. Conviene distinguir la evolución de los indicadores del diagnóstico sobre capacidades y vulnerabilidades. Facturación, empleo y número de estudios miden aspectos diferentes. Para examinar su distribución territorial hay que conservar el criterio con el que se agrupan los datos.\n\n## Aplicación al diseño\n\nSi utilizas sus cifras para planificar un proyecto, anota el año y la unidad antes de compararlas con otro informe. Una variación de facturación no basta para deducir cómo cambia el tamaño típico de un equipo.\n\nMás estudios registrados y más euros facturados apuntan a cosas distintas. Antes de comparar dos años, mira si se contó el mismo tipo de empresa y si las cifras cubren el mismo periodo. Para una lectura local comprueba además si el reparto por territorio se mueve igual que el total.\n\n## Juegos mencionados\n\nLa descripción del estudio consultada no identifica un videojuego comercial como caso de análisis.",
+    "juegos": [],
+    "puntosClave": [
+      "Los indicadores tienen unidades y alcances distintos.",
+      "El DAFO interpreta tendencias y no prueba causas."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "loot-boxes-sanmartin",
@@ -405,13 +440,13 @@
         "url": "https://dehesa.unex.es/bitstream/10662/16900/1/1695-288X_22_1_155.pdf"
       }
     ],
-    "cuerpo": "## Qué estudia\n\nLos autores describen la creación de un videojuego educativo en un aula multinivel de un colegio rural de Málaga. Estudian las experiencias del alumnado y las posibilidades y dificultades del proyecto.\n\n## Idea clave\n\nEl interés está en el proceso de creación. Diseñar y programar permite observar cómo el grupo convierte una idea en reglas, reparte tareas y revisa decisiones cuando el juego empieza a funcionar.\n\n## Qué puedes sacar de aquí\n\nLa investigación describe una experiencia escolar situada. Sirve para entender lo que ocurrió en el aula y formular preguntas para otros proyectos. Su diseño no permite cuantificar un efecto general sobre el rendimiento escolar.\n\n## Cómo llevarlo a la práctica\n\nEn un taller, pide a cada equipo que anote una regla que cambió después de probar el juego y por qué. Esa decisión cuenta algo del aprendizaje que una demo final puede dejar oculto.\n\n## Mira qué aprende el grupo mientras lo hace\n\nPide que un alumno explique una regla y que otro la implemente. Si terminan discutiendo cuándo cuenta como victoria, ya tienes una muestra del aprendizaje que el producto final por sí solo no muestra. Recoge esas decisiones, además de comprobar que el juego funciona.",
-    "juegos": [
-      {
-        "nombre": "Game Builder Garage",
-        "observacion": "Como comparación, prueba a repartir entre dos personas el diseño y la programación de un juego sencillo y observa qué decisiones deben explicarse mutuamente."
-      }
-    ]
+    "cuerpo": "## Qué estudia\n\nGonzález-Alba y Cortés-González describen un caso de creación de un videojuego en un aula multinivel rural de Primaria. El alcance es cualitativo y se centra en la experiencia de diseño y programación dentro de ese contexto. Así se puede discutir qué oportunidades y dificultades aparecen durante el desarrollo de la actividad.\n\n## Aplicación al diseño\n\nDocumenta cómo se reparten las tareas y qué reglas cambia el alumnado al ver el prototipo. Si el objetivo incluye medir una destreza curricular, prepara por separado una tarea que permita observarla antes y después.\n\nPide que un alumno explique una regla y que otro la implemente. Si terminan discutiendo cuándo cuenta como victoria, ya tienes una muestra del aprendizaje que el producto final por sí solo no muestra. Recoge esas decisiones, además de comprobar que el juego funciona.\n\n## Juegos mencionados\n\nLa descripción del estudio consultada no identifica un videojuego comercial como caso de análisis.",
+    "juegos": [],
+    "puntosClave": [
+      "La actividad estudiada incluye construir el juego.",
+      "El caso documenta un proceso dentro de un aula concreta."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "salto-2d-guia",
@@ -8274,7 +8309,13 @@
     "resumen": "Vinson reúne pautas de diseño de referencias para apoyar la navegación en entornos virtuales.",
     "referencia": "Design guidelines for landmarks to support navigation in virtual environments",
     "fuente": "https://doi.org/10.1145/302979.303062",
-    "cuerpo": "Vinson reúne pautas de diseño de referencias para apoyar la navegación en entornos virtuales.\n\n## Aplicación al diseño\n\nDesde cada entrada de un cruce, comprueba qué hito es visible y si distingue ese punto de otros cruces."
+    "cuerpo": "## Qué estudia\n\nVinson reúne principios de diseño y colocación de hitos para ayudar a navegar por entornos virtuales extensos. El trabajo considera para qué sirve que un lugar destaque y que una referencia pueda verse desde una parte útil de la ruta. Un objeto fácil de reconocer tiene más valor cuando permite orientar una decisión o recordar dónde se encuentra un cruce.\n\n## Aplicación al diseño\n\nPrueba que una persona reconozca un cruce al volver desde un acceso distinto. Distingue visibilidad, reconocimiento y uso para elegir una dirección, y conserva una versión con el mismo recorrido sin el hito.\n\nDesde cada entrada de un cruce, comprueba qué hito es visible y si distingue ese punto de otros cruces.\n\n## Juegos mencionados\n\nEl recurso propone un marco general sin usar un videojuego como caso de estudio.",
+    "puntosClave": [
+      "La colocación condiciona la utilidad del hito.",
+      "Reconocer una referencia y servirse de ella son resultados diferentes."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-ruddle-route",
@@ -8285,11 +8326,13 @@
     "resumen": "Experimentos sobre aprendizaje de rutas y la contribución de los hitos locales y globales.",
     "referencia": "Ruddle, Volkova, Mohler y Bülthoff (2011). The effect of landmark and body-based sensory information on route knowledge. Memory & Cognition, 39, 686–699.",
     "fuente": "https://doi.org/10.3758/s13421-010-0054-z",
-    "cuerpo": "## Resumen y método\n\nLos participantes hicieron cuatro recorridos de ida y vuelta, con guía en la primera ida y aviso cuando se equivocaban. El primer experimento usó entornos 3D en un monitor y comparó señales locales, globales, ambas o ninguna señal suplementaria.\n\n## Resultado clave\n\nLos hitos locales redujeron errores en esa configuración. Los globales no mostraron la misma reducción. Un signo asociado a un punto de decisión y una referencia visible a distancia ofrecen pistas distintas.\n\n## Qué probar en un proyecto\n\nCompara el mismo recorrido con un objeto junto al cruce y con una torre distante. Registra los giros erróneos durante el aprendizaje y la elección al volver sin guía. El resultado publicado corresponde a viajes repetidos, con corrección de errores, en un entorno controlado.",
+    "cuerpo": "## Qué estudia\n\nEn dos experimentos, los participantes recorrieron una ruta de ida y vuelta cuatro veces. Recibieron guía en la primera ida y correcciones cuando se equivocaron. El diseño compara el papel de referencias locales y globales y el de las señales corporales del movimiento. Una referencia que ayuda a reconocer un cruce puede cumplir una función diferente de otra que permite orientarse a distancia.\n\n## Aplicación al diseño\n\nPrueba por separado señalar el destino desde un punto conocido y recordar qué dirección tomar en un cruce. Registra si cambian ambos resultados al quitar una señal del entorno.\n\nCompara el mismo recorrido con un objeto junto al cruce y con una torre distante. Registra los giros erróneos durante el aprendizaje y la elección al volver sin guía. El resultado publicado corresponde a viajes repetidos, con corrección de errores, en un entorno controlado.\n\n## Juegos mencionados\n\nLa descripción del estudio consultada no identifica un videojuego comercial como caso de análisis.",
     "puntosClave": [
-      "El primer experimento comparó cuatro configuraciones de referencias espaciales.",
-      "Los hitos locales redujeron errores de recorrido en las condiciones estudiadas."
-    ]
+      "El recorrido guiado y el recuerdo posterior son fases distintas.",
+      "Las referencias cercanas y lejanas informan decisiones diferentes."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-marples-cues",
@@ -8322,7 +8365,36 @@
     "resumen": "El análisis compara la secuencia de retos y el ritmo de aprendizaje en cuatro juegos de puzles.",
     "referencia": "Learning curves: analysing pace and challenge in four successful puzzle games",
     "fuente": "https://cora.ucc.ie/handle/10468/3461",
-    "cuerpo": "El análisis compara la secuencia de retos y el ritmo de aprendizaje en cuatro juegos de puzles.\n\n## Aplicación al diseño\n\nMarca en tu secuencia cuándo introduces una regla, cuándo la practicas y cuándo la combinas con otra."
+    "cuerpo": "## Qué estudia\n\nEl equipo analizó vídeos de recorridos completos de cuatro juegos con métricas inspiradas en la psicología de la resolución de problemas. Encontró que las habilidades principales tendían a introducirse por separado en retos sencillos y después se practicaban y combinaban con otras. Los problemas crecían en complejidad antes de la introducción de una nueva habilidad.\n\n## Aplicación al diseño\n\nHaz una tabla por nivel con la habilidad nueva, qué otras requiere y cuándo aparece la primera combinación. Contrasta ese mapa con un playtest si quieres comprobar que alguien aprendió el principio y puede usarlo en otro problema.\n\nMarca en tu secuencia cuándo introduces una regla, cuándo la practicas y cuándo la combinas con otra.",
+    "puntosClave": [
+      "El análisis compara secuencias de retos publicadas.",
+      "La práctica y la combinación preceden al aumento de complejidad."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Portal",
+        "observacion": "Caso que el texto utiliza en el análisis."
+      },
+      {
+        "nombre": "Portal 2",
+        "observacion": "El análisis se centra en su campaña cooperativa."
+      },
+      {
+        "nombre": "Braid",
+        "observacion": "Caso que el texto utiliza en el análisis."
+      },
+      {
+        "nombre": "Lemmings",
+        "observacion": "Caso que el texto utiliza en el análisis."
+      }
+    ],
+    "materiales": [
+      {
+        "nombre": "Versión de autor en el repositorio de University College Cork",
+        "url": "https://cora.ucc.ie/handle/10468/3461"
+      }
+    ]
   },
   {
     "id": "academico-spatial-orientation",
@@ -8344,7 +8416,18 @@
     "resumen": "Wardrip-Fruin y colaboradores proponen entender la agencia a partir de la relación entre lo que la persona quiere hacer y las posibilidades del sistema.",
     "referencia": "Agency Reconsidered",
     "fuente": "https://dl.digra.org/index.php/dl/article/view/369",
-    "cuerpo": "Wardrip-Fruin y colaboradores proponen entender la agencia a partir de la relación entre lo que la persona quiere hacer y las posibilidades del sistema.\n\n## Aplicación al diseño\n\nCompara qué acción espera poder hacer la persona con lo que acepta el juego y con la consecuencia que percibe."
+    "cuerpo": "## Qué estudia\n\nWardrip-Fruin, Mateas, Dow y Sali proponen entender la agencia como una relación entre las acciones que la persona desea emprender y las que el modelo del juego puede sostener. Analizan problemas como la interfaz de texto de Façade, que invita a expresarse con amplitud mientras la simulación solo reconoce una parte de lo que una persona puede decir.\n\n## Aplicación al diseño\n\nPresenta una situación de diálogo y pide que cada participante indique qué espera poder hacer. Compara esa expectativa con las respuestas disponibles y registra dónde el juego parece comprometerse a reconocer una acción que su modelo no representa.\n\nCompara qué acción espera poder hacer la persona con lo que acepta el juego y con la consecuencia que percibe.",
+    "puntosClave": [
+      "Las acciones deseadas dependen de cómo se presenta la situación.",
+      "La interfaz puede prometer un rango más amplio que el modelo."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Façade",
+        "observacion": "Caso que el texto utiliza en el análisis."
+      }
+    ]
   },
   {
     "id": "academico-agency-infrastructure",
@@ -8399,7 +8482,13 @@
     "resumen": "El artículo desarrolla y valida una escala que distingue consecuencias funcionales y psicosociales de la experiencia de juego.",
     "referencia": "Development and validation of the player experience inventory",
     "fuente": "https://www.sciencedirect.com/science/article/pii/S1071581919301302",
-    "cuerpo": "El artículo desarrolla y valida una escala que distingue consecuencias funcionales y psicosociales de la experiencia de juego.\n\n## Aplicación al diseño\n\nElige la dimensión que corresponde a tu hipótesis antes de interpretar la encuesta y acompáñala de una observación de juego."
+    "cuerpo": "## Qué estudia\n\nEl Player Experience Inventory distingue consecuencias funcionales y consecuencias psicosociales de la interacción. Esa separación permite describir diferencias entre aspectos como la facilidad para entender y usar un sistema y las experiencias que se desarrollan al jugar. El trabajo es una validación de un instrumento y su uso requiere conservar el sentido y las dimensiones de las preguntas.\n\n## Aplicación al diseño\n\nSelecciona de antemano qué dimensiones debería cambiar un rediseño. Recoge las respuestas después de una exposición comparable y usa observación o telemetría cuando quieras explicar de dónde viene una valoración distinta.\n\nElige la dimensión que corresponde a tu hipótesis antes de interpretar la encuesta y acompáñala de una observación de juego.\n\n## Juegos mencionados\n\nLa descripción del estudio consultada no identifica un videojuego comercial como caso de análisis.",
+    "puntosClave": [
+      "La escala distingue efectos funcionales y psicosociales.",
+      "Un resultado de cuestionario se interpreta junto con la situación jugada."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-pens-geq",
@@ -8432,11 +8521,13 @@
     "resumen": "Cuatro experimentos sobre dónde presentar munición, salud, arma y navegación en juegos de disparos.",
     "referencia": "An empirical comparison of first-person shooter information displays (2018). Entertainment Computing, 26, 41–58.",
     "fuente": "https://doi.org/10.1016/j.entcom.2018.01.003",
-    "cuerpo": "## Resumen y método\n\nLos autores aíslan cuatro tareas de juegos de disparos y comparan un HUD superpuesto con opciones diegéticas o integradas espacialmente. La evaluación estudia rendimiento en las tareas y distingue el tipo de información del modo de presentarla.\n\n## Resultados por tarea\n\nEn munición rindieron mejor alternativas diegéticas o espaciales. En salud, el HUD obtuvo mejor rendimiento. Para identificar o emparejar arma y situación funcionó bien combinar icono y arma visible. Una línea espacial rindió mejor en la tarea de navegación, con resultados competitivos de los minimapas.\n\n## Alcance y aplicación\n\nSon tareas acotadas de FPS. Una ruta marcada que facilita llegar a destino no demuestra que se recuerde después. Elige un dato, fija cuándo hace falta y mide si se usa para decidir. Si comparas dos formatos, deja igual el resto de las señales.",
+    "cuerpo": "## Qué estudia\n\nEl estudio compara HUD, información integrada y representaciones espaciales a lo largo de cuatro experimentos sobre un juego de disparos en primera persona. Los ensayos tratan información de munición, salud, arma y navegación, que se consulta con propósitos y ritmos distintos. La comparación sirve para elegir una medida ligada a la tarea en vez de valorar las interfaces en bloque.\n\n## Aplicación al diseño\n\nPara la munición, registra disparos en vacío y tiempo de recarga. Para navegación, mide desvíos y tiempo de llegada. Cambia un indicador cada vez y conserva la visibilidad del resto del entorno.\n\nSon tareas acotadas de FPS. Una ruta marcada que facilita llegar a destino no demuestra que se recuerde después. Elige un dato, fija cuándo hace falta y mide si se usa para decidir. Si comparas dos formatos, deja igual el resto de las señales.\n\n## Juegos mencionados\n\nLa descripción del estudio consultada no identifica un videojuego comercial como caso de análisis.",
     "puntosClave": [
-      "El formato de información con mejor rendimiento cambió según la tarea.",
-      "Llegar al destino siguiendo una línea no permite inferir que el jugador recuerde la ruta."
-    ]
+      "El tipo de dato cambia qué diseño merece probarse.",
+      "Cada indicador requiere una medida de rendimiento ligada a su uso."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-hud-tablet",
@@ -8447,7 +8538,13 @@
     "resumen": "El estudio manipula dos variables de interfaz en prototipos de disparos en tercera persona sobre tableta.",
     "referencia": "The effects of operation interface and head-up information display designs on users' gaming performance",
     "fuente": "https://doi.org/10.11247/jsd.10.1_31",
-    "cuerpo": "El estudio manipula dos variables de interfaz en prototipos de disparos en tercera persona sobre tableta.\n\n## Aplicación al diseño\n\nConserva el control táctil al cambiar el indicador. Circunscribe las conclusiones a la tarea y al dispositivo probados."
+    "cuerpo": "## Qué estudia\n\nEl estudio manipula dos factores en prototipos Unity de disparos en tercera persona sobre una tableta de once pulgadas. Varía tanto la interfaz de operación, con disposición tradicional o circular, como el formato de información del HUD, con barras, cifras o iconos. El montaje permite estudiar la diferencia entre cambiar cómo se ejecuta una orden y cambiar cómo se consulta el estado.\n\n## Aplicación al diseño\n\nEn otro dispositivo, conserva el tamaño y la posición de los controles mientras comparas dos formatos de información. Después fija el HUD y cambia la disposición táctil. Registra ambos resultados por separado.\n\nConserva el control táctil al cambiar el indicador. Circunscribe las conclusiones a la tarea y al dispositivo probados.\n\n## Juegos mencionados\n\nLa descripción del estudio consultada no identifica un videojuego comercial como caso de análisis.",
+    "puntosClave": [
+      "La disposición de entrada y la representación de información son factores distintos.",
+      "Los resultados pertenecen al dispositivo y tarea evaluados."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-guessed-scale",
@@ -8469,7 +8566,13 @@
     "resumen": "El estudio compara opciones diegéticas y de HUD para indicar munición en juegos de disparos.",
     "referencia": "Evaluating the Effectiveness of HUDs and Diegetic Ammo Displays in First-Person Shooter Games",
     "fuente": "https://experts.mcmaster.ca/scholarly-works/147512",
-    "cuerpo": "El estudio compara opciones diegéticas y de HUD para indicar munición en juegos de disparos.\n\n## Aplicación al diseño\n\nRegistra decisiones de recarga y errores cuando la atención está ocupada. La tarea es específica de ese tipo de indicador."
+    "cuerpo": "## Qué estudia\n\nEl estudio compara representaciones de munición que aparecen en la interfaz o en el entorno del arma. En su tarea experimental, la cifra integrada produjo recargas más rápidas y menos intentos de disparar con el cargador vacío que el formato de iconos en la interfaz. El resultado corresponde a las implementaciones y condiciones probadas.\n\n## Aplicación al diseño\n\nCrea dos representaciones con la misma cifra y modifica solo su ubicación. Registra tiempos y disparos en vacío por separado, y añade escenas con distintos fondos si quieres saber qué problemas de lectura solo aparecen en combate.\n\nRegistra decisiones de recarga y errores cuando la atención está ocupada. La tarea es específica de ese tipo de indicador.\n\n## Juegos mencionados\n\nLa descripción del estudio consultada no identifica un videojuego comercial como caso de análisis.",
+    "puntosClave": [
+      "La recarga y el disparo en vacío son medidas observables.",
+      "Conviene controlar formato y posición antes de atribuir la diferencia."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-proximity-anticipation",
@@ -8480,7 +8583,13 @@
     "resumen": "El artículo aplica el principio de compatibilidad por proximidad al diseño de señales que permiten anticipar lo que va a ocurrir.",
     "referencia": "Maximizing Players’ Anticipation by Applying the Proximity-Compatibility Principle to the Design of Video Games",
     "fuente": "https://doi.org/10.1177/0018720811400600",
-    "cuerpo": "El artículo aplica el principio de compatibilidad por proximidad al diseño de señales que permiten anticipar lo que va a ocurrir.\n\n## Aplicación al diseño\n\nIdentifica dos señales que deban interpretarse juntas y compara esfuerzo y acierto al acercarlas o separarlas."
+    "cuerpo": "## Qué estudia\n\nLos experimentos manipulan la posición de la puntuación mientras se anticipa el movimiento ascendente de obstáculos. Colocarla en la zona hacia la que convenía mirar redujo el barrido ocular en el primer experimento. La diferencia de rendimiento se observó en el segundo experimento, de modo que fijar antes la mirada y jugar mejor son resultados que conviene comprobar por separado.\n\n## Aplicación al diseño\n\nAlterna la posición de un marcador manteniendo idéntico el movimiento de los obstáculos. Mide cuántas consultas interrumpen la observación del espacio y registra los errores antes de decidir si el cambio merece la pena.\n\nIdentifica dos señales que deban interpretarse juntas y compara esfuerzo y acierto al acercarlas o separarlas.\n\n## Juegos mencionados\n\nLa descripción del estudio consultada no identifica un videojuego comercial como caso de análisis.",
+    "puntosClave": [
+      "El movimiento ocular y el rendimiento son medidas distintas.",
+      "La proximidad útil depende de dónde se anticipa la acción."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-gee-learning",
@@ -8596,11 +8705,13 @@
     "resumen": "Una taxonomía para describir qué se transfiere y qué cambia entre el aprendizaje y la prueba.",
     "referencia": "Barnett y Ceci (2002). When and where do we apply what we learn? A taxonomy for far transfer. Psychological Bulletin, 128, 612–637.",
     "fuente": "https://doi.org/10.1037/0033-2909.128.4.612",
-    "cuerpo": "## Resumen del marco\n\nBarnett y Ceci organizan la transferencia según el contenido aprendido y el contexto en el que se aplica. Alterar el momento, el entorno o el tipo de tarea cambia la distancia entre el aprendizaje original y su uso posterior.\n\n## Puntos clave\n\nDos pruebas llamadas de transferencia pueden exigir habilidades distintas. Recordar un botón, elegir una estrategia y ejecutarla sin aviso ofrecen evidencias diferentes. Una evaluación útil nombra qué elemento se conserva y qué se modifica.\n\n## Aplicación a videojuegos\n\nEnseña una regla con una puerta y pon después un reto donde la misma regla opera sobre una plataforma. Mantén constante el control y retira la instrucción. Registra por separado si la persona identifica la regla y si logra ejecutarla. Es una aplicación al diseño, no un resultado de la revisión sobre ese videojuego.",
+    "cuerpo": "## Qué estudia\n\nBarnett y Ceci proponen describir la transferencia por el contenido que se aplica y por las diferencias de contexto entre aprendizaje y uso. El lugar, el momento, la función o el ámbito pueden cambiar por separado. Dos pruebas pueden llamarse transferencia lejana aunque exijan generalizar en dimensiones distintas y por esa razón ser difíciles de comparar.\n\n## Aplicación al diseño\n\nAntes de evaluar un tutorial, especifica qué regla se conserva y qué condiciones cambian en el segundo reto. Mantén constantes las demás dimensiones si quieres saber qué tipo de cambio produjo el error.\n\nEnseña una regla con una puerta y pon después un reto donde la misma regla opera sobre una plataforma. Mantén constante el control y retira la instrucción. Registra por separado si la persona identifica la regla y si logra ejecutarla. Es una aplicación al diseño, no un resultado de la revisión sobre ese videojuego.\n\n## Juegos mencionados\n\nEl recurso propone un marco general sin usar un videojuego como caso de estudio.",
     "puntosClave": [
-      "La taxonomía distingue qué se aprende del contexto en que se usa.",
-      "En un tutorial, ejecutar la instrucción visible y aplicar la regla en un reto nuevo requieren pruebas distintas."
-    ]
+      "La distancia de transferencia tiene varias dimensiones.",
+      "Una prueba debe declarar qué cambia y qué permanece."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-sonic-fps",
@@ -8678,7 +8789,13 @@
     "resumen": "La revisión organiza trabajos sobre evaluación del audio y experiencia del jugador.",
     "referencia": "Echoes of Player Experience: A Literature Review on Audio Assessment and Player Experience in Games",
     "fuente": "https://doi.org/10.1145/3677069",
-    "cuerpo": "La revisión organiza trabajos sobre evaluación del audio y experiencia del jugador.\n\n## Aplicación al diseño\n\nConsulta los métodos de los estudios antes de equiparar una preferencia de sonido con una mejora de rendimiento."
+    "cuerpo": "## Qué estudia\n\nLa revisión reúne 26 trabajos para estudiar cómo se evalúa la experiencia de juego al investigar el audio. Los estudios pueden recoger impresiones, respuestas afectivas o medidas de comportamiento, y por ello una conclusión sobre experiencia depende de qué variable se recogió y cuándo. El trabajo organiza prácticas de evaluación de la literatura.\n\n## Aplicación al diseño\n\nAl diseñar una prueba de mezcla, elige una pregunta concreta sobre el sonido. Contrasta lo que las personas dicen haber oído con una tarea de detección y deja especificado qué capas y niveles se mantuvieron fijos.\n\nConsulta los métodos de los estudios antes de equiparar una preferencia de sonido con una mejora de rendimiento.\n\n## Juegos mencionados\n\nLa descripción del estudio consultada no identifica un videojuego comercial como caso de análisis.",
+    "puntosClave": [
+      "Experiencia del jugador cubre varias dimensiones.",
+      "El instrumento debe corresponder al efecto que quieres observar."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-sync-audio",

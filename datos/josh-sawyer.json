@@ -1,0 +1,160 @@
+[
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "josh-sawyer-general",
+    "titulo": "Josh Sawyer y el diseño de RPG",
+    "formato": "Serie",
+    "tema": "Diseño de videojuegos",
+    "resumen": "Sawyer analiza cómo estructurar los diálogos de un RPG, ajustar atributos para distintas formas de jugar y decidir qué consecuencias puede resolver el jugador.",
+    "cuerpo": "## Qué explica la fuente\n\nSawyer analiza cómo estructurar los diálogos de un RPG, ajustar atributos para distintas formas de jugar y decidir qué consecuencias puede resolver el jugador. La colección reúne casos de New Vegas, Pillars of Eternity y Pentiment.\n\n## Aplicación al diseño\n\nCompara una decisión de diálogo con una de creación de personaje. Anota qué diferencias se anuncian y cuáles solo se entienden al jugar.",
+    "puntosClave": [
+      "Compara las elecciones por su intención y por su resultado.",
+      "El atractivo de un atributo depende de su efecto en distintos tipos de personaje."
+    ],
+    "juegos": [
+      {
+        "nombre": "Fallout: New Vegas",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Pillars of Eternity",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Pentiment",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "referencia": "Josh Sawyer",
+    "fuente": "https://gdcvault.com/play/1015758/Do-%28Say%29-The-Right-Thing"
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "josh-sawyer-lr4oxnfztvu",
+    "titulo": "Expresión del jugador en Fallout: New Vegas",
+    "formato": "Vídeo",
+    "tema": "Diseño narrativo",
+    "resumen": "Sawyer compara la evolución de los árboles de diálogo en RPG desde Fallout hasta New Vegas.",
+    "cuerpo": "## Qué explica la fuente\n\nSawyer compara la evolución de los árboles de diálogo en RPG desde Fallout hasta New Vegas. Examina cómo una conversación puede representar lo que el jugador quiere decir y dejar que sus decisiones tengan consecuencias.\n\n## Aplicación al diseño\n\nDibuja un diálogo con dos intenciones distintas y prueba si se reconocen antes de elegir. Registra también qué cambia en la escena después de cada respuesta.",
+    "puntosClave": [
+      "Compara las elecciones por su intención y por su resultado."
+    ],
+    "juegos": [
+      {
+        "nombre": "Fallout",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Fallout: New Vegas",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "referencia": "Josh Sawyer · GDC 2012",
+    "video": "https://www.youtube.com/watch?v=LR4OxNfzTvU",
+    "fuente": "https://www.youtube.com/watch?v=LR4OxNfzTvU",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "josh-sawyer-fvyrehamupo",
+    "titulo": "Ajustar los atributos de Pillars of Eternity",
+    "formato": "Vídeo",
+    "tema": "Diseño de sistemas",
+    "resumen": "Obsidian conservó seis atributos como compromiso con la tradición de los RPG de ordenador.",
+    "cuerpo": "## Qué explica la fuente\n\nObsidian conservó seis atributos como compromiso con la tradición de los RPG de ordenador. Sawyer repasa cómo evitar elecciones que vuelvan inviable un personaje y cómo los comentarios de la beta y posteriores al lanzamiento ayudaron a afinar los atributos.\n\n## Aplicación al diseño\n\nConstruye dos personajes con prioridades opuestas y pásalos por el mismo encuentro. Anota qué atributos generan decisiones útiles y cuáles se podrían sacrificar sin perder nada.",
+    "puntosClave": [
+      "El atractivo de un atributo depende de su efecto en distintos tipos de personaje."
+    ],
+    "juegos": [
+      {
+        "nombre": "Pillars of Eternity",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Baldur’s Gate",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Icewind Dale",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Planescape: Torment",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "referencia": "Josh Sawyer · GDC 2016",
+    "video": "https://www.youtube.com/watch?v=fvyrEhAMUPo",
+    "fuente": "https://www.youtube.com/watch?v=fvyrEhAMUPo",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "josh-sawyer-f0rw3uploji",
+    "titulo": "Actualizar un RPG clásico sin perder sus rasgos",
+    "formato": "Vídeo",
+    "tema": "Producción",
+    "resumen": "Sawyer describe cómo Pillars of Eternity recuperaba referentes de los RPG de Infinity Engine y a la vez respondía a expectativas de diseño contemporáneas.",
+    "cuerpo": "## Qué explica la fuente\n\nSawyer describe cómo Pillars of Eternity recuperaba referentes de los RPG de Infinity Engine y a la vez respondía a expectativas de diseño contemporáneas. La charla sitúa esas decisiones en el origen del proyecto y en lo que esperaba su público.\n\n## Aplicación al diseño\n\nElige una convención de un referente y haz una lista de lo que permite al jugar. Prueba una variante que conserve esa función con una presentación o regla distinta.",
+    "puntosClave": [
+      "La revisión de una convención empieza por entender qué experiencia sostenía."
+    ],
+    "juegos": [
+      {
+        "nombre": "Pillars of Eternity",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Baldur’s Gate",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Icewind Dale",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Planescape: Torment",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "referencia": "Josh Sawyer · GDC Europe 2016",
+    "video": "https://www.youtube.com/watch?v=F0RW3upLoJI",
+    "fuente": "https://www.youtube.com/watch?v=F0RW3upLoJI",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "josh-sawyer-lseq10eahem",
+    "titulo": "Límites de la agencia en Pentiment y Deadfire",
+    "formato": "Vídeo",
+    "tema": "Diseño narrativo",
+    "resumen": "En la segunda parte de su entrevista con The Examined Game, Sawyer compara cómo Pentiment y Deadfire limitan el poder del protagonista.",
+    "cuerpo": "## Qué explica la fuente\n\nEn la segunda parte de su entrevista con The Examined Game, Sawyer compara cómo Pentiment y Deadfire limitan el poder del protagonista. Habla de crear una comunidad que siga existiendo más allá del jugador y de decisiones con consecuencias que no se pueden retirar. El vídeo contiene destripes de los juegos.\n\n## Aplicación al diseño\n\nEscribe una decisión cuya consecuencia tenga que aceptar el jugador. Prueba si se puede entender qué estaba en juego aunque no se pueda arreglar el resultado.",
+    "puntosClave": [
+      "Restringir qué puede resolver el protagonista también define qué significa actuar en su mundo."
+    ],
+    "juegos": [
+      {
+        "nombre": "Pentiment",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Pillars of Eternity",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Pillars of Eternity II: Deadfire",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "referencia": "Josh Sawyer · The Examined Game",
+    "video": "https://www.youtube.com/watch?v=LsEQ10eAheM",
+    "fuente": "https://www.youtube.com/watch?v=LsEQ10eAheM",
+    "revisado": true
+  }
+]

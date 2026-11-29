@@ -3487,7 +3487,6 @@ async function loadCatalog() {
     document.querySelector('#catalogo').classList.add('biblioteca-estanteria');
     const intro = document.querySelector('#biblioteca-intro');
     intro.hidden = false;
-    intro.after(link('Decisiones de desarrollo', '?seccion=decisiones#catalogo'), ' · ', link('Explorar por juego', gamesIndexUrl));
     const total = document.querySelector('#biblioteca-total');
     total.textContent = publishedCount + (publishedCount === 1 ? ' ficha publicada' : ' fichas publicadas');
     total.hidden = false;

@@ -25,8 +25,19 @@ const sourceSections = {
   videos: ['Vídeos', ['Vídeo']]
 };
 const sectionKey = params.get('seccion');
-const sakuraiSection = !isPapers && sectionKey === 'sakurai';
-const sakuraiUrl = '?seccion=sakurai';
+const creatorCollections = [
+  {key: 'sakurai', name: 'Masahiro Sakurai', file: 'datos/sakurai.json', general: 'sakurai-serie'},
+  {key: 'steve-lee', name: 'Steve Lee', file: 'datos/steve-lee.json', general: 'steve-lee-general'}
+];
+const creatorSection = !isPapers && creatorCollections.find(creator => creator.key === sectionKey);
+const creatorUrl = creator => '?seccion=' + creator.key;
+async function loadCreatorEntries(creator) {
+  const response = await fetch(creator.file, {cache: 'no-cache'});
+  if (!response.ok) throw new Error('No se pudo cargar la colección de ' + creator.name);
+  const entries = await response.json();
+  if (!Array.isArray(entries)) throw new Error('Catálogo de creativos inválido');
+  return entries;
+}
 const academicSections = {"conceptos":["Conceptos","Definiciones, ejemplos documentados y límites."],"evidencia":["Evidencia por pregunta","Qué se ha estudiado, cómo y hasta dónde llegan los resultados."],"metodos":["Métodos de evaluación","Protocolos para probar decisiones de diseño en tu prototipo."]};
 const academicSection = Object.hasOwn(academicSections, sectionKey) ? academicSections[sectionKey] : null;
 const isDiagnosis = !isPapers && sectionKey === 'diagnostico';
@@ -75,12 +86,12 @@ const libraryQuery = values => new URLSearchParams({
   ...(isPapers ? {papers: selected} : {}),
   ...(isInterviews ? {seccion: 'entrevistas'} : {}),
   ...(collection ? {coleccion: collection} : {}),
-  ...(sourceSection || isDevelopment || isDiagnosis || sakuraiSection || sectionKey === 'biblioteca' ? {seccion: sectionKey} : {}),
+  ...(sourceSection || isDevelopment || isDiagnosis || creatorSection || sectionKey === 'biblioteca' ? {seccion: sectionKey} : {}),
   ...(discipline ? {diseno: areaKey, ...(designCategory ? {categoria: designCategory} : {})} : {}),
   ...(currentTopic ? {tema: currentTopic} : {}),
   ...values
 });
-const libraryUrl = 'como-se-juega.html?' + libraryQuery({...(discipline || currentTopic || isPapers || sourceSection || isInterviews || isDevelopment || isDiagnosis || sakuraiSection ? {} : {seccion: 'biblioteca'})}) + '#catalogo';
+const libraryUrl = 'como-se-juega.html?' + libraryQuery({...(discipline || currentTopic || isPapers || sourceSection || isInterviews || isDevelopment || isDiagnosis || creatorSection ? {} : {seccion: 'biblioteca'})}) + '#catalogo';
 const normalize = value => value.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
 
 const slug = value => normalize(value).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -2603,7 +2614,7 @@ function showReading(entries, archive) {
   const id = params.get('lectura') ?? archive?.id;
   if (!id) return;
   addSearchReturn();
-  if (sakuraiSection) reading.append(link('Volver a la colección de Sakurai', sakuraiUrl + '#catalogo'));
+  if (creatorSection) reading.append(link('Volver a la colección de ' + creatorSection.name, creatorUrl(creatorSection) + '#catalogo'));
   const resource = entries.find(entry => entry.id === id);
   const title = element('h1', resource?.titulo ?? 'Recurso no encontrado');
   title.id = 'titulo-lectura';
@@ -3243,12 +3254,7 @@ async function loadCatalog() {
   if (!response.ok) throw new Error('No se pudo cargar el catálogo');
   const published = await response.json();
   const catalog = applyCatalogDrafts(published);
-  let sakurai = [];
-  if (sakuraiSection) {
-    const series = await fetch('datos/sakurai.json', {cache: 'no-cache'});
-    if (!series.ok) throw new Error('No se pudo cargar la colección de Sakurai');
-    sakurai = await series.json();
-  }
+  const creatorEntries = creatorSection ? await loadCreatorEntries(creatorSection) : [];
   setupCatalogEditor(published, catalog);
   if (sectionKey === 'favoritos') {
     showFavorites(catalog);
@@ -3277,11 +3283,11 @@ async function loadCatalog() {
   const editorialView = Boolean(discipline || topTopic);
   const sectionHub = Boolean(discipline && !category);
   const papersHub = isPapers && !language;
-  const libraryHub = !academicSection && !editorialView && !isPapers && !isInterviews && !isDevelopment && !isDiagnosis && !sourceSection && !sakuraiSection && !isHome;
+  const libraryHub = !academicSection && !editorialView && !isPapers && !isInterviews && !isDevelopment && !isDiagnosis && !sourceSection && !creatorSection && !isHome;
   const mechanicsView = category === 'Mecánicas' || topTopic === 'Mecánicas';
   const papers = sources.filter(entry => entry.formato === 'Estudio');
   const interviews = sources.filter(entry => entry.formato === 'Entrevista');
-  const relevant = sakuraiSection ? sakurai.slice(1) : academicSection ? catalog.filter(entry => entry.seccionAcademica === sectionKey)
+  const relevant = creatorSection ? creatorEntries.filter(entry => entry.id !== creatorSection.general) : academicSection ? catalog.filter(entry => entry.seccionAcademica === sectionKey)
     : editorialView
     ? own.filter(entry => !isArchive(entry) && (category ? designTopic(entry) === category : entry.tema === topTopic))
     : isPapers ? papers.filter(entry => !language || sourceLanguage(entry) === languages[language])
@@ -3291,7 +3297,7 @@ async function loadCatalog() {
     : sourceSection ? sources.filter(entry => sourceSection[1].includes(entry.formato))
     : sources;
 
-  const heading = sakuraiSection ? 'Masahiro Sakurai' : academicSection ? academicSection[0] : language ? 'Papers en ' + languages[language].toLowerCase() :
+  const heading = creatorSection ? creatorSection.name : academicSection ? academicSection[0] : language ? 'Papers en ' + languages[language].toLowerCase() :
     isPapers ? 'Papers' : isInterviews ? 'Entrevistas' : isDevelopment ? 'Decisiones de desarrollo' : isDiagnosis ? diagnosisTitle :
     sourceSection?.[0] ?? (discipline ? category || discipline[0] : topTopic || 'Biblioteca');
   document.querySelector('#titulo-catalogo').textContent = heading;
@@ -3309,7 +3315,7 @@ async function loadCatalog() {
   }
   if (params.has('lectura') || archive) {
     document.querySelector('#catalogo').hidden = true;
-    showReading(sakuraiSection ? [...catalog, ...sakurai] : catalog, archive);
+    showReading(creatorSection ? [...catalog, ...creatorEntries] : catalog, archive);
     return;
   }
 
@@ -3318,13 +3324,13 @@ async function loadCatalog() {
   const clear = document.querySelector('#limpiar-catalogo');
   const more = document.querySelector('#mas-fichas');
   let activeCollection = null;
-  const pageStep = sakuraiSection ? 18 : 5;
+  const pageStep = creatorSection ? 18 : 5;
   let pageSize = pageStep;
   const shelfCards = new Map();
-  if (sakuraiSection) {
+  if (creatorSection) {
     sections.hidden = false;
     sections.setAttribute('aria-label', 'Sobre la serie');
-    sections.append(link('Leer la ficha general de la serie', sakuraiUrl + '&lectura=sakurai-serie'));
+    sections.append(link('Leer la ficha general de la serie', creatorUrl(creatorSection) + '&' + new URLSearchParams({lectura: creatorSection.general})));
     const total = document.querySelector('#biblioteca-total');
     total.textContent = relevant.length + ' episodios · ' + relevant.filter(entry => entry.revisado).length + ' fichas revisadas';
     total.hidden = false;
@@ -3382,23 +3388,19 @@ async function loadCatalog() {
     sections.hidden = false;
     sections.classList.add('estanteria');
     sections.setAttribute('aria-label', 'Colecciones de la Biblioteca');
-    const creators = [['Masahiro Sakurai', sakuraiUrl + '#catalogo']];
     const creatorShelf = element('details', '', 'coleccion-creativos');
     const creatorTitle = element('summary', '', 'lomo-coleccion');
     creatorTitle.append(element('strong', 'Creativos de la industria'), element('span', 'Ver colecciones'));
     const creatorList = element('ul', '');
-    for (const [name, href] of creators) {
+    for (const creator of creatorCollections) {
       const item = element('li', '');
-      const creatorLink = link(name, href);
+      const creatorLink = link(creator.name, creatorUrl(creator) + '#catalogo');
       item.append(creatorLink);
-      if (href === sakuraiUrl + '#catalogo') {
-        fetch('datos/sakurai.json', {cache: 'no-cache'})
-          .then(response => response.ok ? response.json() : null)
-          .then(entries => {
-            if (Array.isArray(entries)) creatorLink.textContent = name + ' · ' + entries.length + ' fichas';
-          })
-          .catch(() => {});
-      }
+      loadCreatorEntries(creator)
+        .then(entries => {
+          creatorLink.textContent = creator.name + ' · ' + entries.length + ' fichas';
+        })
+        .catch(() => {});
       creatorList.append(item);
     }
     creatorShelf.append(creatorTitle, creatorList);
@@ -3498,7 +3500,7 @@ async function loadCatalog() {
         (!languageFilter.value || sourceLanguage(entry) === languageFilter.value))) &&
       normalize([entry.titulo, entry.resumen, entry.tema, entry.formato, entry.id, entry.episodioOriginal].join(' ')).includes(query)
     );
-    const paginated = libraryHub || sakuraiSection;
+    const paginated = libraryHub || creatorSection;
     more.hidden = !paginated || matches.length <= pageSize;
     const visible = paginated ? matches.slice(0, pageSize) : sectionKey === 'conceptos'
       ? [...matches].sort((a, b) => a.titulo.localeCompare(b.titulo, 'es')) : matches;

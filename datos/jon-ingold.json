@@ -1,0 +1,148 @@
+[
+  {
+    "id": "jon-ingold-general",
+    "titulo": "Jon Ingold",
+    "tema": "Diseño de videojuegos",
+    "formato": "Serie",
+    "idioma": "Inglés",
+    "resumen": "Diseño narrativo en inkle, desde relatos condicionados por la ruta y los recursos hasta investigaciones que admiten descubrir las pistas en órdenes distintos.",
+    "cuerpo": "## Qué reúne la colección\n\nDiseño narrativo en inkle, desde relatos condicionados por la ruta y los recursos hasta investigaciones que admiten descubrir las pistas en órdenes distintos.",
+    "puntosClave": [
+      "La continuidad exige revisar precedentes y conocimiento del jugador."
+    ],
+    "referencia": "Jon Ingold",
+    "fuente": "https://www.inklestudios.com/press/"
+  },
+  {
+    "id": "jon-ingold-sorcery",
+    "titulo": "Mantener la coherencia de un relato abierto",
+    "tema": "Diseño narrativo",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Ingold explica cómo inkle mantiene la continuidad del relato cuando las escenas se descubren en un orden variable.",
+    "cuerpo": "## Qué explica la fuente\n\nLa charla usa la lógica defensiva para explicar cómo el guion comprueba qué información puede dar por conocida y qué situaciones pueden surgir de forma imprevista. Los ejemplos proceden de Sorcery! y 80 Days.\n\n## Aplicación al diseño\n\nHaz que dos escenas puedan visitarse en cualquier orden. Escribe una variante de diálogo para cada estado de conocimiento y comprueba que ninguna anticipe una revelación que el jugador aún no ha visto.",
+    "puntosClave": [
+      "La continuidad exige revisar precedentes y conocimiento del jugador."
+    ],
+    "juegos": [
+      {
+        "nombre": "Sorcery!",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "80 Days",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://www.youtube.com/watch?v=HZft_U4Fc-U",
+    "video": "https://www.youtube.com/watch?v=HZft_U4Fc-U",
+    "referencia": "Jon Ingold",
+    "revisado": true,
+    "materiales": [
+      {
+        "nombre": "Recurso complementario",
+        "url": "https://www.gdcvault.com/play/1023989/"
+      }
+    ]
+  },
+  {
+    "id": "jon-ingold-80-days",
+    "titulo": "Cómo 80 Days hace avanzar la historia con sus sistemas",
+    "tema": "Diseño de sistemas",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "El postmortem analiza cómo el viaje de 80 Days se convierte en motor narrativo.",
+    "cuerpo": "## Qué explica la fuente\n\nInkle partió de un relato de decisiones sobre un mapa y de recursos como dinero y salud. La charla examina cómo la economía, el arte y otros componentes empujan la partida hacia situaciones narrativas en lugar de limitarse a acompañar los textos.\n\n## Aplicación al diseño\n\nPrepara dos rutas hacia el mismo destino y asigna costes distintos de tiempo y dinero. Comprueba si la escasez cambia qué encuentros vive el jugador y qué historia puede reconstruir después.",
+    "puntosClave": [
+      "La gestión de recursos cambia las escenas que llega a vivir quien viaja."
+    ],
+    "juegos": [
+      {
+        "nombre": "80 Days",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://www.gdcvault.com/play/1021666/80-DAYS-Post-mortem-Letting",
+    "video": "https://www.gdcvault.com/play/1021666/80-DAYS-Post-mortem-Letting",
+    "referencia": "Jon Ingold",
+    "revisado": true
+  },
+  {
+    "id": "jon-ingold-heavens-vault",
+    "titulo": "Diseñar una investigación que avance sin encontrar todas las pistas",
+    "tema": "Diseño narrativo",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Ingold presenta Heaven’s Vault como una investigación donde el jugador puede descubrir pistas en distinto orden.",
+    "cuerpo": "## Qué explica la fuente\n\nEl relato combina material escrito que responde al estado de la partida y contenido de enlace. Así se pueden abrir nuevas líneas de investigación aunque una escena quede sin visitar o una pista no se reconozca.\n\n## Aplicación al diseño\n\nOmite deliberadamente una pista de tu prototipo. Comprueba qué otro descubrimiento puede abrir una vía razonable y si el nuevo diálogo distingue lo que el jugador sabe de lo que ignora.",
+    "puntosClave": [
+      "La investigación debe poder progresar aunque falten hallazgos previstos."
+    ],
+    "juegos": [
+      {
+        "nombre": "Heaven’s Vault",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Sorcery!",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "80 Days",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://gdcvault.com/play/1025392/",
+    "video": "https://gdcvault.com/play/1025392/",
+    "referencia": "Jon Ingold",
+    "revisado": true,
+    "materiales": [
+      {
+        "nombre": "Recurso complementario",
+        "url": "https://media.gdcvault.com/gdc2018/presentations/Ingold_Jon_HeavesVaultCreating.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jon-ingold-relectura",
+    "titulo": "Diseñar relatos que ganen sentido al rejugarlos",
+    "tema": "Diseño narrativo",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Ingold propone diseñar historias que sigan revelando relaciones y significados al volver a jugarlas.",
+    "cuerpo": "## Qué explica la fuente\n\nLa ponencia compara la escritura extensa de Sorcery! y 80 Days, el cambio de contexto de Heaven’s Vault y los sistemas procedurales de Pendragon y A Highland Song.\n\n## Aplicación al diseño\n\nHaz que una revelación tardía cambie la lectura de una escena temprana. Pide a dos personas que vuelvan a esa escena y anota qué detalle reinterpretan sin cambiarle el texto.",
+    "puntosClave": [
+      "Una segunda partida puede cambiar la interpretación de escenas conocidas."
+    ],
+    "juegos": [
+      {
+        "nombre": "Sorcery!",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "80 Days",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Heaven’s Vault",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Pendragon",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "A Highland Song",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://www.youtube.com/watch?v=jX6kSpr5fl8",
+    "video": "https://www.youtube.com/watch?v=jX6kSpr5fl8",
+    "referencia": "Jon Ingold",
+    "revisado": true
+  }
+]

@@ -3323,7 +3323,11 @@ async function loadCatalog() {
     sections.hidden = false;
     sections.classList.add('rejilla-creativos');
     sections.setAttribute('aria-label', 'Colecciones por autor');
-    for (const creator of creatorCollections) {
+    const sortedCreators = [...creatorCollections].sort((a, b) => {
+      const surname = name => name.slice(name.indexOf(' ') + 1);
+      return surname(a.name).localeCompare(surname(b.name), 'es') || a.name.localeCompare(b.name, 'es');
+    });
+    for (const creator of sortedCreators) {
       const card = link('', creatorUrl(creator) + '#catalogo');
       const count = element('span', '');
       card.append(element('strong', creator.name), count);

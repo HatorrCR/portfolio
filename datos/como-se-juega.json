@@ -9535,7 +9535,13 @@
     "resumen": "Memoria de desarrollo de un plataformas 2D.",
     "referencia": "UPCommons · Universitat Politècnica de Catalunya",
     "fuente": "https://upcommons.upc.edu/entities/publication/34a36d82-1086-4e93-ad86-b569902bc69d",
-    "cuerpo": "Memoria de desarrollo de un plataformas 2D.\n\n## Cómo llevarlo a un proyecto\n\nLee el diseño de cada obstáculo junto a los límites que impone el movimiento."
+    "cuerpo": "## Qué explica la fuente\n\nLa ficha del repositorio de la UPC registra una memoria de desarrollo de un plataformas 2D. Su interés está en seguir el proyecto como un conjunto: cómo se concreta la idea en acciones, cómo el nivel pone a prueba esas acciones y qué queda por hacer para convertir un prototipo en una entrega que se pueda jugar. La descripción disponible permite identificar el género y el tipo de trabajo. Los detalles de implementación y los referentes del autor requieren consultar la memoria.\n\n## Aplicación al diseño\n\nTraza tres saltos con objetivos distintos y anota qué cambia al ajustar uno de los parámetros del movimiento. Después comprueba si los otros dos siguen funcionando.\n\n## Juegos mencionados\n\nLos títulos que pueda citar el trabajo quedan pendientes de cotejo con el texto completo.",
+    "puntosClave": [
+      "Usa la ficha para localizar una memoria de producción de un plataformas 2D.",
+      "En una lectura de diseño, vincula cada decisión de movimiento con una situación del nivel que la ponga a prueba."
+    ],
+    "juegosAnalizados": false,
+    "juegos": []
   },
   {
     "id": "lenguas-tower-defense",
@@ -9563,7 +9569,13 @@
     "resumen": "Proyecto de aplicación educativa con interacciones vinculadas a habilidades cognitivas y motrices.",
     "referencia": "UPCommons · Universitat Politècnica de Catalunya",
     "fuente": "https://upcommons.upc.edu/entities/publication/b8be1f8e-00b1-460c-a8f6-d9ec5df83a9e",
-    "cuerpo": "Proyecto de aplicación educativa con interacciones vinculadas a habilidades cognitivas y motrices.\n\n## Cómo llevarlo a un proyecto\n\nRevisa qué gesto requiere cada tarea antes de interpretar un error como falta de comprensión."
+    "cuerpo": "## Qué explica la fuente\n\nEste proyecto de la UPC plantea una aplicación móvil interactiva para niños pequeños. Su objetivo es estimular distintas habilidades cognitivas y motrices mediante actividades jugables. La ficha académica describe un objetivo de desarrollo. Para valorar su alcance conviene distinguir qué pide cada actividad, qué comportamiento puede observarse durante el juego y qué evidencia haría falta para evaluar un efecto educativo fuera de la aplicación.\n\n## Aplicación al diseño\n\nPrototipa una actividad de arrastre y registra por separado si el niño identifica el objeto correcto y si consigue moverlo hasta su destino. Los dos fallos requieren ajustes diferentes.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada sobre el recurso.",
+    "puntosClave": [
+      "La movilidad y la edad del público condicionan el tipo de interacción que se puede pedir.",
+      "El objetivo educativo del proyecto y la evidencia de aprendizaje son cuestiones distintas."
+    ],
+    "juegosAnalizados": false,
+    "juegos": []
   },
   {
     "id": "lenguas-setge",
@@ -9596,7 +9608,13 @@
     "resumen": "El trabajo plantea una propuesta de producción destinada a publishers.",
     "referencia": "UPCommons · Universitat Politècnica de Catalunya",
     "fuente": "https://upcommons.upc.edu/entities/publication/9968ed7d-831a-498f-b6fe-e4460c76b1b5",
-    "cuerpo": "El trabajo plantea una propuesta de producción destinada a publishers.\n\n## Cómo llevarlo a un proyecto\n\nRevisa qué hipótesis del prototipo sigue siendo necesario validar antes de ampliar el alcance."
+    "cuerpo": "## Qué explica la fuente\n\nEl TFG de la UPC se plantea como una propuesta de producción profesional dirigida a un publisher. El objeto del trabajo es el paso desde un prototipo hasta una propuesta que un interlocutor externo pueda evaluar. Ese cambio de destinatario modifica las preguntas que debe responder el documento. La demostración jugable permite entender la experiencia, mientras que el plan de producción permite valorar qué falta por construir y qué recursos exigiría.\n\n## Aplicación al diseño\n\nToma una demostración jugable y escribe qué permite comprobar hoy. En una columna aparte cifra los hitos pendientes y explicita los supuestos que más pueden cambiar el calendario.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada sobre el recurso.",
+    "puntosClave": [
+      "La propuesta tiene un destinatario concreto: un publisher.",
+      "La ficha académica acredita una propuesta de producción. La financiación, el lanzamiento y la recepción comercial quedan fuera de lo confirmado."
+    ],
+    "juegosAnalizados": false,
+    "juegos": []
   },
   {
     "id": "lenguas-rogue-tactico",
@@ -10029,7 +10047,19 @@
     "resumen": "Conferencia introductoria de Aalto sobre diseño como práctica creativa, artística y técnica.",
     "referencia": "Aalto-yliopisto Junior · Tiedeteatteri",
     "fuente": "https://www.youtube.com/watch?v=cQEZr18XINo",
-    "cuerpo": "Conferencia introductoria de Aalto sobre diseño como práctica creativa, artística y técnica.\n\n## Cómo llevarlo a un proyecto\n\nBusca un ejemplo y separa qué parte exige una decisión de diseño y cuál exige una prueba."
+    "cuerpo": "## Qué explica la fuente\n\nAalto Junior presenta el diseño de juegos como práctica que reúne creatividad, arte y ciencia. Su planteamiento introductorio permite leer el oficio desde varias preguntas: cómo se genera una idea, cómo se comunica mediante una forma interactiva y cómo se observa lo que esa forma produce al jugar. La descripción de la charla incluye como lectura The Art of Game Design, de Jesse Schell.\n\n## Aplicación al diseño\n\nPrueba dos formas de señalar la misma acción mediante el arte, conserva la regla y pregunta qué creía poder hacer quien jugaba.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada sobre el recurso.",
+    "puntosClave": [
+      "La charla introduce el oficio desde varias disciplinas.",
+      "La bibliografía de la descripción permite continuar el tema con las lentes de Jesse Schell."
+    ],
+    "juegosAnalizados": false,
+    "juegos": [],
+    "materiales": [
+      {
+        "nombre": "Plan de estudios de Aalto University",
+        "url": "https://www.aalto.fi/en/programmes/masters-programme-in-computer-communication-and-information-sciences/curriculum-2026-2028"
+      }
+    ]
   },
   {
     "id": "lenguas-ux-2d",
@@ -10204,7 +10234,22 @@
     "resumen": "Memoria en danés que plantea un modelo amplio de mecanismos de juego.",
     "referencia": "Aalborg Universitet · repositorio de máster",
     "fuente": "https://projekter.aau.dk/projekter/files/61061732/1093610080.pdf",
-    "cuerpo": "Memoria en danés que plantea un modelo amplio de mecanismos de juego.\n\n## Cómo llevarlo a un proyecto\n\nDibuja qué reglas se apoyan entre sí y busca un ejemplo donde dos de ellas entren en tensión."
+    "cuerpo": "## Qué explica la fuente\n\nLa memoria de Aalborg pregunta qué lleva a implicarse en un juego multijugador y qué hace que alguien vuelva al mismo juego. Desarrolla un marco que combina flujo, motivación y necesidades sociales, y trata el juego como un sistema en el que interactúan reglas, participantes y formas de reconocimiento. Integra estudios de caso, un diario, entrevistas y un análisis cuantitativo complementario antes de plantear estrategias de diseño. Los datos se usan con un propósito exploratorio.\n\n## Aplicación al diseño\n\nObserva qué motiva a iniciar otra partida tras perder. Separa las respuestas sobre mejora personal, rivalidad y coordinación con el grupo.",
+    "puntosClave": [
+      "Distingue implicación en la sesión de la decisión de volver a jugar.",
+      "La dimensión social amplía el análisis más allá de reto y destreza."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Counter-Strike",
+        "observacion": "Aparece en una referencia bibliográfica sobre cómo juegan sus usuarios."
+      },
+      {
+        "nombre": "EverQuest",
+        "observacion": "Aparece en la bibliografía a través del estudio de Nicholas Yee."
+      }
+    ]
   },
   {
     "id": "lenguas-liland-aprendizaje",
@@ -10215,7 +10260,18 @@
     "resumen": "Trabajo de máster que discute supuestos sobre motivación y aprendizaje con videojuegos.",
     "referencia": "OsloMet · repositorio ODA",
     "fuente": "https://oda.oslomet.no/oda-xmlui/bitstream/handle/11250/3096484/Liland_m1glu2023.pdf?isAllowed=y&sequence=1",
-    "cuerpo": "Trabajo de máster que discute supuestos sobre motivación y aprendizaje con videojuegos.\n\n## Cómo llevarlo a un proyecto\n\nSepara el diseño de la tarea del apoyo que aporta quien la enseña."
+    "cuerpo": "## Qué explica la fuente\n\nEl trabajo de máster investiga cómo incorporar Minecraft y otros juegos comerciales a la enseñanza de matemáticas. Recoge experiencias docentes para examinar qué posibilidades ofrecen y qué papel cumple la preparación de la clase. En uno de los ejemplos, el alumnado reconstruye su escuela después de trabajar medidas y fórmulas. Otro docente propone un problema similar fuera del juego para comprobar si se entiende la relación. La motivación observada y la transferencia a una tarea matemática se tratan como cuestiones distintas.\n\n## Aplicación al diseño\n\nPlantea una tarea de escalado con bloques y pide después justificar una decisión de escala sobre un plano en papel.",
+    "puntosClave": [
+      "La actividad dentro del juego forma parte de una secuencia de enseñanza.",
+      "Un problema equivalente fuera del juego permite explorar la transferencia."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Minecraft",
+        "observacion": "Caso principal. Se utiliza, entre otras actividades, para reconstruir una escuela y trabajar con escalas."
+      }
+    ]
   },
   {
     "id": "lenguas-sakshaug-educativo",
@@ -10289,7 +10345,13 @@
     "resumen": "Trabajo de máster que investiga el desarrollo de juegos en una materia de artes.",
     "referencia": "OsloMet · repositorio ODA",
     "fuente": "https://oda.oslomet.no/oda-xmlui/bitstream/handle/11250/3201931/no.oslomet%3Ainspera%3A340886868%3A167397919.pdf?sequence=1",
-    "cuerpo": "Trabajo de máster que investiga el desarrollo de juegos en una materia de artes.\n\n## Cómo llevarlo a un proyecto\n\nSepara el prototipo como resultado del proceso de ideación y prueba."
+    "cuerpo": "## Qué explica la fuente\n\nEl registro de OsloMet sitúa el desarrollo de videojuegos dentro de una asignatura de artes y diseño. La pregunta que orienta la lectura es qué se puede trabajar al crear una obra interactiva en clase. Un proyecto de este tipo obliga a conectar representación visual y comportamiento del prototipo. La descripción disponible permite delimitar el tema. La metodología y los resultados del trabajo quedan pendientes de cotejo con el texto completo.\n\n## Aplicación al diseño\n\nPide un boceto de una escena y una versión jugable con una interacción. Compara qué decisiones tuvieron que cambiar cuando la escena pasó a responder a una acción.\n\n## Juegos mencionados\n\nLos títulos que pueda citar el trabajo quedan pendientes de cotejo con el texto completo.",
+    "puntosClave": [
+      "El objeto del trabajo es el desarrollo de juegos en una materia de artes.",
+      "El planteamiento permite revisar cómo se documenta el proceso de creación dentro de la asignatura."
+    ],
+    "juegosAnalizados": false,
+    "juegos": []
   },
   {
     "id": "lenguas-sploder",
@@ -10317,7 +10379,23 @@
     "resumen": "Pieza sobre vocabulario de videojuegos en euskera.",
     "referencia": "Game Erauntsia · serie Eusplay",
     "fuente": "https://www.youtube.com/watch?v=eEdlIt_aP_U",
-    "cuerpo": "Pieza sobre vocabulario de videojuegos en euskera.\n\n## Cómo llevarlo a un proyecto\n\nÚsala para plantear un glosario que mantenga coherencia entre acciones, tutoriales y menús."
+    "cuerpo": "## Qué explica la fuente\n\nEl recurso introduce el problema de elegir vocabulario de videojuegos en euskera. En un juego, un término puede aparecer como orden en la interfaz, como explicación en un tutorial y como convención entre jugadores. La elección afecta a si se reconoce la acción y a si dos pantallas describen de la misma manera una misma regla. El foro de Game Erauntsia complementa el vídeo con debates sobre vocabulario de géneros y términos como boss.\n\n## Aplicación al diseño\n\nCrea un glosario de cinco acciones. Incluye para cada una la forma elegida, un ejemplo en pantalla y las variantes que podrían confundirse con otra acción.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada sobre el recurso.",
+    "puntosClave": [
+      "Una decisión terminológica conviene revisarla en frases y pantallas reales.",
+      "El foro comunitario ofrece ejemplos de dudas de uso y alternativas."
+    ],
+    "juegosAnalizados": false,
+    "juegos": [],
+    "materiales": [
+      {
+        "nombre": "Foro de terminología de Game Erauntsia",
+        "url": "https://gamerauntsia.eus/foroa/terminologia/"
+      },
+      {
+        "nombre": "Estudio sobre Game Erauntsia en Terminàlia",
+        "url": "https://doi.org/10.2436/20.2503.01.148"
+      }
+    ]
   },
   {
     "id": "lenguas-integrar-traduccion",
@@ -10328,7 +10406,23 @@
     "resumen": "Pieza sobre introducir traducciones en los juegos.",
     "referencia": "Game Erauntsia · serie Eusplay",
     "fuente": "https://www.youtube.com/watch?v=z13I-398qSQ",
-    "cuerpo": "Pieza sobre introducir traducciones en los juegos.\n\n## Cómo llevarlo a un proyecto\n\nAl revisar una escena, comprueba la cadena en su contexto y también el espacio del que dispone en pantalla."
+    "cuerpo": "## Qué explica la fuente\n\nEl vídeo forma parte de los materiales de Asmoz Fundazioa y Game Erauntsia sobre videojuegos en euskera. Su asunto es incorporar traducciones al propio juego. La referencia se recoge también en un artículo de Terminàlia sobre localización comunitaria. Esa lectura complementaria permite entender por qué disponer de texto traducido es una fase del trabajo. También hay que llegar hasta una versión que cargue la lengua y permita revisar cómo queda cada cadena en uso.\n\n## Aplicación al diseño\n\nCompleta un recorrido de prueba desde el menú hasta una pantalla de resultado. Anota las cadenas que conservan el idioma original y las que pierden sentido al ver su contexto.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada sobre el recurso.",
+    "puntosClave": [
+      "Terminàlia identifica la pieza como parte de una serie formativa.",
+      "La integración se comprueba en una versión que se pueda recorrer en el idioma elegido."
+    ],
+    "juegosAnalizados": false,
+    "juegos": [],
+    "materiales": [
+      {
+        "nombre": "Estudio sobre Game Erauntsia en Terminàlia",
+        "url": "https://doi.org/10.2436/20.2503.01.148"
+      },
+      {
+        "nombre": "Ejemplo de instalación de una traducción: FEZ",
+        "url": "https://gamerauntsia.eus/itzulpenak/proiektuak/fez"
+      }
+    ]
   },
   {
     "id": "lenguas-retos-traduccion",
@@ -10339,7 +10433,23 @@
     "resumen": "Pieza dedicada a retos de traducción.",
     "referencia": "Game Erauntsia · serie Eusplay",
     "fuente": "https://www.youtube.com/watch?v=eAhuLLMhcrc",
-    "cuerpo": "Pieza dedicada a retos de traducción.\n\n## Cómo llevarlo a un proyecto\n\nDistingue los problemas de significado de las restricciones de interfaz e implementación."
+    "cuerpo": "## Qué explica la fuente\n\nEl recurso aborda problemas que aparecen cuando se traduce un videojuego. Para orientar la lectura, conviene fijarse en los puntos donde el sentido de una cadena depende de su uso: quién habla, qué acaba de hacer el jugador o qué función cumple un mensaje breve. El artículo de Maitane Junguitu Dronda aporta contexto para el euskera desde la experiencia de Game Erauntsia y la disponibilidad de juegos en esa lengua.\n\n## Aplicación al diseño\n\nElige un mensaje de una sola palabra que se reutilice. Recorre las pantallas donde aparece y comprueba si necesita traducciones distintas para cada función.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada sobre el recurso.",
+    "puntosClave": [
+      "El contexto de cada cadena ayuda a resolver ambigüedades.",
+      "La experiencia comunitaria permite estudiar también la disponibilidad y la revisión de traducciones."
+    ],
+    "juegosAnalizados": false,
+    "juegos": [],
+    "materiales": [
+      {
+        "nombre": "Estudio sobre Game Erauntsia en Terminàlia",
+        "url": "https://doi.org/10.2436/20.2503.01.148"
+      },
+      {
+        "nombre": "Catálogo de videojuegos en euskera",
+        "url": "https://gamerauntsia.eus/jokoak/euskarazko-bideojokoak/"
+      }
+    ]
   },
   {
     "id": "lenguas-herramientas-traduccion",
@@ -10350,7 +10460,23 @@
     "resumen": "Material dedicado a herramientas de traducción comunes.",
     "referencia": "Game Erauntsia · serie Eusplay",
     "fuente": "https://www.youtube.com/watch?v=p-zVjSwNQoo",
-    "cuerpo": "Material dedicado a herramientas de traducción comunes.\n\n## Cómo llevarlo a un proyecto\n\nPiensa qué información necesita compartir el equipo para mantener consistencia entre versiones."
+    "cuerpo": "## Qué explica la fuente\n\nEl recurso se dedica a herramientas compartidas de traducción. El artículo sobre Game Erauntsia en Terminàlia describe, como contexto complementario, el uso de Weblate y la revisión humana de las cadenas. Esta perspectiva permite seguir un trabajo en el que intervienen varias personas y hace visible el estado de una decisión: propuesta, revisada o lista para integrarse. El resultado todavía se tiene que cotejar en el juego.\n\n## Aplicación al diseño\n\nHaz pasar un bloque de diez cadenas por traducción, revisión e integración. Comprueba si se puede rastrear quién detectó una ambigüedad y qué decisión llegó al juego.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada sobre el recurso.",
+    "puntosClave": [
+      "Una herramienta compartida ayuda a localizar decisiones pendientes y unificar términos.",
+      "El artículo complementario documenta Weblate en el contexto de Game Erauntsia."
+    ],
+    "juegosAnalizados": false,
+    "juegos": [],
+    "materiales": [
+      {
+        "nombre": "Estudio sobre Game Erauntsia en Terminàlia",
+        "url": "https://doi.org/10.2436/20.2503.01.148"
+      },
+      {
+        "nombre": "Foro de traducciones de Game Erauntsia",
+        "url": "https://gamerauntsia.eus/foroa/jokoen-itzulpenak/"
+      }
+    ]
   },
   {
     "id": "lenguas-musica",
@@ -10584,7 +10710,19 @@
     "resumen": "Robert Špoták expone un programa de apoyo a la creación multimedia en Game Days.",
     "referencia": "Game Days · intervenciones grabadas",
     "fuente": "https://www.youtube.com/watch?v=MxyHa4SPEjA",
-    "cuerpo": "Robert Špoták expone un programa de apoyo a la creación multimedia en Game Days.\n\n## Cómo llevarlo a un proyecto\n\nÚsalo para observar cómo se delimita, describe y justifica un proyecto."
+    "cuerpo": "## Qué explica la fuente\n\nEn Game Days se presentan mecanismos de apoyo público a la creación de videojuegos. La grabación localizada del programa 1.7 del Fondo Eslovaco para el Apoyo a las Artes identifica a Jozef Kovalčik y Róbert Špoták y documenta el apoyo a juegos digitales. El interés de la ficha está en entender cómo una institución describe el ámbito que financia. Los requisitos, importes y plazos se deben contrastar con las bases de cada edición.\n\n## Aplicación al diseño\n\nRevisa una convocatoria y escribe para cada requisito qué documento de tu proyecto permite comprobarlo, qué información falta y quién puede aportarla.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada sobre el recurso.",
+    "puntosClave": [
+      "La grabación de Game Days documenta el programa de juegos digitales del fondo.",
+      "Las condiciones aplicables se consultan en las bases de la edición pertinente."
+    ],
+    "juegosAnalizados": false,
+    "juegos": [],
+    "materiales": [
+      {
+        "nombre": "Game Days 2021: presentación del programa 1.7 con Jozef Kovalčik y Róbert Špoták",
+        "url": "https://www.youtube.com/watch?v=NVAcz5VlBw8"
+      }
+    ]
   },
   {
     "id": "lenguas-uefn-proyecto",
@@ -11029,7 +11167,13 @@
     "resumen": "Trabajo sobre la representación del espacio en el medio.",
     "referencia": "Universidad de Zagreb · repositorio académico",
     "fuente": "https://zir.nsk.hr/islandora/object/ffzg%3A1850/datastream/PDF/download",
-    "cuerpo": "Trabajo sobre la representación del espacio en el medio.\n\n## Cómo llevarlo a un proyecto\n\nDistingue un área visible de un área que el jugador puede recorrer e interpretar."
+    "cuerpo": "## Qué explica la fuente\n\nEl registro remite a un trabajo en croata sobre la representación del espacio en videojuegos. El tema permite preguntar cómo un lugar llega a ser reconocible para quien juega y qué papel desempeña la posibilidad de recorrerlo. Para leerlo desde diseño conviene atender a dos planos: lo que la imagen muestra en cada momento y lo que el juego permite hacer en ese lugar. El texto completo queda pendiente de cotejo.\n\n## Aplicación al diseño\n\nCaptura el mismo lugar desde dos entradas. Dibuja las rutas que cada imagen parece ofrecer y comprueba cuáles existen al jugar.\n\n## Juegos mencionados\n\nLos títulos que pueda citar el trabajo quedan pendientes de cotejo con el texto completo.",
+    "puntosClave": [
+      "El objeto registrado es la representación del espacio en el medio.",
+      "El encuadre y el recorrido son dos aspectos que se pueden examinar al estudiar una escena."
+    ],
+    "juegosAnalizados": false,
+    "juegos": []
   },
   {
     "id": "lenguas-proceso-croata",
@@ -11113,7 +11257,28 @@
     "resumen": "Conversación en portugués con Ivan Barroso sobre creatividad, formación y trabajo en equipo.",
     "referencia": "Conversaciones grabadas sobre diseño y producción",
     "fuente": "https://www.youtube.com/watch?v=A4WNZFYDK90",
-    "cuerpo": "Conversación en portugués con Ivan Barroso sobre creatividad, formación y trabajo en equipo.\n\n## Cómo llevarlo a un proyecto\n\nSigue una decisión de diseño desde la idea hasta su discusión con otras disciplinas."
+    "cuerpo": "## Qué explica la fuente\n\nEn el pódcast universitario Direta Sem Café, Ivan Barroso conversa sobre la enseñanza superior de los videojuegos y las oportunidades y dificultades de estudiar el medio. El episodio relaciona la formación con la creatividad y el trabajo en equipo, y presenta proyectos de alumnado de la Universidade Lusófona. La descripción identifica trabajos sobre los descubrimientos portugueses y Monsanto, que sirven para situar la discusión en experiencias concretas de producción universitaria.\n\n## Aplicación al diseño\n\nPide a un equipo que explique qué aportó cada disciplina a una misma escena jugable y qué cambios requirieron ponerse de acuerdo.",
+    "puntosClave": [
+      "La conversación discute la formación superior desde la experiencia de un docente.",
+      "Los proyectos estudiantiles dan un contexto concreto a la discusión sobre trabajo colectivo."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Proyecto sobre los descubrimientos portugueses",
+        "observacion": "Proyecto estudiantil citado en la descripción del episodio."
+      },
+      {
+        "nombre": "Monsanto",
+        "observacion": "Proyecto estudiantil citado en la descripción del episodio."
+      }
+    ],
+    "materiales": [
+      {
+        "nombre": "Perfil académico de Ivan Barroso",
+        "url": "https://hei-lab.ulusofona.pt/people/ivan-lopes-barroso"
+      }
+    ]
   },
   {
     "id": "lenguas-pina-diseno",
@@ -11124,7 +11289,19 @@
     "resumen": "Conversación con Filipe Pina sobre formación en game design.",
     "referencia": "Conversaciones grabadas sobre diseño y producción",
     "fuente": "https://www.youtube.com/watch?v=WnNym2gBFOw",
-    "cuerpo": "Conversación con Filipe Pina sobre formación en game design.\n\n## Cómo llevarlo a un proyecto\n\nIdentifica qué ejercicios apuntan a escribir reglas y cuáles a observar interacciones reales."
+    "cuerpo": "## Qué explica la fuente\n\nFilipe Pina, docente y productor, presenta en MODO PlayStation el posgrado de Game Design del IADE, Universidade Europeia. Es una entrevista sobre un programa concreto y permite entender su orientación profesional desde la voz de alguien vinculado a él. Como lectura complementaria, una entrevista a Pina sobre otro curso del IADE explica el empleo de Dreams en PlayStation 4 para enseñar conceptos mediante práctica. Conviene mantener diferenciados ambos recursos y sus respectivos programas.\n\n## Aplicación al diseño\n\nAl revisar un programa formativo, localiza qué proyectos se producen y en qué momentos se practica el ciclo de prototipar, observar y revisar.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada sobre el recurso.",
+    "puntosClave": [
+      "La entrevista gira en torno al posgrado concreto del IADE.",
+      "La entrevista complementaria ilustra una forma de enseñar diseño que se apoya en la creación jugable."
+    ],
+    "juegosAnalizados": false,
+    "juegos": [],
+    "materiales": [
+      {
+        "nombre": "Entrevista sobre la enseñanza con Dreams en otro curso del IADE",
+        "url": "https://tek.sapo.pt/noticias/computadores/artigos/a-iade-ja-iniciou-um-curso-de-design-de-videojogos-e-a-principal-ferramenta-e-o-dreams-na-playstation-4/"
+      }
+    ]
   },
   {
     "id": "lenguas-dialogo-varen",
@@ -11276,7 +11453,23 @@
     "resumen": "Grabación de la charla de Donostitron recogida por Game Erauntsia.",
     "referencia": "Game Erauntsia · materiales de divulgación",
     "fuente": "https://www.youtube.com/watch?v=Ra-Jr1bB_QY",
-    "cuerpo": "Grabación de la charla de Donostitron recogida por Game Erauntsia.\n\n## Cómo llevarlo a un proyecto\n\nLee la presentación para ver cómo se explica el alcance de una iniciativa local a su público."
+    "cuerpo": "## Qué explica la fuente\n\nEl archivo de Game Erauntsia recoge una charla de Donostitron de noviembre de 2016. La programación de la jam de ese año, organizada por Tabakalera y Santa Clara Games, incluye una intervención de Game Erauntsia y sitúa el encuentro dentro de una iniciativa para visibilizar el videojuego independiente local. La ficha sirve para entender el contexto en el que se presenta un proyecto comunitario y el papel de los encuentros presenciales en su difusión.\n\n## Aplicación al diseño\n\nPresenta una iniciativa local en una página. Concreta a quién se dirige, qué actividad ofrece y cómo puede participar alguien que acaba de conocerla.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada sobre el recurso.",
+    "puntosClave": [
+      "El archivo de Game Erauntsia identifica la charla y la fecha.",
+      "La programación de la jam permite ubicar el encuentro en la escena independiente local."
+    ],
+    "juegosAnalizados": false,
+    "juegos": [],
+    "materiales": [
+      {
+        "nombre": "Archivo audiovisual de Game Erauntsia",
+        "url": "https://gamerauntsia.eus/ekimenak/bideoak/"
+      },
+      {
+        "nombre": "Programa de DonostiTron Jam 2016",
+        "url": "https://www.youtube.com/watch?v=jExOCL5C0KM"
+      }
+    ]
   },
   {
     "id": "lenguas-retos-plataformas-digitales",
@@ -11287,6 +11480,22 @@
     "resumen": "Mesa redonda recogida por Game Erauntsia sobre el euskera en plataformas digitales.",
     "referencia": "Game Erauntsia · materiales de divulgación",
     "fuente": "https://www.youtube.com/watch?v=PQGHYpLURaw",
-    "cuerpo": "Mesa redonda recogida por Game Erauntsia sobre el euskera en plataformas digitales.\n\n## Cómo llevarlo a un proyecto\n\nUsa el debate para plantear dónde se descubre una versión localizada y qué barreras impiden llegar a ella."
+    "cuerpo": "## Qué explica la fuente\n\nGame Erauntsia archiva esta mesa redonda de marzo de 2021 sobre los retos del euskera en plataformas digitales. El tema es relevante para videojuegos porque una versión localizada tiene una presencia desigual según dónde se pueda encontrar, cómo se identifique el idioma y qué pasos requiera usarlo. El catálogo de la asociación complementa el debate con casos de juegos disponibles en euskera y distingue las traducciones que se instalan aparte.\n\n## Aplicación al diseño\n\nHaz el recorrido de una persona que busca jugar en euskera. Registra desde qué página descubre la opción y en qué paso confirma que puede activarla.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada sobre el recurso.",
+    "puntosClave": [
+      "La mesa aborda el lugar del euskera en las plataformas digitales.",
+      "El catálogo complementario permite ver cómo cambia el acceso entre un idioma incorporado al juego y una traducción que se instala aparte."
+    ],
+    "juegosAnalizados": false,
+    "juegos": [],
+    "materiales": [
+      {
+        "nombre": "Archivo audiovisual de Game Erauntsia",
+        "url": "https://gamerauntsia.eus/ekimenak/bideoak/"
+      },
+      {
+        "nombre": "Catálogo de videojuegos en euskera",
+        "url": "https://gamerauntsia.eus/jokoak/euskarazko-bideojokoak/"
+      }
+    ]
   }
 ]

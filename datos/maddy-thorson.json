@@ -1,0 +1,61 @@
+[
+  {
+    "id": "maddy-thorson-general",
+    "titulo": "Maddy Thorson",
+    "tema": "Diseño de videojuegos",
+    "formato": "Serie",
+    "idioma": "Inglés",
+    "resumen": "Diseño de niveles y control en Celeste.",
+    "cuerpo": "## Qué reúne la colección\n\nDiseñar las pantallas de Celeste · Las concesiones del control de Celeste",
+    "puntosClave": [
+      "Separar el diseño de pantallas del orden de la zona permite revisar el ritmo a dos escalas."
+    ],
+    "fuente": "https://www.youtube.com/watch?v=4RlpMhBKNr0",
+    "referencia": "Maddy Thorson"
+  },
+  {
+    "id": "maddy-thorson-niveles",
+    "titulo": "Diseñar las pantallas de Celeste",
+    "tema": "Diseño de niveles",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Thorson explica cómo se diseñaron más de 300 pantallas exigentes y cómo se agruparon en zonas de la montaña.",
+    "cuerpo": "## Qué explica la fuente\n\nThorson explica cómo se diseñaron más de 300 pantallas exigentes y cómo se agruparon en zonas de la montaña. La charla trata las herramientas para construirlas y la integración de momentos narrativos a lo largo del recorrido.\n\n## Aplicación al diseño\n\nDiseña tres pantallas en torno al mismo movimiento. Cambia primero sus condiciones y luego su orden. Pide a alguien que las juegue y registra en qué pantalla entiende la regla y en cuál empieza a usarla sin ayuda.",
+    "puntosClave": [
+      "Separar el diseño de pantallas del orden de la zona permite revisar el ritmo a dos escalas."
+    ],
+    "juegos": [
+      {
+        "nombre": "Celeste",
+        "observacion": "Caso tratado o citado en la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://www.youtube.com/watch?v=4RlpMhBKNr0",
+    "referencia": "Maddy Thorson",
+    "video": "https://www.youtube.com/watch?v=4RlpMhBKNr0",
+    "revisado": true
+  },
+  {
+    "id": "maddy-thorson-control",
+    "titulo": "Las concesiones del control de Celeste",
+    "tema": "Controles",
+    "formato": "Artículo",
+    "idioma": "Inglés",
+    "resumen": "GameSpot recoge una explicación de Thorson sobre los márgenes que el juego concede al saltar.",
+    "cuerpo": "## Qué explica la fuente\n\nGameSpot recoge una explicación de Thorson sobre los márgenes que el juego concede al saltar. Entre ellos se distinguen la ventana que permite saltar tras dejar un borde y la que conserva la pulsación si llega antes del aterrizaje.\n\n## Aplicación al diseño\n\nEn el mismo hueco prueba por separado una pulsación justo después del borde y otra justo antes de tocar el suelo. Desactiva una ayuda cada vez y registra qué intentos dejan de funcionar.",
+    "puntosClave": [
+      "El margen tras el borde y el búfer previo al aterrizaje responden a situaciones distintas."
+    ],
+    "juegos": [
+      {
+        "nombre": "Celeste",
+        "observacion": "Caso tratado o citado en la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://www.gamespot.com/articles/celeste-dev-explains-how-they-made-their-game-feel/1100-6474775/",
+    "referencia": "Maddy Thorson",
+    "revisado": true
+  }
+]

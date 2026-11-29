@@ -1118,3 +1118,36 @@ body { padding-bottom: 60px; }
 .leyenda-conceptos button:focus-visible { outline: 2px solid var(--tema-acento); outline-offset: 2px; }
 [data-area-diseno="aprendizaje"] { --tema-fondo: #f3ead3; --tema-panel: #fbf4df; --tema-acento: #72520c; --tema-linea: #b6a076; }
 [data-tema="oscuro"] [data-area-diseno="aprendizaje"] { --tema-fondo: #3d3523; --tema-panel: #332c1c; --tema-acento: #eed098; --tema-linea: #7c6a4a; }
+
+/* Superficie compartida por las tarjetas de Cómo se juega. */
+:is(main.marco, #novedades) :is(
+  .ficha, .tarjeta-editorial, .ficha-coleccion, .ruta-inicio,
+  .carrusel-pieza, #catalogo .rejilla-creativos > a, .areas > a,
+  #catalogo.biblioteca-estanteria .lomo-coleccion, #catalogo #resultados > .ficha-biblioteca[data-area-diseno]
+) {
+  --tarjeta-acento: var(--color-novedad, var(--tema-acento, var(--acento)));
+  --tarjeta-base: var(--tema-panel, var(--papel));
+  --tarjeta-fondo: color-mix(in srgb, var(--tarjeta-acento) 10%, var(--tarjeta-base));
+  border: 1px solid var(--tema-linea, var(--linea));
+  border-inline-start: 4px solid var(--tarjeta-acento);
+  border-radius: .55rem;
+  background: linear-gradient(135deg, var(--tarjeta-fondo), var(--tarjeta-base) 85%);
+  color: var(--tinta);
+  box-shadow: 0 2px 0 color-mix(in srgb, var(--tarjeta-acento) 15%, transparent);
+}
+:is(main.marco, #novedades) :is(.rejilla-creativos > a, .lomo-coleccion) {
+  --tarjeta-acento: var(--color-creativo, var(--cubierta, var(--acento)));
+}
+main.marco .lomo-coleccion span { color: var(--tinta); }
+main.marco .rejilla-creativos > a { color: var(--tinta); }
+main.marco :is(.ficha, .tarjeta-editorial, .ficha-coleccion, .ruta-inicio) :is(h2, h3) {
+  font-family: var(--titulares);
+  letter-spacing: -.035em;
+}
+:is(main.marco, #novedades) :is(
+  .ficha, .tarjeta-editorial, .ficha-coleccion, .ruta-inicio,
+  .carrusel-pieza, #catalogo .rejilla-creativos > a, .areas > a,
+  #catalogo.biblioteca-estanteria .lomo-coleccion, #catalogo #resultados > .ficha-biblioteca[data-area-diseno]
+):is(:hover, :focus-within) {
+  border-color: var(--tarjeta-acento);
+}

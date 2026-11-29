@@ -1,0 +1,127 @@
+[
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "daniel-mullins-general",
+    "titulo": "Daniel Mullins y los juegos que cambian de reglas",
+    "formato": "Serie",
+    "tema": "Diseño de videojuegos",
+    "resumen": "Mullins examina prototipos de jam, secretos y cambios de reglas en torno a Inscryption, Pony Island y The Hex.",
+    "cuerpo": "## Qué explica la fuente\n\nMullins examina prototipos de jam, secretos y cambios de reglas en torno a Inscryption, Pony Island y The Hex. Las fichas indican si el vídeo puede revelar partes que conviene descubrir jugando.\n\n## Aplicación al diseño\n\nDiseña una regla que el jugador pueda aprender pronto y prepara un giro que la cambie. Prueba si, después de sorprenderse, puede explicar qué señal anticipaba la nueva regla.",
+    "puntosClave": [
+      "La charla conecta decisiones narrativas con alcance y pruebas.",
+      "Compara el giro por lo que permite hacer tras la revelación."
+    ],
+    "juegos": [
+      {
+        "nombre": "Inscryption",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Pony Island",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "The Hex",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "referencia": "Daniel Mullins",
+    "fuente": "https://www.youtube.com/channel/UCSoEJPagoa5RZlchcvTtbEA"
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "daniel-mullins-3pzkab0ncaw",
+    "titulo": "Secretos, giros y prototipos de Inscryption",
+    "formato": "Vídeo",
+    "tema": "Diseño narrativo",
+    "resumen": "En Vancouver Game Dev Series, Mullins habla de los orígenes de Inscryption, el vídeo de acción real y su relación con los ARG.",
+    "cuerpo": "## Aviso de destripes\n\nEl vídeo puede revelar partes de los juegos tratados.\n\n## Qué explica la fuente\n\nEn Vancouver Game Dev Series, Mullins habla de los orígenes de Inscryption, el vídeo de acción real y su relación con los ARG. Las preguntas del público abordan el equilibrio de los puzles, el alcance y los cambios en el bucle de juego.\n\n## Aplicación al diseño\n\nDibuja qué sabe el jugador antes y después de un cambio de reglas. Prueba si puede avanzar sin descubrir el secreto opcional y si las pistas siguen siendo interpretables después.",
+    "puntosClave": [
+      "La charla conecta decisiones narrativas con alcance y pruebas."
+    ],
+    "juegos": [
+      {
+        "nombre": "Inscryption",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Pony Island",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "referencia": "Daniel Mullins · Vancouver Game Dev Series",
+    "video": "https://www.youtube.com/watch?v=3PZkAB0NCAw",
+    "fuente": "https://www.youtube.com/watch?v=3PZkAB0NCAw",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "daniel-mullins-4qppabhfzzw",
+    "titulo": "De Inscryption a Pony Island 2",
+    "formato": "Vídeo",
+    "tema": "Producción",
+    "resumen": "La entrevista recorre el trabajo independiente de Mullins con Inscryption, The Hex y Pony Island y recoge una conversación sobre Pony Island 2.",
+    "cuerpo": "## Aviso de destripes\n\nEl vídeo puede revelar partes de los juegos tratados.\n\n## Qué explica la fuente\n\nLa entrevista recorre el trabajo independiente de Mullins con Inscryption, The Hex y Pony Island y recoge una conversación sobre Pony Island 2. Permite contrastar cómo cambia el papel de la sorpresa cuando el público ya conoce el tipo de juegos que suele hacer.\n\n## Aplicación al diseño\n\nElige una revelación de un proyecto y anota qué interacción cambia con ella. Pide a alguien que pruebe el giro y observe si modifica sus decisiones tras descubrirlo.",
+    "puntosClave": [
+      "Compara el giro por lo que permite hacer tras la revelación."
+    ],
+    "juegos": [
+      {
+        "nombre": "Inscryption",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Pony Island",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "The Hex",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Pony Island 2: Panda Circus",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "referencia": "Daniel Mullins · Entrevista a Daniel Mullins",
+    "video": "https://www.youtube.com/watch?v=4qppaBHFzzw",
+    "fuente": "https://www.youtube.com/watch?v=4qppaBHFzzw",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "daniel-mullins-1027609",
+    "titulo": "Del prototipo de jam a Inscryption",
+    "formato": "Vídeo",
+    "tema": "Prototipado",
+    "resumen": "En el postmortem de GDC, Mullins reconstruye cómo amplió un prototipo de jam hasta convertirlo en Inscryption.",
+    "cuerpo": "## Aviso de destripes\n\nEl vídeo puede revelar partes de los juegos tratados.\n\n## Qué explica la fuente\n\nEn el postmortem de GDC, Mullins reconstruye cómo amplió un prototipo de jam hasta convertirlo en Inscryption. Explica las referencias y objetivos de diseño y cómo consiguió el aspecto del juego con un presupuesto limitado. Las diapositivas permiten volver sobre las decisiones que describe.\n\n## Aplicación al diseño\n\nReduce un prototipo a una regla que pueda sostener una partida corta. Antes de añadir otra capa, comprueba qué parte de esa regla sigue siendo reconocible para alguien que juega por primera vez.",
+    "puntosClave": [
+      "El desarrollo parte de una interacción ya jugable y amplía su contexto."
+    ],
+    "juegos": [
+      {
+        "nombre": "Inscryption",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Sacrifices Must Be Made",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "referencia": "Daniel Mullins · GDC 2022",
+    "video": "https://gdcvault.com/play/1027609/Independent-Games-Summit-Sacrifices-Were",
+    "fuente": "https://gdcvault.com/play/1027609/Independent-Games-Summit-Sacrifices-Were",
+    "revisado": true,
+    "materiales": [
+      {
+        "nombre": "Diapositivas de la charla",
+        "url": "https://media.gdcvault.com/GDC%2B2022/Speaker%2BSlides/GDC22_Inscryption_Post-Mortem.pdf"
+      }
+    ]
+  }
+]

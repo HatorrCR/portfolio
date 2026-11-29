@@ -1123,7 +1123,7 @@ body { padding-bottom: 60px; }
 :is(main.marco, #novedades) :is(
   .ficha, .tarjeta-editorial, .ficha-coleccion, .ruta-inicio,
   .carrusel-pieza, #catalogo .rejilla-creativos > a, .areas > a,
-  #catalogo.biblioteca-estanteria .lomo-coleccion, #catalogo #resultados > .ficha-biblioteca[data-area-diseno]
+  #catalogo #resultados > .ficha-biblioteca[data-area-diseno]
 ) {
   --tarjeta-acento: var(--color-novedad, var(--tema-acento, var(--acento)));
   --tarjeta-base: var(--tema-panel, var(--papel));
@@ -1135,10 +1135,9 @@ body { padding-bottom: 60px; }
   color: var(--tinta);
   box-shadow: 0 2px 0 color-mix(in srgb, var(--tarjeta-acento) 15%, transparent);
 }
-:is(main.marco, #novedades) :is(.rejilla-creativos > a, .lomo-coleccion) {
+:is(main.marco, #novedades) :is(.rejilla-creativos > a) {
   --tarjeta-acento: var(--color-creativo, var(--cubierta, var(--acento)));
 }
-main.marco .lomo-coleccion span { color: var(--tinta); }
 main.marco .rejilla-creativos > a { color: var(--tinta); }
 main.marco :is(.ficha, .tarjeta-editorial, .ficha-coleccion, .ruta-inicio) :is(h2, h3) {
   font-family: var(--titulares);
@@ -1147,7 +1146,7 @@ main.marco :is(.ficha, .tarjeta-editorial, .ficha-coleccion, .ruta-inicio) :is(h
 :is(main.marco, #novedades) :is(
   .ficha, .tarjeta-editorial, .ficha-coleccion, .ruta-inicio,
   .carrusel-pieza, #catalogo .rejilla-creativos > a, .areas > a,
-  #catalogo.biblioteca-estanteria .lomo-coleccion, #catalogo #resultados > .ficha-biblioteca[data-area-diseno]
+  #catalogo #resultados > .ficha-biblioteca[data-area-diseno]
 ):is(:hover, :focus-within) {
   border-color: var(--tarjeta-acento);
 }

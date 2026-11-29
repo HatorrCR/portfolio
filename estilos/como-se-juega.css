@@ -1090,3 +1090,15 @@ body { padding-bottom: 60px; }
   #novedades .novedades-portada { grid-template-columns: minmax(0, 1fr); }
   #novedades .ficha { min-block-size: 5.75rem; }
 }
+
+#lectura.lectura-rutas { max-width: none; }
+.rutas-inicio { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ruta-inicio { display: flex; flex-direction: column; }
+.ruta-inicio .ruta-practica { margin-block-start: auto; }
+.ruta-inicio ol { margin-block-end: .85rem; }
+.ruta-inicio[data-area-diseno="aprendizaje"] { --tema-fondo: #f3ead3; --tema-acento: #72520c; --tema-linea: #b6a076; }
+.ruta-inicio[data-area-diseno="dificultad"] { --tema-fondo: #f2e4ee; --tema-acento: #764365; --tema-linea: #b99aaf; }
+[data-tema="oscuro"] .ruta-inicio[data-area-diseno="aprendizaje"] { --tema-fondo: #3d3523; --tema-acento: #eed098; --tema-linea: #7c6a4a; }
+[data-tema="oscuro"] .ruta-inicio[data-area-diseno="dificultad"] { --tema-fondo: #3d2b40; --tema-acento: #edc2e2; --tema-linea: #775977; }
+@media (max-width: 840px) { .rutas-inicio { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 540px) { .rutas-inicio { grid-template-columns: minmax(0, 1fr); } }

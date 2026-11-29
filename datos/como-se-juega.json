@@ -11588,5 +11588,304 @@
         "url": "https://gamerauntsia.eus/jokoak/euskarazko-bideojokoak/"
       }
     ]
+  },
+  {
+    "id": "metodo-probar-hud",
+    "titulo": "Evaluar si un indicador se lee a tiempo",
+    "seccionAcademica": "metodos",
+    "ultimaRevision": "2026-11-29",
+    "tema": "Interfaz e interacción",
+    "formato": "Método de evaluación",
+    "editorial": true,
+    "idioma": "Español",
+    "resumen": "Una prueba para saber si el indicador ayuda a actuar antes de que pase la oportunidad.",
+    "cuerpo": "## Preparación\n\nElige una decisión concreta, como recargar antes de entrar en una zona. Define qué acción demuestra que se leyó el indicador y prepara dos versiones que cambien solo su posición o presentación.\n\n## Procedimiento\n\nMantén igual el encuentro y el estado inicial. Si cada participante ve las dos variantes, alterna el orden y usa encuentros equivalentes para reducir el aprendizaje.\n\n## Qué registrar\n\nAnota si actuó a tiempo, si interpretó mal el dato y si tuvo que detenerse a buscarlo. Pregunta qué le hizo decidir después del intento.\n\n## Cómo interpretar el resultado\n\nAnaliza cada dato por separado. Los experimentos de referencia obtuvieron resultados distintos para salud y munición, así que una mejora en un indicador no valida el HUD entero. [1]",
+    "materiales": [
+      {
+        "nombre": "Peacocke et al. (2018) · Cuatro experimentos sobre indicadores",
+        "url": "https://doi.org/10.1016/j.entcom.2018.01.003"
+      }
+    ],
+    "relacionadas": [
+      "prioridad-hud",
+      "diagnostico-hud-ignorado",
+      "evidencia-hud-combate"
+    ]
+  },
+  {
+    "id": "metodo-probar-orientacion",
+    "titulo": "Medir orientación y recuerdo de una ruta",
+    "seccionAcademica": "metodos",
+    "ultimaRevision": "2026-11-29",
+    "tema": "Espacios y recorridos",
+    "formato": "Método de evaluación",
+    "editorial": true,
+    "idioma": "Español",
+    "resumen": "Separa llegar con ayuda de poder repetir el camino de memoria.",
+    "cuerpo": "## Preparación\n\nPrepara un recorrido con cruces y dos variantes del mismo mapa, con un hito visible en un cruce o sin él. Define qué giros cuentan como error.\n\n## Procedimiento\n\nDeja que cada participante haga una primera visita. Después pide repetirla sin indicación explícita. Mantén el punto de salida y evita corregir los errores durante la prueba.\n\n## Qué registrar\n\nCuenta giros erróneos, retrocesos y peticiones de ayuda en cada recorrido. Al terminar, pide que dibuje el cruce más difícil o lo describa.\n\n## Cómo interpretar el resultado\n\nUna ruta más rápida en la primera visita puede deberse a seguimiento de señales. La segunda permite observar recuerdo, aunque también refleja lo aprendido durante el primer recorrido. [1] [2]",
+    "materiales": [
+      {
+        "nombre": "Ruddle et al. (2011) · Experimentos con hitos",
+        "url": "https://doi.org/10.3758/s13421-010-0054-z"
+      },
+      {
+        "nombre": "Peacocke et al. (2018) · Cuatro experimentos sobre indicadores",
+        "url": "https://doi.org/10.1016/j.entcom.2018.01.003"
+      }
+    ],
+    "relacionadas": [
+      "hitos-orientacion",
+      "evidencia-orientacion-sin-minimapa"
+    ]
+  },
+  {
+    "id": "metodo-probar-reintentos",
+    "titulo": "Medir cuánto cuesta volver al reto",
+    "seccionAcademica": "metodos",
+    "ultimaRevision": "2026-11-29",
+    "tema": "Dificultad y equilibrio",
+    "formato": "Método de evaluación",
+    "editorial": true,
+    "idioma": "Español",
+    "resumen": "Compara puntos de control con el mismo obstáculo y mide cuánto tarda en volver un intento útil.",
+    "cuerpo": "## Preparación\n\nDuplica un tramo y cambia solo el punto de reaparición. Deja intactas las reglas, recursos y dificultad del obstáculo. Define cuándo se recupera el control y cuándo empieza un nuevo intento útil.\n\n## Procedimiento\n\nPrueba cada versión con personas que no conozcan el tramo. Da la misma instrucción inicial y fija un límite igual de tiempo para las sesiones.\n\n## Qué registrar\n\nMide desde el fallo hasta recuperar el control y hasta volver al obstáculo. Cuenta cuántos intentos llegan al reto y cuántas personas deciden parar.\n\n## Cómo interpretar el resultado\n\nSi la variante corta genera más intentos dentro del mismo tiempo, puedes atribuir parte de la diferencia al recorrido repetido. Comprueba si cambia también la tasa de éxito por intento antes de ajustar el obstáculo.",
+    "relacionadas": [
+      "reinicio-tras-fallar",
+      "diagnostico-reinicio-desanima"
+    ]
+  },
+  {
+    "id": "metodo-probar-senales-color",
+    "titulo": "Comprobar si una señal funciona sin distinguir sus colores",
+    "seccionAcademica": "metodos",
+    "ultimaRevision": "2026-11-29",
+    "tema": "Experiencia de usuario y accesibilidad",
+    "formato": "Método de evaluación",
+    "editorial": true,
+    "idioma": "Español",
+    "resumen": "Audita señales de estado y pon a prueba una alternativa con forma, icono o texto.",
+    "cuerpo": "## Preparación\n\nHaz una lista de decisiones que dependen del color, como identificar un equipo. Añade una segunda señal cuya forma se pueda reconocer sin distinguir el matiz. [1]\n\n## Procedimiento\n\nComprueba primero ambas señales en escenas con movimiento y fondos distintos. Usa una simulación para detectar problemas y, si puedes, prueba después con personas con deficiencias de visión del color.\n\n## Qué registrar\n\nAnota confusiones y acciones correctas bajo presión. Pide a cada persona que indique qué rasgo usó para reconocer el estado.\n\n## Cómo interpretar el resultado\n\nLa simulación sirve para detectar problemas potenciales. La prueba con jugadores ayuda a observar si la señal se interpreta a tiempo en condiciones reales.",
+    "materiales": [
+      {
+        "nombre": "W3C · WCAG 2.2, uso del color",
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+      }
+    ],
+    "relacionadas": [
+      "daltonismo-molina-medina",
+      "evidencia-senales-color"
+    ]
+  },
+  {
+    "id": "metodo-medir-retardo",
+    "titulo": "Medir el retardo entre una pulsación y su respuesta",
+    "seccionAcademica": "metodos",
+    "ultimaRevision": "2026-11-29",
+    "tema": "Respuesta y legibilidad",
+    "formato": "Método de evaluación",
+    "editorial": true,
+    "idioma": "Español",
+    "resumen": "Una medición reproducible de la respuesta visible, con margen de error y variación entre intentos.",
+    "cuerpo": "## Preparación\n\nElige una acción con una respuesta visual definida. Fija mando, pantalla, modo de imagen y tasa de fotogramas. Coloca una cámara de alta velocidad que permita ver un marcador físico del accionamiento y la pantalla en el mismo plano.\n\n## Procedimiento\n\nRepite la pulsación bajo las mismas condiciones. Para comparar versiones, mantén el montaje y cambia solo una opción, como la sincronización. Usa el mismo criterio para identificar la primera respuesta visible.\n\n## Qué registrar\n\nCuenta los fotogramas entre el marcador y la respuesta. Multiplica por la duración de un fotograma de cámara y comunica mediana, dispersión y resolución temporal.\n\n## Cómo interpretar el resultado\n\nEl gesto observado aproxima el momento en que se recibe la entrada. El resultado describe el montaje completo y permite comparar variantes sin atribuir automáticamente el retardo a un componente. [1] [2]",
+    "materiales": [
+      {
+        "nombre": "Liu y Claypool (2023) · Selección de blancos en un FPS experimental",
+        "url": "https://web.cs.wpi.edu/~claypool/papers/3d-selection-23/"
+      },
+      {
+        "nombre": "Durnez et al. (2022) · Latencia local en un juego de ejercicio",
+        "url": "https://web.cs.wpi.edu/~claypool/papers/spaz-22/"
+      }
+    ],
+    "relacionadas": [
+      "evidencia-latencia-control"
+    ]
+  },
+  {
+    "id": "metodo-probar-feedback",
+    "titulo": "Aislar el efecto de una señal audiovisual",
+    "seccionAcademica": "metodos",
+    "ultimaRevision": "2026-11-29",
+    "tema": "Respuesta y legibilidad",
+    "formato": "Método de evaluación",
+    "editorial": true,
+    "idioma": "Español",
+    "resumen": "Comprueba si un efecto facilita reconocer un impacto cuando la pantalla ya tiene varias señales.",
+    "cuerpo": "## Preparación\n\nDefine un evento difícil de distinguir, como acertar en medio de varios ataques. Cambia solo una capa del aviso, por ejemplo el destello. Conserva daño, tiempos y encuadre.\n\n## Procedimiento\n\nPresenta secuencias equivalentes con y sin esa capa. Alterna el orden y repite también cuando coincidan otros efectos.\n\n## Qué registrar\n\nPide que identifiquen si acertaron y a qué objetivo. Registra errores y tiempo de respuesta aparte de la valoración del impacto.\n\n## Cómo interpretar el resultado\n\nSi mejora la valoración y aumenta la confusión, tienes un resultado distinto para sensación y lectura. Los efectos que combina el estudio de referencia sirven para plantear hipótesis, y esta prueba aísla una capa concreta. [1]",
+    "materiales": [
+      {
+        "nombre": "Kao (2020) · The effects of juiciness in an action RPG",
+        "url": "https://doi.org/10.1016/j.entcom.2020.100359"
+      }
+    ],
+    "relacionadas": [
+      "juiciness-kao",
+      "evidencia-efectos-impacto"
+    ]
+  },
+  {
+    "id": "evidencia-tutoriales-transferencia",
+    "titulo": "¿Un tutorial más usado enseña mejor la regla?",
+    "seccionAcademica": "evidencia",
+    "ultimaRevision": "2026-11-29",
+    "tema": "Tutoriales y aprendizaje",
+    "formato": "Síntesis de evidencia",
+    "editorial": true,
+    "idioma": "Español",
+    "resumen": "La participación y la capacidad de aplicar una regla en un reto nuevo son medidas distintas.",
+    "cuerpo": "## Qué muestra la fuente\n\nAndersen y colaboradores compararon ocho diseños de tutorial en tres juegos. Foldit, el más complejo de la comparación, obtuvo mejoras de tiempo de juego. En Hello Worlds y Refraction no se observaron mejoras significativas de participación. [1]\n\n## Alcance y límites\n\nEl estudio mide participación y retención. Una tarea nueva sin ayuda responde a una pregunta diferente. Barnett y Ceci permiten precisar qué cambia entre la situación en la que se aprende y aquella donde se vuelve a utilizar la regla. [2]\n\n## Qué comprobar en tu juego\n\nRegistra por separado si alguien completa el tutorial y si logra aplicar su regla cuando cambian el recorrido o los objetos que la señalan.",
+    "materiales": [
+      {
+        "nombre": "Andersen et al. (2012) · Experimento sobre tutoriales",
+        "url": "https://grail.cs.washington.edu/projects/game-abtesting/chi2012/"
+      },
+      {
+        "nombre": "Barnett y Ceci (2002) · Taxonomía de la transferencia",
+        "url": "https://doi.org/10.1037/0033-2909.128.4.612"
+      }
+    ],
+    "relacionadas": [
+      "metodo-evaluar-tutorial",
+      "andersen-tutoriales-2012"
+    ],
+    "juegos": [
+      {
+        "nombre": "Foldit",
+        "observacion": "Caso estudiado en la fuente."
+      },
+      {
+        "nombre": "Hello Worlds",
+        "observacion": "Caso estudiado en la fuente."
+      },
+      {
+        "nombre": "Refraction",
+        "observacion": "Caso estudiado en la fuente."
+      }
+    ],
+    "juegosAnalizados": true
+  },
+  {
+    "id": "evidencia-hud-combate",
+    "titulo": "¿Cuándo conviene sacar información del HUD?",
+    "seccionAcademica": "evidencia",
+    "ultimaRevision": "2026-11-29",
+    "tema": "Interfaz e interacción",
+    "formato": "Síntesis de evidencia",
+    "editorial": true,
+    "idioma": "Español",
+    "resumen": "La mejor ubicación depende del dato y de cuándo se necesita durante la partida.",
+    "cuerpo": "## Qué muestra la fuente\n\nPeacocke y colaboradores separaron tareas de seguimiento de munición, lectura de salud, identificación del arma y navegación. La salud se leyó mejor con HUD, mientras que la munición favoreció formatos integrados o espaciales. En la identificación del arma, algunas variantes rindieron de forma parecida. [1]\n\n## Alcance y límites\n\nLas tareas estaban aisladas en un FPS experimental. La lectura de un indicador durante un combate con varias señales puede plantear otras demandas.\n\n## Qué comprobar en tu juego\n\nEscoge primero qué dato debe leer el jugador y en qué momento. Compara dos posiciones conservando la información y el momento en que aparece.",
+    "materiales": [
+      {
+        "nombre": "Peacocke et al. (2018) · Cuatro experimentos sobre indicadores",
+        "url": "https://doi.org/10.1016/j.entcom.2018.01.003"
+      }
+    ],
+    "relacionadas": [
+      "academico-hud-types",
+      "metodo-probar-hud"
+    ]
+  },
+  {
+    "id": "evidencia-senales-color",
+    "titulo": "¿Basta con cambiar los colores de una interfaz?",
+    "seccionAcademica": "evidencia",
+    "ultimaRevision": "2026-11-29",
+    "tema": "Experiencia de usuario y accesibilidad",
+    "formato": "Síntesis de evidencia",
+    "editorial": true,
+    "idioma": "Español",
+    "resumen": "Una señal redundante permite recuperar información que el matiz por sí solo puede ocultar.",
+    "cuerpo": "## Qué muestra la fuente\n\nEl criterio 1.4.1 de WCAG pide que el color no sea el único medio visual para comunicar información. Forma y texto son alternativas posibles. Es un criterio de accesibilidad web que puede orientar la revisión de una interfaz de juego. [1]\n\n## Alcance y límites\n\nLa recomendación define una propiedad de la señal. El documento no aporta un experimento que permita predecir tiempos de reconocimiento en movimiento.\n\n## Qué comprobar en tu juego\n\nSi dos equipos se distinguen por color, incorpora un símbolo o silueta y comprueba si se reconoce durante la acción donde esa diferencia importa.",
+    "materiales": [
+      {
+        "nombre": "W3C · WCAG 2.2, uso del color",
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+      }
+    ],
+    "relacionadas": [
+      "metodo-probar-senales-color",
+      "daltonismo-molina-medina"
+    ]
+  },
+  {
+    "id": "evidencia-latencia-control",
+    "titulo": "¿Cuándo empieza a importar el retardo de una entrada?",
+    "seccionAcademica": "evidencia",
+    "ultimaRevision": "2026-11-29",
+    "tema": "Respuesta y legibilidad",
+    "formato": "Síntesis de evidencia",
+    "editorial": true,
+    "idioma": "Español",
+    "resumen": "Dos estudios muestran por qué el efecto depende de la tarea y el montaje.",
+    "cuerpo": "## Qué muestra la fuente\n\nLiu y Claypool encontraron que la latencia afectaba al tiempo necesario para seleccionar un blanco en su FPS experimental. Las valoraciones subjetivas de experiencia también cambiaron. [1]\n\n## Alcance y límites\n\nEn el juego de ejercicio de Durnez y colaboradores, el rendimiento y la experiencia empeoraron al añadir latencia, aunque sus acciones toleraban retrasos mucho mayores. Los resultados pertenecen a tareas, dispositivos y configuraciones distintas. [2]\n\n## Qué comprobar en tu juego\n\nMide una acción frecuente de tu prototipo y añade retraso de manera controlada. Separa fallos medibles de la percepción de respuesta.",
+    "materiales": [
+      {
+        "nombre": "Liu y Claypool (2023) · Selección de blancos en un FPS experimental",
+        "url": "https://web.cs.wpi.edu/~claypool/papers/3d-selection-23/"
+      },
+      {
+        "nombre": "Durnez et al. (2022) · Latencia local en un juego de ejercicio",
+        "url": "https://web.cs.wpi.edu/~claypool/papers/spaz-22/"
+      }
+    ],
+    "relacionadas": [
+      "metodo-medir-retardo"
+    ],
+    "juegos": [
+      {
+        "nombre": "Spaz!",
+        "observacion": "Caso estudiado en la fuente."
+      }
+    ],
+    "juegosAnalizados": true
+  },
+  {
+    "id": "evidencia-ajuste-dificultad",
+    "titulo": "¿Conviene adaptar la dificultad durante la partida?",
+    "seccionAcademica": "evidencia",
+    "ultimaRevision": "2026-11-29",
+    "tema": "Dificultad y equilibrio",
+    "formato": "Síntesis de evidencia",
+    "editorial": true,
+    "idioma": "Español",
+    "resumen": "La experiencia previa y la habilidad medida pueden orientar ajustes distintos.",
+    "cuerpo": "## Qué muestra la fuente\n\nUn experimento con 90 participantes comparó dificultad fija y adaptativa en un mismo juego. Sus resultados relacionaron el disfrute con un ajuste acorde a la experiencia previa, incluso frente a una adaptación basada en la habilidad medida. [1]\n\n## Alcance y límites\n\nHunicke presentó Hamlet como evaluación preliminar de un sistema adaptativo. Ambas fuentes se refieren a implementaciones concretas y dejan abierta la decisión sobre qué se ajusta y cuándo se vuelve visible el cambio. [2]\n\n## Qué comprobar en tu juego\n\nCompara una ayuda elegida por el jugador con un ajuste automático sobre una sola variable. Registra éxito, percepción de control y si la adaptación cambia la estrategia.",
+    "materiales": [
+      {
+        "nombre": "An investigation of the effects of game difficulty on player enjoyment (2013) · Experimento con 90 participantes",
+        "url": "https://doi.org/10.1016/j.entcom.2012.09.001"
+      },
+      {
+        "nombre": "Hunicke (2005) · Prototipo de ajuste dinámico de dificultad",
+        "url": "https://doi.org/10.1145/1178477.1178573"
+      }
+    ],
+    "relacionadas": [
+      "reinicio-tras-fallar",
+      "metodo-probar-reintentos"
+    ]
+  },
+  {
+    "id": "evidencia-efectos-impacto",
+    "titulo": "¿Más efectos hacen más claro un ataque?",
+    "seccionAcademica": "evidencia",
+    "ultimaRevision": "2026-11-29",
+    "tema": "Respuesta y legibilidad",
+    "formato": "Síntesis de evidencia",
+    "editorial": true,
+    "idioma": "Español",
+    "resumen": "Una presentación más intensa y una señal más fácil de leer pueden producir resultados distintos.",
+    "cuerpo": "## Qué muestra la fuente\n\nKao estudió la respuesta audiovisual en un RPG de acción bajo distintas condiciones de intensidad. El trabajo permite preguntar cómo cambia la experiencia cuando varía el conjunto de efectos. [1]\n\n## Alcance y límites\n\nUn nivel de intensidad agrupa decisiones visuales y sonoras. La comparación entre versiones no atribuye el resultado a un destello, sonido o animación individual.\n\n## Qué comprobar en tu juego\n\nFija cámara y reglas del ataque. Varía solo una señal de contacto y registra si se reconoce el acierto además de preguntar cómo se siente.",
+    "materiales": [
+      {
+        "nombre": "Kao (2020) · The effects of juiciness in an action RPG",
+        "url": "https://doi.org/10.1016/j.entcom.2020.100359"
+      }
+    ],
+    "relacionadas": [
+      "juiciness-kao",
+      "metodo-probar-feedback"
+    ]
   }
 ]

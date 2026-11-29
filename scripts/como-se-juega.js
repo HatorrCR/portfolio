@@ -36,7 +36,12 @@ const creatorCollections = [
   {key: 'enrique-colinet', name: 'Enrique Colinet', file: 'datos/enrique-colinet.json', general: 'enrique-colinet-general'},
   {key: 'jon-ingold', name: 'Jon Ingold', file: 'datos/jon-ingold.json', general: 'jon-ingold-general'},
   {key: 'nina-freeman', name: 'Nina Freeman', file: 'datos/nina-freeman.json', general: 'nina-freeman-general'},
-  {key: 'lucas-pope', name: 'Lucas Pope', file: 'datos/lucas-pope.json', general: 'lucas-pope-general'}
+  {key: 'lucas-pope', name: 'Lucas Pope', file: 'datos/lucas-pope.json', general: 'lucas-pope-general'},
+  {key: 'maddy-thorson', name: 'Maddy Thorson', file: 'datos/maddy-thorson.json', general: 'maddy-thorson-general'},
+  {key: 'kelsey-beachum', name: 'Kelsey Beachum', file: 'datos/kelsey-beachum.json', general: 'kelsey-beachum-general'},
+  {key: 'william-chyr', name: 'William Chyr', file: 'datos/william-chyr.json', general: 'william-chyr-general'},
+  {key: 'bennett-foddy', name: 'Bennett Foddy', file: 'datos/bennett-foddy.json', general: 'bennett-foddy-general'},
+  {key: 'arturo-monedero', name: 'Arturo Monedero', file: 'datos/arturo-monedero.json', general: 'arturo-monedero-general'}
 ];
 const creatorSection = !isPapers && creatorCollections.find(creator => creator.key === sectionKey);
 const creatorUrl = creator => '?seccion=' + creator.key;

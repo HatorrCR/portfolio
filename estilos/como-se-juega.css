@@ -460,11 +460,27 @@ footer { border-top: 1px solid var(--linea); }
   outline: 2px solid #edc591;
   outline-offset: -5px;
 }
-.coleccion-creativos { min-width: 0; align-self: start; }
+.coleccion-creativos { position: relative; min-width: 0; align-self: start; }
 .coleccion-creativos summary strong { white-space: normal; overflow-wrap: anywhere; }
-.coleccion-creativos summary span::after { content: ' ▾'; }
-.coleccion-creativos[open] summary span::after { content: ' ▴'; }
-.coleccion-creativos ul { margin: 0; padding: 0; list-style: none; }
+.coleccion-creativos summary span::after { content: ' ▸'; }
+.coleccion-creativos[open] summary span::after { content: ' ▾'; }
+.coleccion-creativos ul {
+  position: absolute;
+  z-index: 3;
+  inset-block-start: 0;
+  inset-inline-start: calc(100% + 7px);
+  width: 11rem;
+  max-width: calc(100vw - 24px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.creativos-sin-espacio-lateral ul {
+  inset-block-start: 100%;
+  inset-inline: auto 0;
+  max-width: 100%;
+}
+.creativos-sin-espacio-lateral:not([open]) summary span::after { content: ' ▾'; }
 #catalogo .coleccion-creativos a {
   display: block;
   padding: .65rem .5rem;

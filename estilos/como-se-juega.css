@@ -1151,3 +1151,33 @@ main.marco :is(.ficha, .tarjeta-editorial, .ficha-coleccion, .ruta-inicio) :is(h
 ):is(:hover, :focus-within) {
   border-color: var(--tarjeta-acento);
 }
+
+/* Fichas dentro de las colecciones de Diseño */
+#catalogo .contenido-coleccion > .ficha-coleccion,
+#catalogo .fichas-diseno > .tarjeta-editorial {
+  position: relative;
+  min-width: 0;
+  padding: .85rem 2.8rem .85rem 1rem;
+  border: 1px solid var(--tema-linea);
+  border-inline-start: 4px solid var(--tema-acento);
+  border-radius: .55rem;
+  background: var(--tema-panel);
+  box-shadow: none;
+}
+#catalogo .contenido-coleccion > .ficha-coleccion + .ficha-coleccion { margin-block-start: .55rem; }
+#catalogo .contenido-coleccion > .ficha-coleccion h3,
+#catalogo .fichas-diseno > .tarjeta-editorial h3 { font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.2; }
+#catalogo .contenido-coleccion > .ficha-coleccion p,
+#catalogo .fichas-diseno > .tarjeta-editorial p { margin: .35rem 0 0; line-height: 1.45; }
+#catalogo .ficha-coleccion h3 a { color: var(--tinta); text-decoration: none; }
+#catalogo .ficha-coleccion h3 a::after { content: ""; position: absolute; inset: 0; }
+#catalogo .contenido-coleccion > .ficha-coleccion:is(:hover, :focus-within),
+#catalogo .fichas-diseno > .tarjeta-editorial:is(:hover, :focus-visible) { background: var(--tema-fondo); }
+#catalogo .ficha-coleccion:focus-within { outline: 2px solid var(--tema-acento); outline-offset: 2px; }
+#catalogo .flecha-ficha-diseno {
+  position: absolute;
+  inset-inline-end: 1rem;
+  inset-block-start: .85rem;
+  color: var(--tema-acento);
+  pointer-events: none;
+}

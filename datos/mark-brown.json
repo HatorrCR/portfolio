@@ -6,7 +6,7 @@
     "formato": "Serie",
     "idioma": "Inglés",
     "resumen": "Una colección de videoensayos y diarios de Mark Brown sobre cómo se diseñan y desarrollan videojuegos.",
-    "cuerpo": "Game Maker’s Toolkit combina análisis de juegos publicados con ejercicios y diarios de producción. Esta selección cruza el movimiento y la cámara de un plataformas con los mundos interconectados de Boss Keys y el proceso de crear Mind Over Magnet. Para experimentar con lo que cambia en una partida, Platformer Toolkit permite modificar parámetros de control y cámara y probarlos en un nivel.",
+    "cuerpo": "## Qué explica la fuente\n\nGame Maker’s Toolkit combina análisis de juegos publicados con ejercicios y diarios de producción. Esta selección cruza el movimiento y la cámara de un plataformas con los mundos interconectados de Boss Keys y el proceso de crear Mind Over Magnet. Para experimentar con lo que cambia en una partida, Platformer Toolkit permite modificar parámetros de control y cámara y probarlos en un nivel.\n\n## Aplicación al diseño\n\nCombina un episodio de Boss Keys con un devlog. Dibuja una ruta y conviértela en un nivel mínimo que puedas probar con un cambio de regla o de recorrido.",
     "puntosClave": [
       "Boss Keys estudia cómo se conectan salas, herramientas y rutas en mazmorras y mundos.",
       "El diario de Mind Over Magnet muestra decisiones del prototipo al lanzamiento."
@@ -46,16 +46,20 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Brown examina cómo el movimiento de Madeline responde a la intención del jugador.",
-    "cuerpo": "Usa gráficos de carrera y salto para comparar comportamientos concretos y explica márgenes que permiten completar una acción aunque la pulsación llegue ligeramente antes o después del momento esperado.",
+    "cuerpo": "## Qué explica la fuente\n\nMark Brown estudia ayudas de movimiento de Celeste que toleran pequeños desfases entre una pulsación y el estado del personaje. Analiza cómo estos márgenes se integran con el control y el diseño del nivel. La transcripción también recoge Super Mario Sunshine como ejemplo de un movimiento agradable sin depender de superar un reto complejo.\n\n## Aplicación al diseño\n\nPrueba por separado saltar después de abandonar un borde y pulsar antes de aterrizar. Observa qué ayuda responde en cada caso. Repite con la misma separación de plataformas y desactiva solo una concesión para ver qué fallos reaparecen.\n\nEn tu prototipo, añade ambos márgenes de uno en uno. Repite el mismo hueco y comprueba si el resultado coincide con lo que el jugador esperaba hacer. Enlaza la observación del vídeo con la explicación de Maddy Thorson si quieres ver las técnicas por separado.",
     "puntosClave": [
-      "Mide la aceleración y el arco del salto, además de su altura máxima.",
-      "Prueba qué ocurre al pulsar justo antes de aterrizar o después de dejar la plataforma."
+      "La entrada temprana y la tardía se resuelven con ayudas distintas.",
+      "El nivel permite observar cuándo se nota cada margen."
     ],
     "juegosAnalizados": true,
     "juegos": [
       {
         "nombre": "Celeste",
-        "observacion": "Caso o referencia identificada en la pieza."
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Super Mario Sunshine",
+        "observacion": "Referencia de movimiento mencionada durante el vídeo."
       }
     ],
     "video": "https://www.youtube.com/watch?v=yorTG9at90g",
@@ -76,7 +80,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Brown desglosa decisiones que van más allá de mantener al protagonista en cuadro.",
-    "cuerpo": "La cámara puede mirar hacia el próximo reto, ignorar saltos pequeños o suavizar su movimiento. También puede usar reglas específicas para encuadrar sucesos importantes. El ensayo interactivo Platformer Toolkit permite modificar varios de estos parámetros y probarlos en uso.",
+    "cuerpo": "## Qué explica la fuente\n\nLa cámara puede mirar hacia el próximo reto, ignorar saltos pequeños o suavizar su movimiento. También puede usar reglas específicas para encuadrar sucesos importantes. El ensayo interactivo Platformer Toolkit permite modificar varios de estos parámetros y probarlos en uso.\n\n## Aplicación al diseño\n\nComprueba cuándo un salto del personaje debe mover el encuadre. Prueba las variantes en el mismo tramo para observar qué señal cambia y dónde afecta al control.",
     "puntosClave": [
       "Da espacio en pantalla a lo que el jugador necesita anticipar.",
       "Comprueba cuándo un salto del personaje debe mover el encuadre."
@@ -110,7 +114,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Brown parte de un prototipo cuyo movimiento quería mejorar.",
-    "cuerpo": "El episodio separa los objetivos del controlador, el ajuste de valores y los efectos de animación. También dedica tramos al manejo del imán, a opciones de accesibilidad y a cómo el feedback de otras personas afectó la siguiente revisión.",
+    "cuerpo": "## Qué explica la fuente\n\nEl episodio separa los objetivos del controlador, el ajuste de valores y los efectos de animación. También dedica tramos al manejo del imán, a opciones de accesibilidad y a cómo el feedback de otras personas afectó la siguiente revisión.\n\n## Aplicación al diseño\n\nPrueba por separado el movimiento, el lanzamiento del imán y sus señales. Prueba las variantes en el mismo tramo para observar qué señal cambia y dónde afecta al control.",
     "puntosClave": [
       "Define qué debe hacer el personaje antes de ajustar números.",
       "Prueba por separado el movimiento, el lanzamiento del imán y sus señales."
@@ -144,7 +148,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Brown analiza cómo Valve introduce reglas mediante situaciones que el jugador ya está recorriendo.",
-    "cuerpo": "El espacio permite mostrar una interacción, dar ocasión de repetirla y aumentar después la exigencia. La secuencia del nivel es parte de la enseñanza porque decide qué problema aparece cuando la regla todavía es nueva.",
+    "cuerpo": "## Qué explica la fuente\n\nEl espacio permite mostrar una interacción, dar ocasión de repetirla y aumentar después la exigencia. La secuencia del nivel es parte de la enseñanza porque decide qué problema aparece cuando la regla todavía es nueva.\n\n## Aplicación al diseño\n\nComprueba si el espacio deja practicar la regla antes de pedir rapidez. Prueba un recorrido completo y marca dónde se entiende la ruta, se duda o se cambia de plan.",
     "puntosClave": [
       "Observa en qué orden aparecen la demostración y el primer intento.",
       "Comprueba si el espacio deja practicar la regla antes de pedir rapidez."
@@ -168,7 +172,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Brown estudia las mazmorras del salto de Zelda a las tres dimensiones.",
-    "cuerpo": "La estructura se puede reconstruir siguiendo qué puertas bloquean la ruta, dónde se consiguen herramientas y qué lugares se vuelven accesibles al regresar. Así se distinguen los cruces que ofrecen opciones de los que aparentan abrir varias vías.",
+    "cuerpo": "## Qué explica la fuente\n\nLa estructura se puede reconstruir siguiendo qué puertas bloquean la ruta, dónde se consiguen herramientas y qué lugares se vuelven accesibles al regresar. Así se distinguen los cruces que ofrecen opciones de los que aparentan abrir varias vías.\n\n## Aplicación al diseño\n\nObserva cuándo volver a una sala cambia lo que puedes hacer allí. Dibuja el mapa como una red de rutas y comprueba el diagrama con una segunda visita.",
     "puntosClave": [
       "Dibuja qué abre cada llave o herramienta.",
       "Observa cuándo volver a una sala cambia lo que puedes hacer allí."
@@ -192,7 +196,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "El cierre del recorrido por Zelda se centra en las bestias divinas de Breath of the Wild y también muestra el tramo final y la mazmorra de la expansión.",
-    "cuerpo": "La estructura se puede estudiar siguiendo cómo manipular el espacio altera qué partes son accesibles y qué decisiones quedan en manos del jugador.",
+    "cuerpo": "## Qué explica la fuente\n\nLa estructura se puede estudiar siguiendo cómo manipular el espacio altera qué partes son accesibles y qué decisiones quedan en manos del jugador.\n\n## Aplicación al diseño\n\nObserva la relación entre manipular la estructura y alcanzar un objetivo. Dibuja el mapa como una red de rutas y comprueba el diagrama con una segunda visita.",
     "puntosClave": [
       "Observa la relación entre manipular la estructura y alcanzar un objetivo.",
       "El vídeo incluye destripes de las cuatro bestias, el final y la expansión."
@@ -216,7 +220,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Brown recorre Super Metroid por regiones para estudiar cómo un mundo interconectado deja explorar sin perder toda orientación.",
-    "cuerpo": "El análisis puede seguirse desde Crateria y Brinstar hasta Norfair y Maridia. Volver a un lugar implica nuevas posibilidades si entre medias ha cambiado lo que Samus puede hacer.",
+    "cuerpo": "## Qué explica la fuente\n\nEl análisis puede seguirse desde Crateria y Brinstar hasta Norfair y Maridia. Volver a un lugar implica nuevas posibilidades si entre medias ha cambiado lo que Samus puede hacer.\n\n## Aplicación al diseño\n\nCompara la primera visita a una zona con la vuelta posterior. Dibuja el mapa como una red de rutas y comprueba el diagrama con una segunda visita.",
     "puntosClave": [
       "Anota qué recorrido se abre al adquirir una capacidad.",
       "Compara la primera visita a una zona con la vuelta posterior."
@@ -240,7 +244,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Brown examina las conexiones de Hallownest dentro de Boss Keys.",
-    "cuerpo": "El vídeo permite seguir cómo el orden posible de las regiones cambia a medida que se abren rutas y se adquieren habilidades. Al dibujar las conexiones, conviene distinguir dónde puedes llegar pronto de qué recorridos el juego vuelve más fáciles de identificar.",
+    "cuerpo": "## Qué explica la fuente\n\nEl vídeo permite seguir cómo el orden posible de las regiones cambia a medida que se abren rutas y se adquieren habilidades. Al dibujar las conexiones, conviene distinguir dónde puedes llegar pronto de qué recorridos el juego vuelve más fáciles de identificar.\n\n## Aplicación al diseño\n\nSepara los recorridos posibles del camino que siguió tu propia partida. Dibuja el mapa como una red de rutas y comprueba el diagrama con una segunda visita.",
     "puntosClave": [
       "Relaciona cada conexión con sus requisitos de acceso.",
       "Separa los recorridos posibles del camino que siguió tu propia partida."
@@ -264,7 +268,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Brown reúne entrevistas y material de Nintendo para reconstruir el diseño del mundo abierto.",
-    "cuerpo": "El ensayo estudia cómo un lugar visible puede invitar a desviarse y cómo el terreno cambia qué se descubre durante el trayecto. Es un caso sobre ordenar la exploración mediante el propio mapa.",
+    "cuerpo": "## Qué explica la fuente\n\nEl ensayo estudia cómo un lugar visible puede invitar a desviarse y cómo el terreno cambia qué se descubre durante el trayecto. Es un caso sobre ordenar la exploración mediante el propio mapa.\n\n## Aplicación al diseño\n\nSigue cómo una desviación puede abrir la vista a otro destino. Prueba un recorrido completo y marca dónde se entiende la ruta, se duda o se cambia de plan.",
     "puntosClave": [
       "Observa qué lugares se pueden divisar antes de llegar a ellos.",
       "Sigue cómo una desviación puede abrir la vista a otro destino."
@@ -292,7 +296,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Brown examina la herramienta que permite unir objetos en Tears of the Kingdom.",
-    "cuerpo": "Las mismas reglas pueden construir vehículos y resolver problemas de otro tipo. Parte del interés está en cómo el entorno ofrece piezas y situaciones donde el jugador puede entender qué comportamientos emergen al combinarlas.",
+    "cuerpo": "## Qué explica la fuente\n\nLas mismas reglas pueden construir vehículos y resolver problemas de otro tipo. Parte del interés está en cómo el entorno ofrece piezas y situaciones donde el jugador puede entender qué comportamientos emergen al combinarlas.\n\n## Aplicación al diseño\n\nPrueba la herramienta con problemas que admitan soluciones distintas. Compara dos variantes con la misma situación inicial. Anota si cambia la decisión disponible o su consecuencia.",
     "puntosClave": [
       "Describe qué reglas se mantienen al cambiar de construcción.",
       "Prueba la herramienta con problemas que admitan soluciones distintas."
@@ -316,7 +320,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Brown compara el sistema que se estrenó en Shadow of Mordor y el desarrollo que recibió en Shadow of War.",
-    "cuerpo": "El seguimiento de enemigos y de sus encuentros da al jugador una historia sobre un adversario que ha vuelto a aparecer. El análisis examina por qué importa reconocer quién es y qué ocurrió antes.",
+    "cuerpo": "## Qué explica la fuente\n\nEl seguimiento de enemigos y de sus encuentros da al jugador una historia sobre un adversario que ha vuelto a aparecer. El análisis examina por qué importa reconocer quién es y qué ocurrió antes.\n\n## Aplicación al diseño\n\nSigue cómo varios encuentros convierten a un enemigo en un personaje reconocible. Compara dos variantes con la misma situación inicial. Anota si cambia la decisión disponible o su consecuencia.",
     "puntosClave": [
       "Distingue el estado que guarda el sistema del modo en que lo comunica.",
       "Sigue cómo varios encuentros convierten a un enemigo en un personaje reconocible."
@@ -344,7 +348,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Brown explica qué ocurre cuando el resultado de una acción cambia las condiciones que producirán el siguiente resultado.",
-    "cuerpo": "Una ventaja puede crecer o activar una respuesta que la reduzca. El episodio ayuda a observar qué variable vuelve al sistema y cómo cambia el ritmo de una partida al hacerlo repetidamente.",
+    "cuerpo": "## Qué explica la fuente\n\nUna ventaja puede crecer o activar una respuesta que la reduzca. El episodio ayuda a observar qué variable vuelve al sistema y cómo cambia el ritmo de una partida al hacerlo repetidamente.\n\n## Aplicación al diseño\n\nComprueba si cada vuelta amplifica o amortigua la diferencia. Compara dos variantes con la misma situación inicial. Anota si cambia la decisión disponible o su consecuencia.",
     "puntosClave": [
       "Identifica qué valor vuelve a entrar en la siguiente decisión.",
       "Comprueba si cada vuelta amplifica o amortigua la diferencia."
@@ -368,7 +372,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Brown entrevista a Jakob Mikkelsen y Eskil Mohl, de IO Interactive, para hablar del diseño de Miami.",
-    "cuerpo": "La carrera, los objetivos y la circulación del público dan al jugador varias maneras de acercarse a la misión. El vídeo documenta el proceso y usa otros juegos de sigilo como contexto.",
+    "cuerpo": "## Qué explica la fuente\n\nLa carrera, los objetivos y la circulación del público dan al jugador varias maneras de acercarse a la misión. El vídeo documenta el proceso y usa otros juegos de sigilo como contexto.\n\n## Aplicación al diseño\n\nObserva cómo un mismo objetivo se puede alcanzar desde recorridos distintos. Prueba un recorrido completo y marca dónde se entiende la ruta, se duda o se cambia de plan.",
     "puntosClave": [
       "Relaciona la carrera con las oportunidades que ofrece el nivel.",
       "Observa cómo un mismo objetivo se puede alcanzar desde recorridos distintos."
@@ -424,7 +428,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Brown repasa cómo Snake Pass se articuló alrededor del movimiento de una serpiente.",
-    "cuerpo": "El terreno se convierte en una superficie con la que hay que interactuar activamente: rodear, apoyarse y trepar requieren leer cómo se mueve el cuerpo. El caso muestra cómo una forma de desplazarse da lugar a un tipo de obstáculo propio.",
+    "cuerpo": "## Qué explica la fuente\n\nEl terreno se convierte en una superficie con la que hay que interactuar activamente: rodear, apoyarse y trepar requieren leer cómo se mueve el cuerpo. El caso muestra cómo una forma de desplazarse da lugar a un tipo de obstáculo propio.\n\n## Aplicación al diseño\n\nComprueba qué cambia cuando el cuerpo entero participa en la maniobra. Prueba las variantes en el mismo tramo para observar qué señal cambia y dónde afecta al control.",
     "puntosClave": [
       "Diseña obstáculos que hagan visible cómo funciona el movimiento.",
       "Comprueba qué cambia cuando el cuerpo entero participa en la maniobra."
@@ -448,7 +452,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Brown parte de una versión provisional de Mind Over Magnet y dedica el episodio al pulido.",
-    "cuerpo": "El contraste entre versiones permite estudiar cambios que mejoran cómo se reconoce una acción y su resultado aunque la regla del puzle se mantenga. El vídeo es parte de su diario de producción.",
+    "cuerpo": "## Qué explica la fuente\n\nEl contraste entre versiones permite estudiar cambios que mejoran cómo se reconoce una acción y su resultado aunque la regla del puzle se mantenga. El vídeo es parte de su diario de producción.\n\n## Aplicación al diseño\n\nPrioriza el acabado que ayuda a leer la interacción. Compara dos versiones de una misma sala y registra qué entiende el jugador antes de recibir una pista.",
     "puntosClave": [
       "Compara la primera versión con la revisión en una misma situación.",
       "Prioriza el acabado que ayuda a leer la interacción."
@@ -472,7 +476,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Brown documenta el cierre de Mind Over Magnet y anuncia su fecha de publicación.",
-    "cuerpo": "El episodio permite examinar la diferencia entre tener un juego que se puede recorrer y decidir que están resueltos los problemas necesarios para dar por terminada una versión. También enlaza entrevistas con otros creadores sobre ese proceso.",
+    "cuerpo": "## Qué explica la fuente\n\nEl episodio permite examinar la diferencia entre tener un juego que se puede recorrer y decidir que están resueltos los problemas necesarios para dar por terminada una versión. También enlaza entrevistas con otros creadores sobre ese proceso.\n\n## Aplicación al diseño\n\nRelaciona las decisiones de finalización con la versión que verá el público. Compara dos versiones de una misma sala y registra qué entiende el jugador antes de recibir una pista.",
     "puntosClave": [
       "Distingue qué hace falta cerrar antes de fijar la entrega.",
       "Relaciona las decisiones de finalización con la versión que verá el público."
@@ -496,7 +500,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "La entrega del diario que acompaña al lanzamiento pasa por la última función, la corrección de errores y los últimos pasos antes de publicar.",
-    "cuerpo": "Brown vuelve sobre el conjunto del proyecto después de mostrar ese trabajo de cierre. Los capítulos permiten localizar por separado cada parte de la salida.",
+    "cuerpo": "## Qué explica la fuente\n\nBrown vuelve sobre el conjunto del proyecto después de mostrar ese trabajo de cierre. Los capítulos permiten localizar por separado cada parte de la salida.\n\n## Aplicación al diseño\n\nReserva tiempo de trabajo entre cerrar una función y publicar la versión. Compara dos versiones de una misma sala y registra qué entiende el jugador antes de recibir una pista.",
     "puntosClave": [
       "Distingue qué funciones acaban de entrar de qué correcciones quedan pendientes.",
       "Reserva tiempo de trabajo entre cerrar una función y publicar la versión."
@@ -520,7 +524,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Thinky Games entrevista a Brown sobre el paso del videoensayo a desarrollar su propio juego.",
-    "cuerpo": "Hablan de la progresión lineal, de cómo introducir ideas con el orden de los niveles, de las pistas y de mecánicas descartadas. También comparan influencias concretas y documentan el cambio de pixel art a arte vectorial.",
+    "cuerpo": "## Qué explica la fuente\n\nHablan de la progresión lineal, de cómo introducir ideas con el orden de los niveles, de las pistas y de mecánicas descartadas. También comparan influencias concretas y documentan el cambio de pixel art a arte vectorial.\n\n## Aplicación al diseño\n\nRevisa cuándo se activa una pista y qué parte de la solución revela. Compara dos versiones de una misma sala y registra qué entiende el jugador antes de recibir una pista.",
     "puntosClave": [
       "Estudia qué aprende el jugador de un puzle antes de pasar al siguiente.",
       "Revisa cuándo se activa una pista y qué parte de la solución revela."
@@ -552,7 +556,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Brown analiza recursos con los que distintos Mario permiten modular el reto durante la partida.",
-    "cuerpo": "La organización de un recorrido puede ofrecer una ruta accesible y añadir objetivos que exigen otra precisión. El episodio permite comparar lo que cambia al elegir un personaje, un objetivo o una manera de completar el nivel.",
+    "cuerpo": "## Qué explica la fuente\n\nLa organización de un recorrido puede ofrecer una ruta accesible y añadir objetivos que exigen otra precisión. El episodio permite comparar lo que cambia al elegir un personaje, un objetivo o una manera de completar el nivel.\n\n## Aplicación al diseño\n\nComprueba qué retos quedan abiertos para quien quiere exigirse más. Prueba un recorrido completo y marca dónde se entiende la ruta, se duda o se cambia de plan.",
     "puntosClave": [
       "Identifica qué acciones son obligatorias para avanzar.",
       "Comprueba qué retos quedan abiertos para quien quiere exigirse más."
@@ -576,7 +580,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Brown muestra su proceso para crear un juego con el tema «bucle» y una fecha de entrega a cuatro días.",
-    "cuerpo": "El valor del caso está en seguir cómo se concreta un tema abierto en algo que se puede construir y jugar con el tiempo disponible. El episodio también enlaza la página de las obras participantes.",
+    "cuerpo": "## Qué explica la fuente\n\nEl valor del caso está en seguir cómo se concreta un tema abierto en algo que se puede construir y jugar con el tiempo disponible. El episodio también enlaza la página de las obras participantes.\n\n## Aplicación al diseño\n\nEvalúa qué cambios caben antes de que cierre la entrega. Elige una entrega pequeña y comprueba qué resultado se puede verificar antes de ampliar el alcance.",
     "puntosClave": [
       "Elige pronto una idea que puedas poner a prueba.",
       "Evalúa qué cambios caben antes de que cierre la entrega."

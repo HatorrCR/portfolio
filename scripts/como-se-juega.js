@@ -209,6 +209,43 @@ function fillOptions(select, values) {
   }
 }
 
+async function showRecentUpdates() {
+  const updates = document.querySelector('.novedades-portada');
+  const api = 'https://api.github.com/repos/HatorrCR/portfolio/commits';
+  const catalogFiles = new Set(['datos/como-se-juega.json', ...creatorCollections.map(creator => creator.file)]);
+  const signal = AbortSignal.timeout(6000);
+  try {
+    const response = await fetch(api + '?sha=main&path=datos&per_page=16', {signal});
+    if (!response.ok) return;
+    const commits = await response.json();
+    const cards = [];
+    const titles = new Set();
+    for (let index = 0; index < commits.length && cards.length < 4; index += 4) {
+      const details = await Promise.all(commits.slice(index, index + 4).map(async commit => {
+        const result = await fetch(api + '/' + encodeURIComponent(commit.sha), {signal});
+        return result.ok ? result.json() : null;
+      }));
+      for (const commit of details) {
+        if (!commit || !commit.files?.some(file => catalogFiles.has(file.filename))) continue;
+        const title = commit.commit.message.split('\n')[0].trim();
+        if (!title || titles.has(title)) continue;
+        const url = new URL(commit.html_url);
+        if (url.origin !== 'https://github.com' || !url.pathname.startsWith('/HatorrCR/portfolio/commit/')) continue;
+        titles.add(title);
+        const card = element('article', '', 'ficha');
+        const heading = element('h3', '');
+        heading.append(link(title, url.href));
+        card.append(heading);
+        cards.push(card);
+        if (cards.length === 4) break;
+      }
+    }
+    if (cards.length === 4) updates.replaceChildren(...cards);
+  } catch {
+    // Keep the published fallback if GitHub is unavailable.
+  }
+}
+
 function showFeatured(entries) {
   const selection = [
     ['salto-3d-guia', 'mecanica'],
@@ -3348,6 +3385,7 @@ async function loadCatalog() {
   document.querySelector('.portada').hidden = !isHome;
   if (isHome) {
     showFeatured(catalog);
+    void showRecentUpdates();
     document.querySelector('#catalogo').hidden = true;
     for (const card of document.querySelectorAll('[data-presentacion-area]')) {
       const key = card.dataset.presentacionArea;

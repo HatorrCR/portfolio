@@ -1,0 +1,745 @@
+[
+  {
+    "id": "steve-lee-general",
+    "titulo": "Steve Lee y el diseño de niveles",
+    "tema": "Diseño de niveles",
+    "formato": "Serie",
+    "idioma": "Inglés",
+    "resumen": "Una colección de análisis, demostraciones y entrevistas del diseñador de niveles Steve Lee.",
+    "cuerpo": "Lee trabajó en proyectos como Dishonored 2 y Alba: A Wildlife Adventure. Su canal combina revisiones de niveles existentes, demostraciones de cómo planifica y construye mapas, y conversaciones con otros diseñadores. Para empezar por el proceso, sigue el nivel de Half-Life 2 desde su planificación en texto. Para estudiar un caso de desarrollo comercial, consulta la charla sobre Dishonored 2 o el desglose de Alba.\n\nLa colección parte de los vídeos gratuitos destacados por Lee en su índice y añade otros episodios públicos relacionados.",
+    "puntosClave": [
+      "Los análisis relacionan decisiones de espacio con acciones concretas.",
+      "Los ejercicios de portfolio permiten comparar el plano, el prototipo y lo que se ve jugando."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Dishonored 2",
+        "observacion": "Caso del análisis de diseño holístico."
+      },
+      {
+        "nombre": "Alba: A Wildlife Adventure",
+        "observacion": "Caso de diseño de un mundo abierto de escala pequeña."
+      },
+      {
+        "nombre": "Half-Life 2",
+        "observacion": "Base para varios ejercicios de prototipado."
+      }
+    ],
+    "referencia": "Steve Lee · Level and Game Design",
+    "fuente": "https://www.youtube.com/@stevelee_gamedev",
+    "materiales": [
+      {
+        "nombre": "Selección de vídeos y recursos de Steve Lee",
+        "url": "https://www.patreon.com/stevelee_gamedev/posts/all-my-level-in-103448235"
+      },
+      {
+        "nombre": "Portfolio profesional de Steve Lee",
+        "url": "https://doublefunction.co.uk/"
+      }
+    ]
+  },
+  {
+    "id": "steve-lee-8cecczcpama",
+    "tema": "Prototipado",
+    "titulo": "El nivel de Half-Life 2 que llevó a Steve Lee a Arkane",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee desglosa el mapa jugable que hizo en 2013 para la prueba de diseño de niveles de Arkane.",
+    "cuerpo": "La pieza permite seguir cómo presentó sus decisiones con los sistemas y las herramientas de un juego ya disponible.",
+    "puntosClave": [
+      "La prueba se hizo sobre Half-Life 2.",
+      "Dishonored 2 identifica el puesto al que optaba."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Half-Life 2",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "Dishonored 2",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=8cEccZCPamA",
+    "video": "https://www.youtube.com/watch?v=8cEccZCPamA",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-no1lvc3ikxe",
+    "tema": "Diseño de niveles",
+    "titulo": "Diseño holístico de niveles en Dishonored 2",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee revisita su charla de GDC sobre cómo distintas disciplinas contribuyen a un nivel.",
+    "cuerpo": "El montaje actualizado permite observar cómo se relacionan el espacio, las acciones y lo que el jugador entiende de la situación, con referencias a otros juegos.",
+    "puntosClave": [
+      "Estudia el espacio junto a las acciones que permite.",
+      "La charla se puede recorrer por capítulos."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Dishonored 2",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "Half-Life 2",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=NO1lvc3ikXE",
+    "video": "https://www.youtube.com/watch?v=NO1lvc3ikXE",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-tfmcqrkc8ia",
+    "tema": "Diseño de niveles",
+    "titulo": "El pequeño mundo abierto de Alba",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee explica el diseño del mundo de Alba: A Wildlife Adventure desde su experiencia en el proyecto.",
+    "cuerpo": "El caso permite estudiar un espacio abierto de escala reducida y comparar qué aporta recorrerlo con las actividades que le dan sentido.",
+    "puntosClave": [
+      "Estudia la escala en función de las actividades.",
+      "Relaciona la exploración con lo que se puede descubrir."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Alba: A Wildlife Adventure",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=TfmcQrKC8IA",
+    "video": "https://www.youtube.com/watch?v=TfmcQrKC8IA",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-0fsssdweflc",
+    "tema": "Prototipado",
+    "titulo": "Diseñar un nivel por escrito antes de abrir el editor",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee escribe objetivos, inventaría elementos y ordena momentos de un nivel de Half-Life 2.",
+    "cuerpo": "La secuencia puerta-llave sirve para mostrar por qué importa qué ve primero el jugador. El plan conserva preguntas que pueden resolverse al probar el mapa.",
+    "puntosClave": [
+      "Ordena primero los objetivos y las acciones.",
+      "Usa el texto para comprobar el orden de la información."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Half-Life 2",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=0FSssDWEFLc",
+    "video": "https://www.youtube.com/watch?v=0FSssDWEFLc",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-iccfto0u_g4",
+    "tema": "Prototipado",
+    "titulo": "Qué oculta un vídeo acelerado de diseño de niveles",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee cuestiona lo que se puede aprender al ver únicamente una construcción acelerada.",
+    "cuerpo": "El tema permite distinguir las decisiones sobre qué va a hacer el jugador del trabajo visible de colocar piezas en el editor.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "puntosClave": [
+      "Mira qué preguntas se resolvieron antes de construir.",
+      "Pide una demostración jugable para evaluar las decisiones."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [],
+    "fuente": "https://www.youtube.com/watch?v=IcCFto0u_g4",
+    "video": "https://www.youtube.com/watch?v=IcCFto0u_g4",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-rb9_uhgu8hq",
+    "tema": "Oficio y portfolio",
+    "titulo": "Quince preguntas sobre trabajar en Dishonored 2",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee responde preguntas sobre su experiencia como diseñador de niveles en Dishonored 2.",
+    "cuerpo": "El formato sitúa las decisiones del nivel dentro de un equipo y permite relacionar el oficio con un proyecto publicado.",
+    "puntosClave": [
+      "Lee el caso desde el papel del diseñador dentro del equipo.",
+      "Usa las preguntas para localizar el aspecto profesional que te interese."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Dishonored 2",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=rb9_UHGu8HQ",
+    "video": "https://www.youtube.com/watch?v=rb9_UHGu8HQ",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee--t73pq9ycoe",
+    "tema": "Oficio y portfolio",
+    "titulo": "Por qué cuesta practicar diseño de niveles",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee compara la época en que editaba niveles de FPS con el uso actual de motores generales.",
+    "cuerpo": "Defiende que un nivel completo y jugable permite valorar el diseño de un candidato y que un vídeo de la partida cuenta cosas que se pierden en una captura de un bloqueado vacío.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "puntosClave": [
+      "Construye con las reglas de un juego que se pueda probar.",
+      "Enseña una partida para que se vean las decisiones."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [],
+    "fuente": "https://www.youtube.com/watch?v=-T73pq9YcOE",
+    "video": "https://www.youtube.com/watch?v=-T73pq9YcOE",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-wjeawqz4180",
+    "tema": "Diseño de niveles",
+    "titulo": "Ocho problemas habituales al organizar un nivel",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee reúne problemas recurrentes del trazado de niveles.",
+    "cuerpo": "El vídeo sirve para revisar un mapa provisional desde lo que puede hacer y entender el jugador a lo largo del recorrido.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "puntosClave": [
+      "Contrasta un problema con lo que ocurre en la partida.",
+      "Revisa el trazado antes de invertir tiempo en su acabado."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [],
+    "fuente": "https://www.youtube.com/watch?v=wJEaWQz4180",
+    "video": "https://www.youtube.com/watch?v=wJEaWQz4180",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-pvqdwx3lv_w",
+    "tema": "Diseño de niveles",
+    "titulo": "Revisar un nivel del primer Dishonored",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee analiza un nivel de Dishonored desde su experiencia profesional en la secuela.",
+    "cuerpo": "El formato de crítica permite seguir una revisión sobre una obra jugable y observar qué preguntas surgen al recorrerla.",
+    "puntosClave": [
+      "Sitúa cada observación en un punto del recorrido.",
+      "Considera qué información tiene el jugador desde su posición."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Dishonored",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "Dishonored 2",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=pVQDWX3lv_w",
+    "video": "https://www.youtube.com/watch?v=pVQDWX3lv_w",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-iemtphfxwjk",
+    "tema": "Diseño de niveles",
+    "titulo": "Quince preguntas para revisar un nivel",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee plantea preguntas de autoevaluación para quienes diseñan niveles.",
+    "cuerpo": "Se pueden aplicar a un mapa en curso y responder con ejemplos del recorrido, de las acciones disponibles y de lo que ya se ha comprobado en prueba.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "puntosClave": [
+      "Lleva cada pregunta a una situación jugable.",
+      "Anota qué respuestas requieren observar a otra persona jugar."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [],
+    "fuente": "https://www.youtube.com/watch?v=IemtpHFxwjk",
+    "video": "https://www.youtube.com/watch?v=IemtpHFxwjk",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-hw5s5wb5vo4",
+    "tema": "Diseño de sistemas",
+    "titulo": "Diseño ortogonal para diferenciar opciones",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee introduce el diseño ortogonal como forma de crear opciones que se distinguen por lo que hacen.",
+    "cuerpo": "La lente sirve para revisar si dos herramientas abren decisiones diferentes ante un problema.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "puntosClave": [
+      "Compara para qué situación sirve cada opción.",
+      "Comprueba si el comportamiento cambia el plan del jugador."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [],
+    "fuente": "https://www.youtube.com/watch?v=hW5s5Wb5vo4",
+    "video": "https://www.youtube.com/watch?v=hW5s5Wb5vo4",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-kstdxs8mxps",
+    "tema": "Oficio y portfolio",
+    "titulo": "Diez juegos que influyeron en Steve Lee",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee repasa obras que han orientado su práctica.",
+    "cuerpo": "La pieza permite estudiar la influencia profesional de un juego preguntando qué problema deja ver y qué decisión concreta merece observarse en partida.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "puntosClave": [
+      "Relaciona cada influencia con una decisión de diseño.",
+      "El repertorio de juegos se puede seguir en el vídeo."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [],
+    "fuente": "https://www.youtube.com/watch?v=kStDXs8mXPs",
+    "video": "https://www.youtube.com/watch?v=kStDXs8mXPs",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-payi-kbayyy",
+    "tema": "Producción",
+    "titulo": "Nueve formas de terminar el desarrollo a tiempo",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee reúne ideas de producción alrededor de una pregunta concreta: cómo llegar a una entrega jugable en el plazo previsto.",
+    "cuerpo": "La ficha sirve para revisar el alcance y comprobar qué trabajo separa una idea de una versión que se pueda enseñar o entregar.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "puntosClave": [
+      "Define qué debe estar listo para considerar cerrada la entrega.",
+      "Revisa el alcance frente al tiempo disponible."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [],
+    "fuente": "https://www.youtube.com/watch?v=pAYi-kbayYY",
+    "video": "https://www.youtube.com/watch?v=pAYi-kbayYY",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-8tqwlnpg3de",
+    "tema": "Oficio y portfolio",
+    "titulo": "The Terminal, un nivel para entrar en la industria",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee enseña dos partes de The Terminal, el encuentro con un Strider y la estación.",
+    "cuerpo": "Después explica qué aporta a un portfolio usar el editor de un juego existente, limitar el alcance y mostrar el trabajo de scripting y diseño dentro de la partida.",
+    "puntosClave": [
+      "Usa un alcance que puedas llevar hasta un nivel jugable.",
+      "Muestra el diseño y el scripting en funcionamiento."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Half-Life 2",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=8TqwlNPG3dE",
+    "video": "https://www.youtube.com/watch?v=8TqwlNPG3dE",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-yhydrx7y7b8",
+    "tema": "Oficio y portfolio",
+    "titulo": "El nivel de Unreal que preparó para BioShock Infinite",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee recupera el nivel que preparó con Unreal en el proceso para trabajar en BioShock Infinite.",
+    "cuerpo": "Es una pieza útil para estudiar qué puede enseñar un ejercicio jugable sobre el criterio de quien diseña un espacio.",
+    "puntosClave": [
+      "Distingue el ejercicio de selección del juego comercial.",
+      "Usa el mapa para mostrar decisiones que se puedan recorrer."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "BioShock Infinite",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=YhydrX7Y7B8",
+    "video": "https://www.youtube.com/watch?v=YhydrX7Y7B8",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-j6bpsnkxfwg",
+    "tema": "Oficio y portfolio",
+    "titulo": "Qué buscan seis responsables de diseño en un portfolio",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee reúne consejos de seis responsables de diseño de niveles.",
+    "cuerpo": "La ficha permite comparar criterios de distintas personas con experiencia revisando candidaturas y pensar qué debe poder comprobarse al abrir una pieza del portfolio.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "puntosClave": [
+      "Compara qué aspectos se repiten en las respuestas.",
+      "Piensa qué puede evaluar alguien al ver tu pieza por primera vez."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [],
+    "fuente": "https://www.youtube.com/watch?v=J6BpSNkXFWg",
+    "video": "https://www.youtube.com/watch?v=J6BpSNkXFWg",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-fv8i4ibdahi",
+    "tema": "Prototipado",
+    "titulo": "Salir del lienzo en blanco con un puzle de Portal 2",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee usa un nivel de Portal 2 para mostrar cómo empezar con texto.",
+    "cuerpo": "Enumera las mecánicas, pregunta qué las hace interesantes y divide las ideas en momentos de juego. El proceso deja una secuencia que se puede probar aunque el trazado inicial todavía esté abierto.",
+    "puntosClave": [
+      "Haz un inventario de mecánicas antes de cerrar el plano.",
+      "Prueba qué relación tiene cada momento con el siguiente."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Portal 2",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=fv8i4IBdAHI",
+    "video": "https://www.youtube.com/watch?v=fv8i4IBdAHI",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-ky7t0dkidfa",
+    "tema": "Prototipado",
+    "titulo": "Construir un puzle de Portal 2 en un minuto",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "La demostración breve muestra a Lee construyendo un puzle en Portal 2.",
+    "cuerpo": "Sirve para observar qué parte de la idea puede probarse con los elementos del editor antes de ampliar el nivel o llevarlo a una presentación final.",
+    "puntosClave": [
+      "Reduce la idea a una interacción que pueda construirse enseguida.",
+      "Prueba qué necesita entender el jugador para resolverla."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Portal 2",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=ky7T0dkidFA",
+    "video": "https://www.youtube.com/watch?v=ky7T0dkidFA",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-dvdpc7el1ak",
+    "tema": "Prototipado",
+    "titulo": "Diseñar un nivel de Doom, del plan al boceto",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "En la primera parte de su ejercicio con Doom, Lee prepara el nivel y dibuja el trazado.",
+    "cuerpo": "Es un punto de partida para seguir cómo las ideas de una partida empiezan a tomar forma espacial antes de abrir la siguiente fase de construcción.",
+    "puntosClave": [
+      "Anota qué debe ocurrir en el nivel antes de construirlo.",
+      "Usa el croquis para revisar orden y conexiones."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Doom",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=dVDPC7El1Ak",
+    "video": "https://www.youtube.com/watch?v=dVDPC7El1Ak",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-y0u2-cnpzkm",
+    "tema": "Prototipado",
+    "titulo": "Construir y explorar el primer trazado de Doom",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "La segunda parte lleva al editor el nivel que Lee había planificado y esbozado.",
+    "cuerpo": "El paso del dibujo a un espacio concreto permite revisar cómo se conectan los lugares y qué preguntas aparecen al intentar poner el plan en juego.",
+    "puntosClave": [
+      "Compara el boceto con lo que permite hacer el primer mapa.",
+      "Deja que el bloqueado revele qué conviene revisar."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Doom",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=Y0u2-cNpZKM",
+    "video": "https://www.youtube.com/watch?v=Y0u2-cNpZKM",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-szeaxrrxnx4",
+    "tema": "Entrevistas",
+    "titulo": "Cómo Bethesda construía los mundos de Skyrim y Fallout",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "La conversación recorre los kits modulares, la colaboración entre diseño y arte y la división entre diseño de niveles y misiones.",
+    "cuerpo": "También explica por qué el bloqueado gris no se ajustaba a parte de su proceso y recupera lugares concretos como Blackreach.",
+    "puntosClave": [
+      "Examina cómo el kit condiciona lo que se puede construir.",
+      "Distingue responsabilidades de nivel, misión y arte."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "The Elder Scrolls V: Skyrim",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "Fallout 3",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "Fallout 4",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "Dishonored 2",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=SZEaXRrXNx4",
+    "video": "https://www.youtube.com/watch?v=SZEaXRrXNx4",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-zt9yvuddujg",
+    "tema": "Entrevistas",
+    "titulo": "Por qué fue difícil hacer Titanfall",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee entrevista a dos responsables de diseño de Respawn sobre Titanfall y su secuela.",
+    "cuerpo": "Es una conversación sobre las dificultades de encontrar la forma de dos proyectos y complementa la charla en la que los mismos invitados explican cómo trabajaban en Modern Warfare 2.",
+    "puntosClave": [
+      "Relaciona las dificultades de producción con las decisiones del proyecto.",
+      "Consulta la conversación complementaria para comparar procesos."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Titanfall",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "Titanfall 2",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "Call of Duty: Modern Warfare 2",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=ZT9yVUDDUJg",
+    "video": "https://www.youtube.com/watch?v=ZT9yVUDDUJg",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-gry5eahizfu",
+    "tema": "Entrevistas",
+    "titulo": "Diseñar y programar la misión Cliffhanger",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Los invitados reconstruyen cómo se repartían diseño de nivel y scripting en Modern Warfare 2.",
+    "cuerpo": "Cliffhanger permite seguir qué estaba previsto en el trazado y qué apareció durante el trabajo de scripting, desde la escalada inicial hasta la persecución en moto de nieve.",
+    "puntosClave": [
+      "Identifica qué parte se resolvió en el trazado y cuál con scripting.",
+      "Compara Cliffhanger con el precedente que mencionan, All Ghillied Up."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Call of Duty: Modern Warfare 2",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "Call of Duty 4: Modern Warfare",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "Call of Duty: World at War",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=GrY5EahiZFU",
+    "video": "https://www.youtube.com/watch?v=GrY5EahiZFU",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-3a5gh0kiod0",
+    "tema": "Entrevistas",
+    "titulo": "Aprender diseño de niveles en los noventa",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Los invitados recuerdan cómo pasaron de editar mapas de Doom y Quake a afrontar pruebas profesionales y encargos.",
+    "cuerpo": "La conversación permite comparar el aprendizaje con las herramientas de la comunidad y el paso a equipos que usaban procesos propios.",
+    "puntosClave": [
+      "Los editores existentes permitían practicar con sistemas ya hechos.",
+      "Una prueba profesional puede exigir aprender un editor nuevo."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Doom",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "Quake",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "Quake: Scourge of Armagon",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "Medal of Honor",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=3A5Gh0Kiod0",
+    "video": "https://www.youtube.com/watch?v=3A5Gh0Kiod0",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-igvtuebwwro",
+    "tema": "Diseño de niveles",
+    "titulo": "Diseñar niveles para maneras distintas de jugar",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee aborda cómo un espacio puede acoger varios estilos de juego y usa Dishonored como referencia.",
+    "cuerpo": "La pregunta para el diseño es qué posibilidades se abren cuando el jugador cambia de enfoque dentro del mismo espacio.",
+    "puntosClave": [
+      "Identifica qué enfoques se pueden sostener durante un recorrido.",
+      "Prueba el nivel desde estilos distintos para detectar rutas dominantes."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Dishonored",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=IgvtUEBWWRo",
+    "video": "https://www.youtube.com/watch?v=IgvtUEBWWRo",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-k2kuqpjeot8",
+    "tema": "Diseño de niveles",
+    "titulo": "Diecinueve maneras de mejorar un nivel de Half-Life 2",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee vuelve sobre su propio trabajo y lo revisa como si tuviera que prepararlo para un juego comercial.",
+    "cuerpo": "Es una segunda lectura de la pieza del portfolio que permite comparar qué demostró el original y qué habría que mejorar para una entrega más exigente.",
+    "puntosClave": [
+      "Recorre el nivel como si lo hubiera hecho otra persona.",
+      "Distingue qué funcionó en el portfolio de lo que exigiría una entrega."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Half-Life 2",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=K2kUQPJEot8",
+    "video": "https://www.youtube.com/watch?v=K2kUQPJEot8",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-uucmeh7a_es",
+    "titulo": "Construir primero una versión jugable mínima",
+    "tema": "Prototipado",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee construye en Hammer una primera versión del nivel de huida que ya se puede jugar de principio a fin.",
+    "cuerpo": "Empieza por conectar el inicio y la salida para probar el recorrido antes de ampliarlo. Después añade el vehículo, una ventana resistente y un primer bloqueado del edificio. Al jugar descubre problemas concretos, como el tamaño del conducto por el que tiene que pasar el jugador. El objetivo de esta versión es hacer visibles esas preguntas pronto.",
+    "puntosClave": [
+      "Conecta el principio y el final antes de añadir complejidad.",
+      "Comprueba las dimensiones del mapa recorriéndolo con el personaje."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Half-Life 2",
+        "observacion": "Juego base del prototipo construido en Hammer."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=uuCMeH7a_Es",
+    "video": "https://www.youtube.com/watch?v=uuCMeH7a_Es",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-5ssbnnabsra",
+    "tema": "Prototipado",
+    "titulo": "Construir el acto final de una huida en Half-Life 2",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "La tercera parte de la serie del nivel de huida muestra el bloqueado del acto final.",
+    "cuerpo": "Se puede seguir junto al plan escrito del primer vídeo para observar cómo una secuencia descrita en papel se transforma en un lugar que el jugador debe recorrer.",
+    "puntosClave": [
+      "Prueba el cierre como parte del recorrido completo.",
+      "Usa el bloqueado para comprobar qué momentos del plan llegan al jugador."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Half-Life 2",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=5SSBNNaBSrA",
+    "video": "https://www.youtube.com/watch?v=5SSBNNaBSrA",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  },
+  {
+    "id": "steve-lee-gmg_j3gtj00",
+    "tema": "Prototipado",
+    "titulo": "Para qué sirve el bloqueado de un nivel",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Lee dedica el vídeo al papel del bloqueado en diseño de niveles.",
+    "cuerpo": "La etapa permite revisar recorridos y escalas con geometría provisional y descubrir qué conviene cambiar antes de producir el aspecto final.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "puntosClave": [
+      "Usa geometría provisional para poder iterar.",
+      "Evalúa el bloqueado con preguntas de diseño concretas."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [],
+    "fuente": "https://www.youtube.com/watch?v=GMg_J3GTj00",
+    "video": "https://www.youtube.com/watch?v=GMg_J3GTj00",
+    "referencia": "Steve Lee · Level and Game Design",
+    "revisado": true
+  }
+]

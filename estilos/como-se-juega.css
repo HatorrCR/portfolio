@@ -460,6 +460,20 @@ footer { border-top: 1px solid var(--linea); }
   outline: 2px solid #edc591;
   outline-offset: -5px;
 }
+.coleccion-creativos { min-width: 0; align-self: start; }
+.coleccion-creativos summary strong { white-space: normal; overflow-wrap: anywhere; }
+.coleccion-creativos summary span::after { content: ' ▾'; }
+.coleccion-creativos[open] summary span::after { content: ' ▴'; }
+.coleccion-creativos ul { margin: 0; padding: 0; list-style: none; }
+#catalogo .coleccion-creativos a {
+  display: block;
+  padding: .65rem .5rem;
+  color: #fff4dc;
+  background: #40362c;
+  overflow-wrap: anywhere;
+}
+#catalogo .coleccion-creativos a:hover,
+#catalogo .coleccion-creativos a:focus-visible { background: #5d4b3b; text-decoration: underline; }
 .biblioteca-estanteria .panel-catalogo {
   padding: 20px 24px;
   border: 1px solid #c9baa1;

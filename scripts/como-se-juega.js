@@ -25,6 +25,8 @@ const sourceSections = {
   videos: ['Vídeos', ['Vídeo']]
 };
 const sectionKey = params.get('seccion');
+const sakuraiSection = !isPapers && sectionKey === 'sakurai';
+const sakuraiUrl = '?seccion=sakurai';
 const academicSections = {"conceptos":["Conceptos","Definiciones, ejemplos documentados y límites."],"evidencia":["Evidencia por pregunta","Qué se ha estudiado, cómo y hasta dónde llegan los resultados."],"metodos":["Métodos de evaluación","Protocolos para probar decisiones de diseño en tu prototipo."]};
 const academicSection = Object.hasOwn(academicSections, sectionKey) ? academicSections[sectionKey] : null;
 const isDiagnosis = !isPapers && sectionKey === 'diagnostico';
@@ -73,12 +75,12 @@ const libraryQuery = values => new URLSearchParams({
   ...(isPapers ? {papers: selected} : {}),
   ...(isInterviews ? {seccion: 'entrevistas'} : {}),
   ...(collection ? {coleccion: collection} : {}),
-  ...(sourceSection || isDevelopment || isDiagnosis || sectionKey === 'biblioteca' ? {seccion: sectionKey} : {}),
+  ...(sourceSection || isDevelopment || isDiagnosis || sakuraiSection || sectionKey === 'biblioteca' ? {seccion: sectionKey} : {}),
   ...(discipline ? {diseno: areaKey, ...(designCategory ? {categoria: designCategory} : {})} : {}),
   ...(currentTopic ? {tema: currentTopic} : {}),
   ...values
 });
-const libraryUrl = 'como-se-juega.html?' + libraryQuery({...(discipline || currentTopic || isPapers || sourceSection || isInterviews || isDevelopment || isDiagnosis ? {} : {seccion: 'biblioteca'})}) + '#catalogo';
+const libraryUrl = 'como-se-juega.html?' + libraryQuery({...(discipline || currentTopic || isPapers || sourceSection || isInterviews || isDevelopment || isDiagnosis || sakuraiSection ? {} : {seccion: 'biblioteca'})}) + '#catalogo';
 const normalize = value => value.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
 
 const slug = value => normalize(value).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -2601,6 +2603,7 @@ function showReading(entries, archive) {
   const id = params.get('lectura') ?? archive?.id;
   if (!id) return;
   addSearchReturn();
+  if (sakuraiSection) reading.append(link('Volver a la colección de Sakurai', sakuraiUrl + '#catalogo'));
   const resource = entries.find(entry => entry.id === id);
   const title = element('h1', resource?.titulo ?? 'Recurso no encontrado');
   title.id = 'titulo-lectura';
@@ -3240,6 +3243,12 @@ async function loadCatalog() {
   if (!response.ok) throw new Error('No se pudo cargar el catálogo');
   const published = await response.json();
   const catalog = applyCatalogDrafts(published);
+  let sakurai = [];
+  if (sakuraiSection) {
+    const series = await fetch('datos/sakurai.json', {cache: 'no-cache'});
+    if (!series.ok) throw new Error('No se pudo cargar la colección de Sakurai');
+    sakurai = await series.json();
+  }
   setupCatalogEditor(published, catalog);
   if (sectionKey === 'favoritos') {
     showFavorites(catalog);
@@ -3268,11 +3277,11 @@ async function loadCatalog() {
   const editorialView = Boolean(discipline || topTopic);
   const sectionHub = Boolean(discipline && !category);
   const papersHub = isPapers && !language;
-  const libraryHub = !academicSection && !editorialView && !isPapers && !isInterviews && !isDevelopment && !isDiagnosis && !sourceSection && !isHome;
+  const libraryHub = !academicSection && !editorialView && !isPapers && !isInterviews && !isDevelopment && !isDiagnosis && !sourceSection && !sakuraiSection && !isHome;
   const mechanicsView = category === 'Mecánicas' || topTopic === 'Mecánicas';
   const papers = sources.filter(entry => entry.formato === 'Estudio');
   const interviews = sources.filter(entry => entry.formato === 'Entrevista');
-  const relevant = academicSection ? catalog.filter(entry => entry.seccionAcademica === sectionKey)
+  const relevant = sakuraiSection ? sakurai.slice(1) : academicSection ? catalog.filter(entry => entry.seccionAcademica === sectionKey)
     : editorialView
     ? own.filter(entry => !isArchive(entry) && (category ? designTopic(entry) === category : entry.tema === topTopic))
     : isPapers ? papers.filter(entry => !language || sourceLanguage(entry) === languages[language])
@@ -3282,7 +3291,7 @@ async function loadCatalog() {
     : sourceSection ? sources.filter(entry => sourceSection[1].includes(entry.formato))
     : sources;
 
-  const heading = academicSection ? academicSection[0] : language ? 'Papers en ' + languages[language].toLowerCase() :
+  const heading = sakuraiSection ? 'Masahiro Sakurai' : academicSection ? academicSection[0] : language ? 'Papers en ' + languages[language].toLowerCase() :
     isPapers ? 'Papers' : isInterviews ? 'Entrevistas' : isDevelopment ? 'Decisiones de desarrollo' : isDiagnosis ? diagnosisTitle :
     sourceSection?.[0] ?? (discipline ? category || discipline[0] : topTopic || 'Biblioteca');
   document.querySelector('#titulo-catalogo').textContent = heading;
@@ -3300,7 +3309,7 @@ async function loadCatalog() {
   }
   if (params.has('lectura') || archive) {
     document.querySelector('#catalogo').hidden = true;
-    showReading(catalog, archive);
+    showReading(sakuraiSection ? [...catalog, ...sakurai] : catalog, archive);
     return;
   }
 
@@ -3309,8 +3318,22 @@ async function loadCatalog() {
   const clear = document.querySelector('#limpiar-catalogo');
   const more = document.querySelector('#mas-fichas');
   let activeCollection = null;
-  let pageSize = 5;
+  const pageStep = sakuraiSection ? 18 : 5;
+  let pageSize = pageStep;
   const shelfCards = new Map();
+  if (sakuraiSection) {
+    sections.hidden = false;
+    sections.setAttribute('aria-label', 'Sobre la serie');
+    sections.append(link('Leer la ficha general de la serie', sakuraiUrl + '&lectura=sakurai-serie'));
+    const total = document.querySelector('#biblioteca-total');
+    total.textContent = relevant.length + ' episodios · ' + relevant.filter(entry => entry.revisado).length + ' fichas revisadas';
+    total.hidden = false;
+    search.placeholder = 'Buscar por tema o título del episodio';
+    more.addEventListener('click', () => {
+      pageSize += pageStep;
+      render();
+    });
+  }
   if (isDevelopment) {
     const description = element('p', 'Postmortems y entrevistas donde los equipos cuentan qué probaron, qué cambiaron y por qué.', 'descripcion-seccion');
     const examples = element('section', '', 'ejemplos-decisiones');
@@ -3359,6 +3382,10 @@ async function loadCatalog() {
     sections.hidden = false;
     sections.classList.add('estanteria');
     sections.setAttribute('aria-label', 'Colecciones de la Biblioteca');
+    const sakuraiLink = link('', sakuraiUrl + '#catalogo');
+    sakuraiLink.classList.add('lomo-coleccion');
+    sakuraiLink.append(element('strong', 'Masahiro Sakurai'), element('span', 'Colección de vídeos'));
+    sections.append(sakuraiLink);
     const collections = [
       ['Estudios', ['Estudio']],
       ['Charlas', ['Charla', 'Conferencia']],
@@ -3444,10 +3471,11 @@ async function loadCatalog() {
       (!topic.value || entry.tema === topic.value) &&
       (!libraryHub || ((!activeCollection || activeCollection.includes(entry.formato)) &&
         (!languageFilter.value || sourceLanguage(entry) === languageFilter.value))) &&
-      normalize([entry.titulo, entry.resumen, entry.tema, entry.formato, entry.id].join(' ')).includes(query)
+      normalize([entry.titulo, entry.resumen, entry.tema, entry.formato, entry.id, entry.episodioOriginal].join(' ')).includes(query)
     );
-    more.hidden = !libraryHub || matches.length <= pageSize;
-    const visible = libraryHub ? matches.slice(0, pageSize) : sectionKey === 'conceptos'
+    const paginated = libraryHub || sakuraiSection;
+    more.hidden = !paginated || matches.length <= pageSize;
+    const visible = paginated ? matches.slice(0, pageSize) : sectionKey === 'conceptos'
       ? [...matches].sort((a, b) => a.titulo.localeCompare(b.titulo, 'es')) : matches;
     results.replaceChildren(...visible.map(entry => {
       if (isEditorial(entry)) {
@@ -3469,7 +3497,7 @@ async function loadCatalog() {
   }
 
   function refresh() {
-    pageSize = 5;
+    pageSize = pageStep;
     render();
   }
 

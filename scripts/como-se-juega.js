@@ -3389,7 +3389,16 @@ async function loadCatalog() {
     const creatorList = element('ul', '');
     for (const [name, href] of creators) {
       const item = element('li', '');
-      item.append(link(name, href));
+      const creatorLink = link(name, href);
+      item.append(creatorLink);
+      if (href === sakuraiUrl + '#catalogo') {
+        fetch('datos/sakurai.json', {cache: 'no-cache'})
+          .then(response => response.ok ? response.json() : null)
+          .then(entries => {
+            if (Array.isArray(entries)) creatorLink.textContent = name + ' · ' + entries.length + ' fichas';
+          })
+          .catch(() => {});
+      }
       creatorList.append(item);
     }
     creatorShelf.append(creatorTitle, creatorList);

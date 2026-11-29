@@ -3273,6 +3273,30 @@ async function loadCatalog() {
   if (!response.ok) throw new Error('No se pudo cargar el catálogo');
   const published = await response.json();
   const catalog = applyCatalogDrafts(published);
+  if (creatorSection || sectionKey === 'creativos') {
+    document.querySelector('.barra a[href="?seccion=creativos#catalogo"]').setAttribute('aria-current', 'page');
+  }
+  if (sectionKey === 'creativos') {
+    document.querySelector('.portada').hidden = true;
+    document.querySelector('#novedades').hidden = true;
+    document.querySelector('#titulo-catalogo').textContent = 'Creativos de la industria';
+    search.form.hidden = true;
+    status.hidden = true;
+    const sections = document.querySelector('#secciones');
+    sections.hidden = false;
+    sections.classList.add('rejilla-creativos');
+    sections.setAttribute('aria-label', 'Colecciones por autor');
+    for (const creator of creatorCollections) {
+      const card = link('', creatorUrl(creator) + '#catalogo');
+      const count = element('span', '');
+      card.append(element('strong', creator.name), count);
+      sections.append(card);
+      loadCreatorEntries(creator)
+        .then(entries => { count.textContent = entries.length + (entries.length === 1 ? ' ficha' : ' fichas'); })
+        .catch(() => {});
+    }
+    return;
+  }
   const creatorEntries = creatorSection ? await loadCreatorEntries(creatorSection) : [];
   setupCatalogEditor(published, catalog);
   if (sectionKey === 'favoritos') {
@@ -3348,7 +3372,8 @@ async function loadCatalog() {
   const shelfCards = new Map();
   if (creatorSection) {
     sections.hidden = false;
-    sections.setAttribute('aria-label', 'Sobre la serie');
+    sections.setAttribute('aria-label', 'Navegación de la colección');
+    sections.append(link('Volver a Creativos de la industria', '?seccion=creativos#catalogo'));
     sections.append(link('Leer la ficha general de la serie', creatorUrl(creatorSection) + '&' + new URLSearchParams({lectura: creatorSection.general})));
     const total = document.querySelector('#biblioteca-total');
     total.textContent = relevant.length + ' episodios · ' + relevant.filter(entry => entry.revisado).length + ' fichas revisadas';
@@ -3407,22 +3432,6 @@ async function loadCatalog() {
     sections.hidden = false;
     sections.classList.add('estanteria');
     sections.setAttribute('aria-label', 'Colecciones de la Biblioteca');
-    const creatorShelf = element('details', '', 'coleccion-creativos');
-    const creatorTitle = element('summary', '', 'lomo-coleccion');
-    creatorTitle.append(element('strong', 'Creativos de la industria'), element('span', 'Ver colecciones'));
-    const creatorList = element('ul', '');
-    for (const creator of creatorCollections) {
-      const item = element('li', '');
-      const creatorLink = link(creator.name, creatorUrl(creator) + '#catalogo');
-      item.append(creatorLink);
-      loadCreatorEntries(creator)
-        .then(entries => {
-          creatorLink.textContent = creator.name + ' · ' + entries.length + ' fichas';
-        })
-        .catch(() => {});
-      creatorList.append(item);
-    }
-    creatorShelf.append(creatorTitle, creatorList);
     const collections = [
       ['Estudios', ['Estudio']],
       ['Charlas', ['Charla', 'Conferencia']],
@@ -3445,19 +3454,9 @@ async function loadCatalog() {
       shelfCards.set(book, formats);
       sections.append(book);
     }
-    sections.append(creatorShelf);
-    function placeCreatorList() {
-      if (!creatorShelf.open) return;
-      const viewport = document.documentElement.clientWidth;
-      const {right} = creatorShelf.getBoundingClientRect();
-      const available = viewport - right - 16;
-      const itemWidth = creatorList.firstElementChild?.getBoundingClientRect().width ?? 0;
-      const stackBelow = available < itemWidth;
-      creatorShelf.classList.toggle('creativos-sin-espacio-lateral', stackBelow);
-      creatorList.style.maxInlineSize = Math.max(0, stackBelow ? right - 12 : available) + 'px';
-    }
-    creatorShelf.addEventListener('toggle', placeCreatorList);
-    window.addEventListener('resize', placeCreatorList);
+    const creatorCard = link('Creativos de la industria', '?seccion=creativos#catalogo');
+    creatorCard.className = 'lomo-coleccion lomo-creativos';
+    sections.append(creatorCard);
     languageFilter.addEventListener('change', refresh);
     clear.addEventListener('click', () => {
       activeCollection = null;

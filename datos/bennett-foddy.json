@@ -1,0 +1,81 @@
+[
+  {
+    "id": "bennett-foddy-general",
+    "titulo": "Bennett Foddy",
+    "tema": "Diseño de videojuegos",
+    "formato": "Serie",
+    "idioma": "Inglés",
+    "resumen": "Control, dificultad y frustración como parte expresiva de una partida.",
+    "cuerpo": "## Qué reúne la colección\n\nLa frustración como decisión en Getting Over It · Bennett Foddy en NYU Game Center",
+    "puntosClave": [
+      "El coste de fallar tiene un efecto expresivo además de ajustar la dificultad."
+    ],
+    "fuente": "https://gamecenter.nyu.edu/event/nyu-game-center-lecture-series-presents-bennett-foddy/",
+    "referencia": "Bennett Foddy"
+  },
+  {
+    "id": "bennett-foddy-frustracion",
+    "titulo": "La frustración como decisión en Getting Over It",
+    "tema": "Diseño de sistemas",
+    "formato": "Pódcast",
+    "idioma": "Inglés",
+    "resumen": "En Design Notes, Foddy habla de la frustración como recurso expresivo y del público que tenía en mente al hacer Getting Over It.",
+    "cuerpo": "## Qué explica la fuente\n\nEn Design Notes, Foddy habla de la frustración como recurso expresivo y del público que tenía en mente al hacer Getting Over It. La conversación examina cómo el esfuerzo de manejar la interfaz puede formar parte de la experiencia que busca el diseñador.\n\n## Aplicación al diseño\n\nConserva el mismo tramo de escalada y prueba dos puntos de recuperación tras caer. Pregunta qué sintió la persona al perder altura y qué sabía que podía hacer para recuperarla.",
+    "puntosClave": [
+      "El coste de fallar tiene un efecto expresivo además de ajustar la dificultad."
+    ],
+    "juegos": [
+      {
+        "nombre": "Getting Over It with Bennett Foddy",
+        "observacion": "Caso tratado o citado en la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://design.google/library/bennett-foddy-getting-over-it-interview",
+    "referencia": "Bennett Foddy",
+    "materiales": [
+      {
+        "nombre": "Recurso complementario",
+        "url": "https://storage.googleapis.com/gd-misc/DesignNotes_Transcript_E07.pdf"
+      }
+    ],
+    "revisado": true
+  },
+  {
+    "id": "bennett-foddy-nyu",
+    "titulo": "Bennett Foddy en NYU Game Center",
+    "tema": "Oficio",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "La sesión de NYU Game Center presenta a Foddy a través de su trayectoria como diseñador independiente.",
+    "cuerpo": "## Qué explica la fuente\n\nLa sesión de NYU Game Center presenta a Foddy a través de su trayectoria como diseñador independiente. La ficha del encuentro sitúa QWOP, Getting Over It y Baby Steps como referencias para entender su trabajo.",
+    "puntosClave": [
+      "La grabación reúne material de primera mano en torno a la trayectoria del diseñador."
+    ],
+    "juegos": [
+      {
+        "nombre": "QWOP",
+        "observacion": "Caso tratado o citado en la fuente."
+      },
+      {
+        "nombre": "Getting Over It with Bennett Foddy",
+        "observacion": "Caso tratado o citado en la fuente."
+      },
+      {
+        "nombre": "Baby Steps",
+        "observacion": "Caso tratado o citado en la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://www.youtube.com/watch?v=Th6wXgKDse8",
+    "referencia": "Bennett Foddy",
+    "video": "https://www.youtube.com/watch?v=Th6wXgKDse8",
+    "materiales": [
+      {
+        "nombre": "Recurso complementario",
+        "url": "https://gamecenter.nyu.edu/event/nyu-game-center-lecture-series-presents-bennett-foddy/"
+      }
+    ],
+    "revisado": true
+  }
+]

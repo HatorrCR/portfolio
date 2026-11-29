@@ -1,0 +1,67 @@
+[
+  {
+    "id": "kelsey-beachum-general",
+    "titulo": "Kelsey Beachum",
+    "tema": "Diseño de videojuegos",
+    "formato": "Serie",
+    "idioma": "Inglés",
+    "resumen": "Diseño narrativo de Outer Wilds, con especial atención a cómo una pista puede dar al jugador un motivo para explorar.",
+    "cuerpo": "## Qué reúne la colección\n\nCómo Outer Wilds despierta curiosidad al explorar · Contar una historia cuyo orden de descubrimiento cambia",
+    "puntosClave": [
+      "Una pista puede recompensar el recorrido y orientar el siguiente."
+    ],
+    "fuente": "https://kelseybeachum.com/projects",
+    "referencia": "Kelsey Beachum"
+  },
+  {
+    "id": "kelsey-beachum-curiosidad",
+    "titulo": "Cómo Outer Wilds despierta curiosidad al explorar",
+    "tema": "Diseño narrativo",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Beachum explica cómo la historia no lineal sostiene la exploración de un sistema solar en bucle.",
+    "cuerpo": "## Aviso de destripes\n\nEl vídeo analiza ejemplos de Outer Wilds.\n\n## Qué explica la fuente\n\nBeachum explica cómo la historia no lineal sostiene la exploración de un sistema solar en bucle. Examina qué decisiones narrativas despiertan curiosidad y cómo los hallazgos dan razones para buscar otros lugares.\n\n## Aplicación al diseño\n\nColoca en dos lugares distintos pistas que planteen la misma pregunta desde ángulos diferentes. Prueba ambos órdenes de visita y pregunta qué destino investigaría después la persona y qué indicio la llevó hasta él.",
+    "puntosClave": [
+      "Una pista puede recompensar el recorrido y orientar el siguiente."
+    ],
+    "juegos": [
+      {
+        "nombre": "Outer Wilds",
+        "observacion": "Caso tratado o citado en la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://www.youtube.com/watch?v=QaGu9tGCNbI",
+    "referencia": "Kelsey Beachum",
+    "video": "https://www.youtube.com/watch?v=QaGu9tGCNbI",
+    "materiales": [
+      {
+        "nombre": "Recurso complementario",
+        "url": "https://www.gdcvault.com/play/1027368/Independent-Games-Summit-Sparking-Curiosity"
+      }
+    ],
+    "revisado": true
+  },
+  {
+    "id": "kelsey-beachum-orden",
+    "titulo": "Contar una historia cuyo orden de descubrimiento cambia",
+    "tema": "Diseño narrativo",
+    "formato": "Artículo",
+    "idioma": "Inglés",
+    "resumen": "El programa de Meaningful Play documenta una charla de Beachum sobre texto y narrativa en Outer Wilds.",
+    "cuerpo": "## Qué explica la fuente\n\nEl programa de Meaningful Play documenta una charla de Beachum sobre texto y narrativa en Outer Wilds. El planteamiento se centra en contar hechos que tienen un orden propio sin controlar en qué punto entra cada jugador. El programa recoge el alcance de la charla.",
+    "puntosClave": [
+      "La cronología de los hechos y el orden en que se conocen son dos decisiones distintas."
+    ],
+    "juegos": [
+      {
+        "nombre": "Outer Wilds",
+        "observacion": "Caso tratado o citado en la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://meaningfulplay.msu.edu/2018/program.php?detailed=1",
+    "referencia": "Kelsey Beachum",
+    "revisado": true
+  }
+]

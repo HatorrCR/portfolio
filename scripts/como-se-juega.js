@@ -29,7 +29,10 @@ const creatorCollections = [
   {key: 'sakurai', name: 'Masahiro Sakurai', file: 'datos/sakurai.json', general: 'sakurai-serie'},
   {key: 'steve-lee', name: 'Steve Lee', file: 'datos/steve-lee.json', general: 'steve-lee-general'},
   {key: 'tim-cain', name: 'Tim Cain', file: 'datos/tim-cain.json', general: 'tim-cain-general'},
-  {key: 'mark-brown', name: 'Mark Brown', file: 'datos/mark-brown.json', general: 'mark-brown-general'}
+  {key: 'mark-brown', name: 'Mark Brown', file: 'datos/mark-brown.json', general: 'mark-brown-general'},
+  {key: 'josh-sawyer', name: 'Josh Sawyer', file: 'datos/josh-sawyer.json', general: 'josh-sawyer-general'},
+  {key: 'raph-koster', name: 'Raph Koster', file: 'datos/raph-koster.json', general: 'raph-koster-general'},
+  {key: 'daniel-mullins', name: 'Daniel Mullins', file: 'datos/daniel-mullins.json', general: 'daniel-mullins-general'}
 ];
 const creatorSection = !isPapers && creatorCollections.find(creator => creator.key === sectionKey);
 const creatorUrl = creator => '?seccion=' + creator.key;

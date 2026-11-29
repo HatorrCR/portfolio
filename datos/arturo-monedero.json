@@ -1,0 +1,67 @@
+[
+  {
+    "id": "arturo-monedero-general",
+    "titulo": "Arturo Monedero",
+    "tema": "Diseño de videojuegos",
+    "formato": "Serie",
+    "idioma": "Español",
+    "resumen": "Diseño y producción en Delirium Studios, con materiales en español sobre Los ríos de Alice.",
+    "cuerpo": "## Qué reúne la colección\n\nLos ríos de Alice en conversación con Arturo Monedero · De las canciones de Vetusta Morla al diseño de Los ríos de Alice",
+    "puntosClave": [
+      "El índice del vídeo permite pasar directamente a la conversación sobre Los ríos de Alice."
+    ],
+    "fuente": "https://www.usj.es/noticias-agenda/asier-quesada-arturo-monedero-delirium-studios-visitan-usj",
+    "referencia": "Arturo Monedero"
+  },
+  {
+    "id": "arturo-monedero-alice",
+    "titulo": "Los ríos de Alice en conversación con Arturo Monedero",
+    "tema": "Diseño narrativo",
+    "formato": "Vídeo",
+    "idioma": "Español",
+    "resumen": "Random Topic Games entrevista a Monedero sobre diseño y trayectoria profesional.",
+    "cuerpo": "## Qué explica la fuente\n\nRandom Topic Games entrevista a Monedero sobre diseño y trayectoria profesional. El tramo dedicado a Los ríos de Alice comienza en el minuto 9:10 y permite localizar el caso dentro de una conversación más amplia sobre el oficio.",
+    "puntosClave": [
+      "El índice del vídeo permite pasar directamente a la conversación sobre Los ríos de Alice."
+    ],
+    "juegos": [
+      {
+        "nombre": "Los ríos de Alice",
+        "observacion": "Caso tratado o citado en la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://www.youtube.com/watch?v=dRlY2vjATiE",
+    "referencia": "Arturo Monedero",
+    "video": "https://www.youtube.com/watch?v=dRlY2vjATiE",
+    "revisado": true
+  },
+  {
+    "id": "arturo-monedero-taller",
+    "titulo": "De las canciones de Vetusta Morla al diseño de Los ríos de Alice",
+    "tema": "Proceso creativo",
+    "formato": "Artículo",
+    "idioma": "Español",
+    "resumen": "La presentación del taller de Creanavarra identifica Los ríos de Alice como caso para hablar del proceso creativo.",
+    "cuerpo": "## Qué explica la fuente\n\nLa presentación del taller de Creanavarra identifica Los ríos de Alice como caso para hablar del proceso creativo. Documenta que el proyecto se basó en canciones y letras de Vetusta Morla. La página recoge el planteamiento del encuentro.",
+    "puntosClave": [
+      "La música y las letras figuran como material de partida del juego."
+    ],
+    "juegos": [
+      {
+        "nombre": "Los ríos de Alice",
+        "observacion": "Caso tratado o citado en la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://www.creanavarra.es/taller-disenar-videojuegos-exito/",
+    "referencia": "Arturo Monedero",
+    "materiales": [
+      {
+        "nombre": "Recurso complementario",
+        "url": "https://www.usj.es/noticias-agenda/asier-quesada-arturo-monedero-delirium-studios-visitan-usj"
+      }
+    ],
+    "revisado": true
+  }
+]

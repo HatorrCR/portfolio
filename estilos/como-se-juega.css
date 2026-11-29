@@ -23,7 +23,7 @@ a { color: var(--acento); text-underline-offset: .2em; }
   gap: 10px;
   padding-block: clamp(18px, 4vw, 36px);
 }
-.redes-cabecera { display: flex; flex-shrink: 0; gap: 8px; }
+.redes-cabecera { display: flex; flex-direction: column; flex-shrink: 0; gap: 8px; }
 .red-social {
   display: grid;
   place-items: center;
@@ -35,6 +35,7 @@ a { color: var(--acento); text-underline-offset: .2em; }
   text-decoration: none;
 }
 .red-social--instagram { background: linear-gradient(145deg, #712ca2, #a72360 55%, #a84a2a); }
+.red-social--instagram svg { inline-size: 26px; block-size: 26px; }
 .red-social--x { background: #202226; }
 .red-social:hover { filter: brightness(1.18); }
 .red-social:focus-visible { outline: 2px solid currentColor; outline-offset: -5px; }

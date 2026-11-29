@@ -2264,20 +2264,25 @@ function renderLibraryReading(resource, entries) {
     highlights.append(element('h2', 'Puntos clave'), list);
     reading.append(highlights);
   }
-  const examples = element('section', '', 'ejemplos-biblioteca');
-  examples.append(element('h2', resource.juegosAnalizados ? 'Juegos mencionados' : 'Juegos donde fijarte'));
-  const games = element('dl', '');
-  for (const game of resource.juegos ?? []) {
-    const name = element('dt', '');
-    name.append(link(game.nombre, gamePageUrl(slug(game.nombre))));
-    games.append(name, element('dd', game.observacion));
+  if (resource.juegos?.length) {
+    const examples = element('section', '', 'ejemplos-biblioteca');
+    const games = element('dl', '');
+    for (const game of resource.juegos) {
+      const name = element('dt', '');
+      name.append(link(game.nombre, gamePageUrl(slug(game.nombre))));
+      games.append(name, element('dd', game.observacion));
+    }
+    examples.append(element('h2', 'Juegos mencionados'), games);
+    reading.append(examples);
   }
-  examples.append(games);
   if (resource.subtema) {
     const guide = entries.find(entry => isArchive(entry) && entry.tema === resource.tema && entry.subtema === resource.subtema);
-    if (guide) examples.append(link('Ver nuestra ficha de ' + guide.subtema, archiveUrl(guide.subtema)));
+    if (guide) {
+      const related = element('p', '');
+      related.append(link('Ver nuestra ficha de ' + guide.subtema, archiveUrl(guide.subtema)));
+      reading.append(related);
+    }
   }
-  if (games.childElementCount || examples.querySelector('a')) reading.append(examples);
   showSources(resource, entries);
 }
 

@@ -2602,13 +2602,28 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Un ensayo sobre cómo presentar reglas de juegos complejos sin abrumar a quien acaba de empezar.",
-    "cuerpo": "## En qué fijarte\n\nHaz una lista de todo lo que el jugador podría aprender y marca qué necesita para tomar su primera decisión. Lo demás puede aparecer cuando tenga una pregunta concreta. Mantén a mano una forma de recuperar lo explicado si cambia de estrategia o vuelve al juego varios días después.\n\n## Para probarlo\n\nPrueba a retrasar una instrucción hasta la primera vez que se puede aplicar. Comprueba si se entiende mejor en ese momento y si queda claro dónde volver a consultarla.",
+    "cuerpo": "## Qué explica la fuente\n\nMark Brown examina cómo enseñar juegos complejos y plantea que la explicación inicial puede complementarse con práctica y ayuda disponible cuando se necesita. En Offworld Trading Company distingue los tutoriales guiados de los desafíos donde se aprende probando. La combinación permite decidir qué información conviene dar antes de actuar y qué regla puede descubrirse con una respuesta clara.\n\n## Aplicación al diseño\n\nPrepara un reto guiado y otro de práctica con la misma regla. Registra qué entiende una persona en cada formato y qué consulta cuando se atasca. Después presenta una situación nueva donde ya no aparezca la instrucción inicial.\n\nPrueba a retrasar una instrucción hasta la primera vez que se puede aplicar. Comprueba si se entiende mejor en ese momento y si queda claro dónde volver a consultarla.",
     "referencia": "Mark Brown. Can we Improve Tutorials for Complex Games? Game Maker’s Toolkit.",
     "fuente": "https://www.youtube.com/watch?v=-GV814cWiAw",
     "juegos": [
       {
-        "nombre": "Civilization VI",
-        "observacion": "Empieza una partida y distingue qué avisos te permiten decidir ese turno y cuáles podrás usar más adelante."
+        "nombre": "Offworld Trading Company",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "The Elder Scrolls V: Skyrim",
+        "observacion": "Caso o referencia identificado en la fuente."
+      }
+    ],
+    "puntosClave": [
+      "La ayuda puede consultarse cuando surge una duda.",
+      "Guiar el primer uso y permitir experimentar cumplen funciones distintas."
+    ],
+    "juegosAnalizados": true,
+    "materiales": [
+      {
+        "nombre": "Transcripción del ensayo",
+        "url": "https://pickscribe.com/v/-GV814cWiAw"
       }
     ]
   },
@@ -2998,15 +3013,24 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Mark Brown analiza qué ocurre cuando jugar de la forma más eficiente te empuja hacia algo que resulta menos entretenido.",
-    "cuerpo": "## En qué fijarte\n\nObserva qué recompensa el sistema antes de juzgar la estrategia del jugador. Si quedarse quieto da el mismo progreso y menos riesgo, la decisión es comprensible. Prueba a dejar dos maneras de avanzar con costes diferentes y fíjate en si las dos se usan cuando cambia la situación.",
+    "cuerpo": "## Qué explica la fuente\n\nEl ensayo examina qué pasa cuando una estrategia eficaz lleva a repetir acciones poco variadas o a evitar riesgos. Mark Brown usa casos como XCOM para discutir cómo las reglas pueden orientar la conducta y menciona el papel de la munición en Hyper Light Drifter. La cuestión es qué incentivos sostienen un modo de jugar, incluso cuando el jugador preferiría otra experiencia.\n\n## Aplicación al diseño\n\nRegistra la táctica que repite una persona si su única meta es ganar. Cambia un coste o una recompensa y observa qué alternativas empieza a probar. Separa el éxito de la táctica de si genera las decisiones que querías observar.",
     "referencia": "Mark Brown. How Game Designers Protect Players From Themselves. Game Maker’s Toolkit.",
     "fuente": "https://www.youtube.com/watch?v=7L8vAGGitr8",
     "juegos": [
       {
-        "nombre": "Dark Souls",
-        "observacion": "Compara probar una zona con vida y frascos suficientes frente a avanzar agotado. Fíjate en cuándo una ruta conocida pasa de ser refugio a rutina."
+        "nombre": "XCOM 2",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Hyper Light Drifter",
+        "observacion": "Caso o referencia identificado en la fuente."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Las reglas pueden premiar una rutina poco variada.",
+      "Cambiar el incentivo permite comprobar qué conducta dependía de él."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "video-minish-cap-boss-keys",
@@ -3037,15 +3061,32 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Mark Brown revisa barreras que pueden aparecer al usar controles que piden velocidad, precisión o pulsaciones concretas.",
-    "cuerpo": "## En qué fijarte\n\nRegistra qué acciones hay que mantener, repetir rápido o combinar. Después prueba si se puede completar el mismo recorrido con otra entrada. Revisa también los menús. La alternativa tiene que estar a mano antes de encontrarte con la barrera.",
+    "cuerpo": "## Qué explica la fuente\n\nMark Brown repasa barreras que aparecen al pedir movimientos precisos, mantener botones o repetir pulsaciones. Su catálogo de ejemplos permite revisar entradas tanto en el menú como dentro de la partida. Dos opciones que parecen similares pueden resolver problemas distintos si una cambia la ubicación de la acción y otra la forma de activarla.\n\n## Aplicación al diseño\n\nEstablece un recorrido desde abrir el juego hasta superar un obstáculo. Marca dónde se exigen pulsaciones repetidas, simultáneas o mantenidas. Prueba alternativas sin cambiar el objetivo jugable y comprueba también que los avisos correspondan al control elegido.\n\nRegistra qué acciones hay que mantener, repetir rápido o combinar. Después prueba si se puede completar el mismo recorrido con otra entrada. Revisa también los menús. La alternativa tiene que estar a mano antes de encontrarte con la barrera.",
     "referencia": "Mark Brown. Making Games Better for Players with Motor Disabilities. Game Maker’s Toolkit.",
     "fuente": "https://www.youtube.com/watch?v=Ufe0i26DGiA",
     "juegos": [
       {
         "nombre": "Celeste",
-        "observacion": "Compara cuándo puedes pulsar una acción con holgura y cuándo una combinación te obliga a recolocar la mano."
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Uncharted: The Lost Legacy",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "The Last of Us",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Forza Horizon 4",
+        "observacion": "Caso o referencia identificado en la fuente."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Reasignación y reducción de pulsaciones resuelven necesidades distintas.",
+      "La configuración debe poder alcanzarse antes de encontrar la barrera."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "outer-wilds-curiosidad-gdc",
@@ -3279,13 +3320,19 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Mark Brown revisa barreras relacionadas con la memoria, la atención y la cantidad de información que hay que procesar.",
-    "cuerpo": "## En qué fijarte\n\nRetoma un juego tras varios días y anota qué debes recordar para decidir qué hacer ahora. Prueba un objetivo visible y un resumen consultable en momentos distintos. El primero puede orientar la siguiente acción y el segundo reconstruir por qué importa.",
+    "cuerpo": "## Qué explica la fuente\n\nEl episodio pertenece a la serie de Game Maker’s Toolkit dedicada a accesibilidad y aborda barreras cognitivas. La revisión se puede aplicar a situaciones donde hay que recordar instrucciones, coordinar varias tareas o leer un aviso breve. La investigación complementaria sobre accesibilidad cognitiva ayuda a convertir estas preguntas generales en aspectos observables de una interfaz.\n\n## Aplicación al diseño\n\nInterrumpe una tarea y pide retomarla tras una pausa. Registra qué información hay que recuperar y qué parte puede reconocerse en pantalla. Prueba un recordatorio de objetivo sin quitar las decisiones que pertenecen al reto y observa qué errores desaparecen.\n\nRetoma un juego tras varios días y anota qué debes recordar para decidir qué hacer ahora. Prueba un objetivo visible y un resumen consultable en momentos distintos. El primero puede orientar la siguiente acción y el segundo reconstruir por qué importa.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
     "referencia": "Mark Brown. Improving Games for Those with Cognitive Disabilities. Game Maker’s Toolkit.",
     "fuente": "https://www.youtube.com/watch?v=ObhvacfIOg0",
-    "juegos": [
+    "juegos": [],
+    "puntosClave": [
+      "Una barrera puede aparecer al retomar una actividad.",
+      "Un recordatorio se evalúa por qué información permite recuperar."
+    ],
+    "juegosAnalizados": true,
+    "materiales": [
       {
-        "nombre": "The Witcher 3: Wild Hunt",
-        "observacion": "Vuelve a una misión tras una pausa y mira qué información recuperas del diario antes de continuar."
+        "nombre": "Revisión académica sobre accesibilidad cognitiva",
+        "url": "https://link.springer.com/article/10.1007/s10209-025-01231-5"
       }
     ]
   },
@@ -3313,15 +3360,20 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Un análisis del director que complementa la presentación de Valve sobre cómo se regula la presión durante el recorrido.",
-    "cuerpo": "## En qué fijarte\n\nRecorre el mismo tramo varias veces y anota cuándo aparecen amenazas nuevas y cuándo tienes espacio para curarte. Fíjate en la alternancia más que en el número de enemigos de una sola ronda. En un prototipo, compara una sucesión fija con una que deje margen después del pico de presión.",
+    "cuerpo": "## Qué explica la fuente\n\nAI and Games presenta un análisis del director de Left 4 Dead y de cómo cambia la presión durante una partida cooperativa. El director observa la situación y modifica cuándo entra contenido, lo que ayuda a alternar momentos de tensión y de recuperación. Este vídeo sirve de complemento a la presentación técnica de Michael Booth.\n\n## Aplicación al diseño\n\nRegistra el momento en que el grupo se detiene, se reagrupa o usa recursos de curación. Compáralo con la secuencia de amenazas para identificar qué margen deja cada pausa. Si estudias el sistema, contrasta cada inferencia con la documentación técnica.\n\nRecorre el mismo tramo varias veces y anota cuándo aparecen amenazas nuevas y cuándo tienes espacio para curarte. Fíjate en la alternancia más que en el número de enemigos de una sola ronda. En un prototipo, compara una sucesión fija con una que deje margen después del pico de presión.",
     "referencia": "Tommy Thompson. The Director AI of Left 4 Dead. AI and Games.",
     "fuente": "https://www.youtube.com/watch?v=WbHMxo11HcU",
     "juegos": [
       {
         "nombre": "Left 4 Dead",
-        "observacion": "Registra qué haces en los intervalos entre ataques, como buscar suministros o reagruparte."
+        "observacion": "Caso o referencia identificado en la fuente."
       }
-    ]
+    ],
+    "puntosClave": [
+      "El director modifica el ritmo a lo largo del recorrido.",
+      "Las pausas pueden facilitar que el equipo se reorganice."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "godot-repositorio-demos",
@@ -3488,13 +3540,44 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Una recopilación de lecciones de diseño ordenadas por temas y con ejemplos de distintos juegos.",
-    "cuerpo": "## En qué fijarte\n\nElige un capítulo y escribe qué conducta te gustaría ver antes de cambiar tu prototipo. Vuelve al episodio después de probar para comparar qué parte de la idea se observa en tu juego y en qué parte necesitas adaptar el principio.",
+    "cuerpo": "## Qué explica la fuente\n\nMark Brown reúne diez ideas de su trabajo en Game Maker’s Toolkit. La primera compara dos entregas de Far Cry con elementos de ficción parecidos pero reglas que producen situaciones muy distintas. El recurso funciona como una selección argumentada de ejemplos y de preguntas que cada proyecto puede contrastar con su propia experiencia objetivo.\n\n## Aplicación al diseño\n\nEscoge dos juegos que compartan tema y describe qué acción se repite, qué recursos condicionan el riesgo y qué ocurre al perder. Formula una regla concreta para cambiar uno de esos efectos y pruébala antes de extender la comparación a todo el género.\n\nElige un capítulo y escribe qué conducta te gustaría ver antes de cambiar tu prototipo. Vuelve al episodio después de probar para comparar qué parte de la idea se observa en tu juego y en qué parte necesitas adaptar el principio.",
     "referencia": "Mark Brown. 10 Game Design Lessons from 10 Years of GMTK. Game Maker’s Toolkit.",
     "fuente": "https://www.youtube.com/watch?v=Cm2_drGLGbc",
     "juegos": [
       {
+        "nombre": "Far Cry 2",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Far Cry 4",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
         "nombre": "Portal",
-        "observacion": "Identifica una señal que te ayude a anticipar cuál será tu siguiente acción sin resolverte el puzle."
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Celeste",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Into the Breach",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Mind Over Magnet",
+        "observacion": "Caso o referencia identificado en la fuente."
+      }
+    ],
+    "puntosClave": [
+      "Las reglas pueden transformar la experiencia dentro del mismo tipo de ficción.",
+      "Una lección se pone a prueba en el proyecto donde se va a aplicar."
+    ],
+    "juegosAnalizados": true,
+    "materiales": [
+      {
+        "nombre": "Versión escrita de Mark Brown",
+        "url": "https://gmtk.substack.com/p/10-game-design-lessons-from-10-years"
       }
     ]
   },
@@ -9279,7 +9362,13 @@
     "resumen": "El texto propone abstraer patrones de juego mediante la idea de gestalts de jugabilidad.",
     "referencia": "Visuality, Gameplay Gestalts & Glocality: Abstracting Game",
     "fuente": "https://citeseerx.ist.psu.edu/document?doi=463509a6ebcd69f9af8533923801095527434724&repid=rep1&type=pdf",
-    "cuerpo": "El texto propone abstraer patrones de juego mediante la idea de gestalts de jugabilidad.\n\n## Aplicación al diseño\n\nBusca una secuencia que el jugador reconozca y ejecute como unidad, y describe qué señales disparan su inicio."
+    "cuerpo": "## Qué explica la fuente\n\nEl texto propone abstraer secuencias de juego mediante gestalts de jugabilidad. La unidad de análisis es un patrón de actividad reconocible que puede incluir percepción, decisión y respuesta. El enfoque permite comparar juegos que tienen presentaciones diferentes pero organizan acciones de una manera similar y ayuda a describir qué parte de un ciclo vuelve a aparecer.\n\n## Aplicación al diseño\n\nRegistra un tramo de juego distinguiendo señal, decisión y acción. Busca dónde comienza de nuevo la misma secuencia y qué cambia en cada repetición. Después compárala con un segundo juego y describe qué rasgo se mantiene sin depender del aspecto visual.\n\nBusca una secuencia que el jugador reconozca y ejecute como unidad, y describe qué señales disparan su inicio.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La unidad de análisis es una secuencia reconocible.",
+      "El patrón se puede comparar entre presentaciones distintas."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-foundations-gameplay",
@@ -9290,7 +9379,19 @@
     "resumen": "La tesis desarrolla bases conceptuales para discutir el diseño de la jugabilidad.",
     "referencia": "Foundations of Gameplay",
     "fuente": "https://www.diva-portal.org/smash/get/diva2%3A835337/FULLTEXT01.pdf",
-    "cuerpo": "La tesis desarrolla bases conceptuales para discutir el diseño de la jugabilidad.\n\n## Aplicación al diseño\n\nUsa un ejemplo concreto para comprobar si tu descripción separa la regla del uso que hacen de ella los jugadores."
+    "cuerpo": "## Qué explica la fuente\n\nLa tesis doctoral de Jussi Holopainen estudia cómo construir marcos conceptuales que ayuden al diseño de la jugabilidad. Relaciona los usos prácticos del diseño con antecedentes de investigación y examina formas de describir patrones que aparecen durante el juego. El objetivo es ofrecer maneras de razonar sobre un diseño y contrastar si los conceptos sirven al analizar una experiencia concreta.\n\n## Aplicación al diseño\n\nToma una secuencia que se repita y escribe qué la desencadena, qué puede hacer la persona y qué respuesta modifica su siguiente acción. Pide a otra persona aplicarle la misma descripción en un juego distinto y anota qué aspecto se vuelve difícil de explicar.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "Un marco sirve si permite describir decisiones de forma comprobable.",
+      "Los patrones se contrastan al aplicarlos a casos distintos."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [],
+    "materiales": [
+      {
+        "nombre": "Perfil académico de Jussi Holopainen",
+        "url": "https://www.scm.cityu.edu.hk/en/people/holopainen-jussi-pekka"
+      }
+    ]
   },
   {
     "id": "academico-uoc-old-gods",
@@ -9383,7 +9484,13 @@
     "resumen": "Trabajo sobre narrativa ambiental y su relación con el diseño del espacio.",
     "referencia": "UPCommons · Universitat Politècnica de Catalunya",
     "fuente": "https://upcommons.upc.edu/entities/publication/a63fb402-5130-4aca-8716-1fe8d2ccb13e",
-    "cuerpo": "Trabajo sobre narrativa ambiental y su relación con el diseño del espacio.\n\n## Cómo llevarlo a un proyecto\n\nIdentifica qué pistas dependen del punto de vista y cuáles se entienden desde cualquier entrada."
+    "cuerpo": "## Qué explica la fuente\n\nLa memoria de la UPC se centra en cómo el diseño de niveles puede transmitir información narrativa a través del espacio. Una pista puede informar sobre lo que ocurrió antes o explicar qué amenaza se espera al entrar en una zona. Para usarla como recurso de diseño hay que decidir desde dónde se ve y cómo encaja con las rutas disponibles.\n\n## Aplicación al diseño\n\nColoca un rastro que solo se observe bien desde una entrada y pruébalo con un acceso alternativo. Registra qué explicación construye cada persona antes de continuar y si otra señal permite recuperar la información sin dirigirla por un único camino.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La ruta afecta a qué indicios se descubren.",
+      "La interpretación puede verificarse preguntando antes de revelar la solución."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-programacion",
@@ -9394,7 +9501,13 @@
     "resumen": "El proyecto elabora un documento de diseño para un videojuego educativo.",
     "referencia": "UPCommons · Universitat Politècnica de Catalunya",
     "fuente": "https://upcommons.upc.edu/entities/publication/f462a5b1-228e-4a7c-9427-c4f9b3dcbedb",
-    "cuerpo": "El proyecto elabora un documento de diseño para un videojuego educativo.\n\n## Cómo llevarlo a un proyecto\n\nContrasta cada objetivo docente con la acción que el juego pide practicar."
+    "cuerpo": "## Qué explica la fuente\n\nLa memoria de la UPC prepara un documento de diseño para un juego educativo gamificado dentro de una propuesta didáctica de iniciación a la programación. La contribución se sitúa en la definición de actividades y su encaje pedagógico. Conviene distinguir qué regla va a construir el alumnado y qué condición del juego permite observar que la entiende.\n\n## Aplicación al diseño\n\nEscribe una tarea que requiera ordenar instrucciones y otra que use las mismas instrucciones dentro de una condición. Decide qué error mostraría que se entendió solo el primer caso. Comprueba la progresión en un prototipo antes de atribuir resultados de aprendizaje al documento.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "El documento articula una actividad y su finalidad didáctica.",
+      "La transferencia necesita una tarea posterior distinta."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-proc-unity",
@@ -9405,7 +9518,13 @@
     "resumen": "El trabajo describe el desarrollo de un videojuego 2D generado proceduralmente en Unity.",
     "referencia": "UPCommons · Universitat Politècnica de Catalunya",
     "fuente": "https://upcommons.upc.edu/entities/publication/5ff6bd32-40be-4ba8-89f3-38de8439a6a8",
-    "cuerpo": "El trabajo describe el desarrollo de un videojuego 2D generado proceduralmente en Unity.\n\n## Cómo llevarlo a un proyecto\n\nDistingue las restricciones que garantizan recorridos posibles de las que producen variedad visual."
+    "cuerpo": "## Qué explica la fuente\n\nEl trabajo documenta un juego 2D en Unity que emplea generación procedural de laberintos y salas. Cada partida obtiene una disposición a partir de reglas que organizan el espacio. La variación geométrica abre la posibilidad de comparar recorridos, pero para valorarla conviene revisar qué decisiones cambian y si las salidas siguen cumpliendo las condiciones necesarias.\n\n## Aplicación al diseño\n\nGenera varios mapas con semillas registradas. Comprueba conexión entre entrada y salida y mide cuántos desvíos ofrecen una elección reconocible. Prueba la misma semilla dos veces al corregir un fallo para distinguir cambios del generador y cambios aleatorios en la muestra.\n\nDistingue las restricciones que garantizan recorridos posibles de las que producen variedad visual.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "Un mapa debe poder verificarse con una semilla conocida.",
+      "La conectividad se comprueba aparte de la variedad de decisiones."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-plataformas",
@@ -9455,7 +9574,18 @@
     "resumen": "Memoria asociada al proyecto 1711. El Setge.",
     "referencia": "UPCommons · Universitat Politècnica de Catalunya",
     "fuente": "https://upcommons.upc.edu/entities/publication/d4037d43-7c9d-4984-9eef-56b0542f2ba1",
-    "cuerpo": "Memoria asociada al proyecto 1711. El Setge.\n\n## Cómo llevarlo a un proyecto\n\nPermite analizar qué parte de un episodio histórico se comunica a través de las acciones y qué parte necesita contexto externo."
+    "cuerpo": "## Qué explica la fuente\n\nEl trabajo de la UPC se vincula a 1711. El Setge y aborda el traslado de un episodio histórico a un videojuego. El caso permite examinar qué sucesos se convierten en escenarios, qué acciones se ofrecen y cómo se presenta el contexto necesario para entenderlas. Conviene distinguir la reconstrucción documental de las reglas o licencias elegidas para jugar.\n\n## Aplicación al diseño\n\nSelecciona un lugar de la experiencia y anota qué datos históricos representa. Enumera qué puede cambiar la persona en ese contexto y qué hechos permanecen fijados. Comprueba si la presentación permite distinguir entre una acción posible en el juego y un suceso documentado.",
+    "puntosClave": [
+      "La adaptación selecciona qué hechos pasan a la interacción.",
+      "La libertad de actuar necesita un contexto que permita interpretar sus límites."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "1711. El Setge",
+        "observacion": "Caso o referencia identificado en la fuente."
+      }
+    ]
   },
   {
     "id": "lenguas-publishers",
@@ -9499,7 +9629,18 @@
     "resumen": "Trabajo centrado en un caso de producción de contenido en Fortnite.",
     "referencia": "UPCommons · Universitat Politècnica de Catalunya",
     "fuente": "https://upcommons.upc.edu/entities/publication/681233de-9ec3-4992-8f6b-c83d4d02dd63",
-    "cuerpo": "Trabajo centrado en un caso de producción de contenido en Fortnite.\n\n## Cómo llevarlo a un proyecto\n\nAl interpretar sus resultados, distingue los datos de un caso de las conclusiones aplicables a otros proyectos."
+    "cuerpo": "## Qué explica la fuente\n\nEl trabajo de la UPC estudia la producción de un juego creado como contenido de usuario con Unreal Editor for Fortnite. El caso permite distinguir cómo se organiza el desarrollo y cómo se describen los resultados al publicar en una plataforma que ya tiene su propio público y mecanismos de descubrimiento. Conviene conservar la relación entre cada decisión de producción y el resultado examinado.\n\n## Aplicación al diseño\n\nRegistra una decisión de alcance, su fecha y el criterio usado para mantenerla. Si se compara la respuesta del público antes y después, anota qué otros cambios ocurrieron a la vez en la experiencia o en su presentación.",
+    "puntosClave": [
+      "Las métricas de producción y de recepción responden a preguntas distintas.",
+      "Un cambio de alcance necesita una referencia de comparación."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Fortnite",
+        "observacion": "Caso o referencia identificado en la fuente."
+      }
+    ]
   },
   {
     "id": "lenguas-godot",
@@ -9549,7 +9690,26 @@
     "resumen": "Episodio de Tres vides dedicado a la creación de videojuegos.",
     "referencia": "3Cat",
     "fuente": "https://www.3cat.cat/3cat/t4xc2-com-es-fa-un-videojoc/video/6430396/",
-    "cuerpo": "Episodio de Tres vides dedicado a la creación de videojuegos.\n\n## Cómo llevarlo a un proyecto\n\nAl escucharlo, distingue las decisiones de diseño de las tareas necesarias para producirlas."
+    "cuerpo": "## Qué explica la fuente\n\nEl episodio de Tres vides presenta la creación de videojuegos desde varios perfiles de la industria catalana. La ficha de 3Cat identifica a Xènia Peña de Electronic Arts, Eduard López de IO Interactive y Mariona Valls de Mango Protocol junto a títulos asociados a su trabajo. Esa procedencia permite situar sus aportaciones dentro de estudios y proyectos de características distintas.\n\n## Aplicación al diseño\n\nDibuja el recorrido de una decisión de juego desde que se plantea hasta que la revisan quienes trabajan en otras áreas. Al comparar experiencias profesionales, registra qué responsabilidad ocupa cada persona y si está describiendo su propia tarea o la producción general.",
+    "puntosClave": [
+      "Un proyecto reúne perfiles y responsabilidades diferentes.",
+      "La experiencia de un equipo debe leerse junto con su contexto."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Los Sims",
+        "observacion": "Título asociado en 3Cat al trabajo de una persona invitada."
+      },
+      {
+        "nombre": "007 First Light",
+        "observacion": "Título asociado en 3Cat al trabajo de una persona invitada."
+      },
+      {
+        "nombre": "CLeM",
+        "observacion": "Título asociado en 3Cat al trabajo de una persona invitada."
+      }
+    ]
   },
   {
     "id": "lenguas-equilibrio",
@@ -9599,7 +9759,13 @@
     "resumen": "El trabajo documenta un juego de vestuario hecho en Construct 3.",
     "referencia": "Theseus · repositorio de universidades finlandesas",
     "fuente": "https://www.theseus.fi/handle/11111/216162",
-    "cuerpo": "El trabajo documenta un juego de vestuario hecho en Construct 3.\n\n## Cómo llevarlo a un proyecto\n\nExamina cómo se descubre qué elementos se pueden cambiar y cómo se confirma la selección."
+    "cuerpo": "## Qué explica la fuente\n\nEl trabajo documenta la creación y publicación en navegador de un juego de vestir hecho con Construct 3. La actividad requiere gestionar elementos visuales que se eligen y se combinan. Publicar permite comprobar si la escena se puede usar al cambiar de tamaño de pantalla o de método de entrada y si el resultado se muestra como esperaba quien juega.\n\n## Aplicación al diseño\n\nPrepara dos prendas que se superpongan y cambia su orden y su posición. Repite con ratón y pantalla táctil. Registra si la persona entiende qué pieza está seleccionada y qué resultado se conserva al cambiar de pantalla o volver al menú.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "Capas y selección afectan a cómo se interpreta la combinación.",
+      "La publicación web exige comprobar tamaños y métodos de entrada."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-guia-visual",
@@ -9661,7 +9827,13 @@
     "resumen": "Trabajo centrado en elementos visuales de juegos acogedores.",
     "referencia": "Theseus · repositorio de universidades finlandesas",
     "fuente": "https://www.theseus.fi/handle/10024/895573",
-    "cuerpo": "Trabajo centrado en elementos visuales de juegos acogedores.\n\n## Cómo llevarlo a un proyecto\n\nDistingue composición, color y animación antes de atribuir todo el tono a una sola decisión."
+    "cuerpo": "## Qué explica la fuente\n\nEl trabajo estudia elementos visuales relacionados con la estética de juegos acogedores. El material visual permite describir observaciones sobre forma, paleta y representación de espacios, sin asumir que un mismo tratamiento produzca el mismo efecto en todos los géneros. La relación entre estética y experiencia depende de lo que ocurre durante la interacción.\n\n## Aplicación al diseño\n\nPrepara dos versiones de una escena con la misma actividad y cambia una sola propiedad visible. Registra con qué palabras se describe el lugar y qué elementos se reconocen a distancia. Comprueba si el ritmo de la tarea modifica la valoración inicial del aspecto.\n\nDistingue composición, color y animación antes de atribuir todo el tono a una sola decisión.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La estética se describe mediante decisiones concretas.",
+      "El efecto percibido depende también de la actividad."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-niveles-plataformas",
@@ -9719,7 +9891,13 @@
     "resumen": "Roope Sorvo estudia formas de reunir narrativa y mecánicas.",
     "referencia": "Theseus · repositorio de universidades finlandesas",
     "fuente": "https://www.theseus.fi/bitstream/10024/126785/1/Thesis%20Roope%20Sorvo.pdf",
-    "cuerpo": "Roope Sorvo estudia formas de reunir narrativa y mecánicas.\n\n## Cómo llevarlo a un proyecto\n\nElige una acción repetida y describe qué comunica sobre el personaje o el mundo."
+    "cuerpo": "## Qué explica la fuente\n\nRoope Sorvo estudia la relación entre narrativa y mecánicas. El problema de diseño consiste en comprobar si la acción repetida durante la partida sostiene lo que se cuenta y qué información recibe el jugador al ejecutarla. La memoria sirve para formular un criterio de revisión de esa relación en vez de valorar cada sistema por separado.\n\n## Aplicación al diseño\n\nEscoge una acción que se repita a lo largo de una escena y explica qué cambia para el personaje al usarla. Cambia solo el contexto narrativo y compara si la misma acción sigue comunicando la intención. Después prueba una variante donde cambien sus consecuencias.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La mecánica puede sostener una parte del relato.",
+      "La relación se observa en qué cambia cuando se actúa."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-editor-modular",
@@ -9747,7 +9925,13 @@
     "resumen": "La memoria documenta un proceso de diseño de niveles que culmina en una demo.",
     "referencia": "Theseus · repositorio de universidades finlandesas",
     "fuente": "https://www.theseus.fi/bitstream/10024/109334/1/seppanen_jussi.pdf",
-    "cuerpo": "La memoria documenta un proceso de diseño de niveles que culmina en una demo.\n\n## Cómo llevarlo a un proyecto\n\nMarca cómo se reparte el reto entre los cinco tramos."
+    "cuerpo": "## Qué explica la fuente\n\nJussi Seppänen documenta el diseño de cinco niveles para una demo 2D. La memoria revisa cómo el diseño de niveles organiza dificultades y acciones antes de construir el recorrido. La demo permite examinar cómo se repite una mecánica y en qué punto deben cambiar las condiciones para que el reto no se resuelva de la misma forma.\n\n## Aplicación al diseño\n\nHaz una tabla de las cinco pantallas con el objetivo visible, el obstáculo y la acción prevista. Registra qué aprende la persona en una y dónde se le pide aplicarlo en otras. Después cambia solo un requisito para ver en qué momento conviene introducirlo.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "El orden de niveles organiza la práctica.",
+      "Una variante permite comprobar si la regla se entendió."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-mapas-procedurales",
@@ -9758,7 +9942,18 @@
     "resumen": "Se comparan métodos de generación con el proyecto LumberHat como caso.",
     "referencia": "Theseus · repositorio de universidades finlandesas",
     "fuente": "https://www.theseus.fi/handle/10024/925154",
-    "cuerpo": "Se comparan métodos de generación con el proyecto LumberHat como caso.\n\n## Cómo llevarlo a un proyecto\n\nDefine qué propiedades del mapa son requisitos de jugabilidad antes de elegir algoritmo."
+    "cuerpo": "## Qué explica la fuente\n\nLa memoria compara métodos de generación procedural para escoger uno que pueda aplicarse a LumberHat. La elección depende de las propiedades que deben conservar sus mapas, además de la variedad que el algoritmo puede producir. El caso permite examinar cómo se convierte una necesidad del juego en criterios para comparar alternativas antes de usarlas en el proyecto.\n\n## Aplicación al diseño\n\nConstruye una tabla con una restricción de conectividad, otra de espacio y una propiedad que te interese que varíe. Ejecuta ambos generadores con varias semillas y registra qué salidas cumplen las restricciones. Repite las semillas problemáticas al corregir un método.\n\nDefine qué propiedades del mapa son requisitos de jugabilidad antes de elegir algoritmo.",
+    "puntosClave": [
+      "Cada juego necesita criterios de generación propios.",
+      "Registrar la semilla permite repetir un fallo."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "LumberHat",
+        "observacion": "Caso o referencia identificado en la fuente."
+      }
+    ]
   },
   {
     "id": "lenguas-preproduccion",
@@ -9868,7 +10063,13 @@
     "resumen": "El trabajo estudia decisiones que pueden atraer a jugadores experimentados y a principiantes.",
     "referencia": "DiVA · repositorio universitario",
     "fuente": "https://hb.diva-portal.org/smash/get/diva2%3A1228694/FULLTEXT01.pdf",
-    "cuerpo": "El trabajo estudia decisiones que pueden atraer a jugadores experimentados y a principiantes.\n\n## Cómo llevarlo a un proyecto\n\nCompara dos recorridos y registra dónde cambian las dificultades de cada grupo."
+    "cuerpo": "## Qué explica la fuente\n\nEl estudio compara y revisa dos arenas de un juego competitivo cuerpo a cuerpo con pantalla dividida. Examina cómo el trazado afecta a la participación y utiliza iteración para incorporar lo aprendido en las pruebas. El problema de nivel incluye cuánto espacio hay para elegir una trayectoria y cómo cada participante entiende lo que ocurre fuera de su zona inmediata.\n\n## Aplicación al diseño\n\nMantén personajes y controles y cambia la distribución de obstáculos entre dos arenas. Registra dónde aparecen los encuentros, cuánto dura una persecución y si las personas que empiezan encuentran una ruta viable antes de conocer atajos.\n\nCompara dos recorridos y registra dónde cambian las dificultades de cada grupo.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "El trazado influye en cuándo se producen los encuentros.",
+      "Comparar versiones exige conservar las demás reglas."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-narrativa-lectura",
@@ -9879,7 +10080,13 @@
     "resumen": "Capítulo en sueco centrado en videojuegos como relatos.",
     "referencia": "DiVA · repositorio universitario",
     "fuente": "https://ltu.diva-portal.org/smash/record.jsf?pid=diva2%3A1573216",
-    "cuerpo": "Capítulo en sueco centrado en videojuegos como relatos.\n\n## Cómo llevarlo a un proyecto\n\nSirve para identificar qué parte de la narración se descubre mediante acciones del jugador."
+    "cuerpo": "## Qué explica la fuente\n\nEl artículo analiza el discurso de reseñas de videojuegos de 1999, 2009 y 2019 para examinar cómo se presentan los juegos como relatos. La unidad de análisis es lo que la crítica escribe sobre ellos. Esto permite comparar formas de describir la narración a lo largo del tiempo y exige separar esas descripciones de las propiedades observables en partidas.\n\n## Aplicación al diseño\n\nSelecciona reseñas de un mismo género y marca cuándo hablan de personajes, de acontecimientos y de acciones del jugador. Compara el vocabulario y la función de cada mención. Si difiere de lo que sucede en una escena, registra esa diferencia en vez de corregir retrospectivamente el texto.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "El corpus estudia el discurso sobre los juegos.",
+      "Los años comparados no sustituyen el análisis de partidas."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-produccion-2d",
@@ -9890,7 +10097,30 @@
     "resumen": "Trabajo universitario sobre un proceso de producción 2D y la relación entre editor y motor.",
     "referencia": "DiVA · repositorio universitario",
     "fuente": "https://bth.diva-portal.org/smash/get/diva2%3A830476/FULLTEXT01.pdf",
-    "cuerpo": "Trabajo universitario sobre un proceso de producción 2D y la relación entre editor y motor.\n\n## Cómo llevarlo a un proyecto\n\nRevisa qué herramientas permiten iterar un nivel sin modificar la lógica principal."
+    "cuerpo": "## Qué explica la fuente\n\nLa memoria sueca describe un proyecto compartido de producción 2D para el que el equipo acordó un enfoque de gráficos, sonido y diseño. Sitúa la propuesta en plataformas de acción con componentes de puzle y cita contraejemplos o referentes del género, entre ellos Contra III, Mischief Makers y Ai Chō Aniki. La comparación sirve para identificar qué quería combinar el equipo.\n\n## Aplicación al diseño\n\nEscoge un tramo de acción y un problema espacial dentro de una misma escena. Identifica qué cambia al introducir sonido o ajustar la composición sin modificar las reglas. Documenta el resultado de modo que pueda revisarse desde varias disciplinas.",
+    "puntosClave": [
+      "El proyecto parte de una visión común entre áreas.",
+      "Las referencias sirven para describir qué decisiones se quieren conservar."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Mario Bros.",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Contra III: The Alien Wars",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Mischief Makers",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Ai Chō Aniki",
+        "observacion": "Caso o referencia identificado en la fuente."
+      }
+    ]
   },
   {
     "id": "lenguas-interfaces-fps",
@@ -9901,7 +10131,13 @@
     "resumen": "Memoria en sueco sobre experiencia de usuario y diseño de interfaz en juegos de disparos.",
     "referencia": "DiVA · repositorio universitario",
     "fuente": "https://www.diva-portal.org/smash/get/diva2%3A1879180/FULLTEXT02",
-    "cuerpo": "Memoria en sueco sobre experiencia de usuario y diseño de interfaz en juegos de disparos.\n\n## Cómo llevarlo a un proyecto\n\nPrueba una señal de estado con el centro de atención ocupado."
+    "cuerpo": "## Qué explica la fuente\n\nLa memoria en sueco sitúa el diseño de interfaz dentro de la experiencia de usuario en juegos de disparos en primera persona. Un aviso puede competir con la necesidad de seguir un objetivo en un entorno en movimiento. Examinar su papel requiere identificar qué estado representa y en qué momento hace falta consultarlo.\n\n## Aplicación al diseño\n\nCambia la ubicación de un único indicador, conserva su aspecto y registra cuándo se mira antes de una acción. Prueba con dos situaciones de presión distinta para detectar qué problemas solo aparecen cuando el centro de la pantalla ya necesita atención sostenida.\n\nPrueba una señal de estado con el centro de atención ocupado.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La utilidad de un indicador depende de la decisión que apoya.",
+      "La presión de la tarea puede cambiar cuándo se consulta."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-mundos-ia",
@@ -9929,7 +10165,13 @@
     "resumen": "El trabajo de Nanna Thyra Fischer Topp explora el teatro de objetos como referencia para videojuegos.",
     "referencia": "Aalborg Universitet · repositorio de máster",
     "fuente": "https://projekter.aau.dk/design-computerspil-med-objekt-teater-fe8f3bd0.html",
-    "cuerpo": "El trabajo de Nanna Thyra Fischer Topp explora el teatro de objetos como referencia para videojuegos.\n\n## Cómo llevarlo a un proyecto\n\nObserva cómo un objeto puede comunicar un papel narrativo a través de la interacción."
+    "cuerpo": "## Qué explica la fuente\n\nNanna Thyra Fischer Topp examina el teatro de objetos como recurso para el diseño y la comunicación interna de un equipo de videojuegos. La referencia teatral permite ensayar posiciones y acciones con objetos físicos, haciendo más fácil discutir cómo se desarrolla una situación antes de implementarla. El interés está en cómo ayuda a expresar y revisar ideas.\n\n## Aplicación al diseño\n\nRepresenta con tres objetos una interacción que cuesta explicar por escrito. Cambia quién inicia la acción y comprueba si los participantes entienden del mismo modo el orden y las consecuencias. Conserva una fotografía o esquema antes de trasladar el resultado a una escena jugable.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "Los objetos permiten representar acciones y relaciones.",
+      "El ensayo puede descubrir desacuerdos antes de implementar."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-valhalla",
@@ -9984,7 +10226,42 @@
     "resumen": "La memoria distingue juegos comerciales y juegos de aprendizaje.",
     "referencia": "OsloMet · repositorio ODA",
     "fuente": "https://oda.oslomet.no/oda-xmlui/bitstream/handle/11250/3089194/Sakshaug_maikt-master2023.pdf?isAllowed=y&sequence=1",
-    "cuerpo": "La memoria distingue juegos comerciales y juegos de aprendizaje.\n\n## Cómo llevarlo a un proyecto\n\nIdentifica qué acción del juego se alinea realmente con el objetivo de la actividad."
+    "cuerpo": "## Qué explica la fuente\n\nSakshaug busca desarrollar un modelo de recurso digital para enseñar historia sami y probar elementos con estudiantes. La memoria distingue recursos creados para enseñar y juegos comerciales que pueden usarse dentro de una actividad docente. El texto menciona una experiencia educativa en Minecraft y otras obras que sitúan el tema dentro del catálogo disponible. Estas referencias cumplen papeles distintos del material que se desarrolla en el trabajo.\n\n## Aplicación al diseño\n\nDefine un objetivo de historia y anota qué acciones permite practicar el recurso elegido. Prepara una tarea posterior para comprobar qué información puede explicar el alumnado y cuáles de las conclusiones dependen de la conversación guiada.",
+    "puntosClave": [
+      "Un juego comercial puede aprovecharse con una actividad didáctica explícita.",
+      "El objetivo debe evaluarse en el contexto de la secuencia docente."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Minecraft",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "My Child Lebensborn",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Skábma: Snowfall",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Midnattssol",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Assassin’s Creed Odyssey",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Assassin’s Creed Valhalla",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Civilization",
+        "observacion": "Caso o referencia identificado en la fuente."
+      }
+    ]
   },
   {
     "id": "lenguas-ciencias-juego",
@@ -9995,7 +10272,13 @@
     "resumen": "Trabajo de máster sobre aprendizaje y motivación en ciencias en séptimo curso.",
     "referencia": "OsloMet · repositorio ODA",
     "fuente": "https://oda.oslomet.no/oda-xmlui/bitstream/handle/11250/3162519/no.oslomet%3Ainspera%3A230362736%3A54264646.pdf?isAllowed=y&sequence=1",
-    "cuerpo": "Trabajo de máster sobre aprendizaje y motivación en ciencias en séptimo curso.\n\n## Cómo llevarlo a un proyecto\n\nLee qué mide el estudio en cada dimensión antes de extrapolarlo a otro grupo."
+    "cuerpo": "## Qué explica la fuente\n\nLa memoria estudia un plan de enseñanza de ciencias con juego y simulación en séptimo curso. Recoge conversaciones sobre la actividad, con grabaciones de audio como parte de los datos. Esta aproximación permite examinar cómo se interpreta la experiencia y qué papel se atribuye al juego dentro de una secuencia docente concreta.\n\n## Aplicación al diseño\n\nPide al alumnado explicar con sus palabras qué cambió entre dos ensayos. Contrasta esa explicación con lo que observó en la simulación y registra qué intervención docente añadió información nueva. Valora por separado participación y capacidad de aplicar el concepto fuera de la actividad.\n\nLee qué mide el estudio en cada dimensión antes de extrapolarlo a otro grupo.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La motivación y el aprendizaje requieren evidencias diferentes.",
+      "Las conversaciones ayudan a interpretar qué parte de la secuencia influyó."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-diseno-aula",
@@ -10078,7 +10361,13 @@
     "resumen": "Mesa redonda sobre música y videojuegos en Galicia.",
     "referencia": "Mesa redonda publicada en vídeo",
     "fuente": "https://www.youtube.com/watch?v=p9HNIK7pSwo",
-    "cuerpo": "Mesa redonda sobre música y videojuegos en Galicia.\n\n## Cómo llevarlo a un proyecto\n\nAl revisarla, distingue la composición musical de las decisiones de integración y respuesta durante la partida."
+    "cuerpo": "## Qué explica la fuente\n\nLa mesa redonda sobre música y videojuegos en Galicia presenta una conversación sectorial, con participación de Galo Martínez como impulsor de Música e Videoxogos y cofundador del Museo do Videoxogo de Galicia. El encuadre reúne creación y difusión: ayuda a situar quién participa en la conversación sobre el audio de los juegos y desde qué actividad lo hace.\n\n## Aplicación al diseño\n\nAl revisar la grabación, anota cuándo una intervención trata la composición, la integración técnica o la divulgación. Si describe un ejemplo, localiza qué evento del juego activa el audio y quién decide cómo pasa de una pieza musical a una respuesta durante la partida.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "El programa permite situar las perspectivas de sus participantes.",
+      "Composición e integración interactiva plantean preguntas distintas."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-the-wall",
@@ -10111,7 +10400,13 @@
     "resumen": "Estudio de caso sobre diseño minimalista.",
     "referencia": "Masaryk University · repositorio académico",
     "fuente": "https://is.muni.cz/th/emugr/",
-    "cuerpo": "Estudio de caso sobre diseño minimalista.\n\n## Cómo llevarlo a un proyecto\n\nObserva qué elemento se elimina y cómo cambia el espacio de decisiones."
+    "cuerpo": "## Qué explica la fuente\n\nEliška Petrů estudia el diseño minimalista por medio de un caso y lo sitúa en la historia y los debates sobre videojuegos. La memoria busca identificar procedimientos característicos y organizarlos como material teórico. La reducción de un repertorio puede cambiar tanto la cantidad de reglas como el papel que cumple cada elemento visible en el espacio de decisiones.\n\n## Aplicación al diseño\n\nElimina una regla de un prototipo y registra qué alternativas desaparecen. Después observa si las señales restantes permiten reconstruir el objetivo. Compara dos versiones con igual número de acciones y distinta relación entre ellas para comprobar cuándo menos elementos producen una elección más clara.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "El alcance reducido se puede estudiar por las reglas que conserva.",
+      "La cantidad de elementos dice poco sin examinar sus relaciones."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-manuales",
@@ -10122,7 +10417,13 @@
     "resumen": "Análisis comparativo de textos académicos y manuales de diseño.",
     "referencia": "Masaryk University · repositorio académico",
     "fuente": "https://is.muni.cz/th/lffhq/",
-    "cuerpo": "Análisis comparativo de textos académicos y manuales de diseño.\n\n## Cómo llevarlo a un proyecto\n\nUsa una misma pregunta para comprobar qué justifica cada tipo de fuente."
+    "cuerpo": "## Qué explica la fuente\n\nJosef Bělehrádek plantea una comparación entre textos académicos y manuales seleccionados de diseño de juegos. Ambos tipos de texto pueden tratar problemas similares con propósitos distintos: discutir conceptos, ofrecer criterios de análisis o sugerir procedimientos. Una comparación exige conservar el corpus y el tipo de evidencia con que cada autor apoya sus afirmaciones.\n\n## Aplicación al diseño\n\nElige una decisión de diseño que aparezca en un manual y en un artículo de investigación. Anota qué definen como problema y cómo se comprueba su respuesta. Contrasta qué parte de cada texto sirve para interpretar un caso y qué parte se puede probar directamente.\n\nUsa una misma pregunta para comprobar qué justifica cada tipo de fuente.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La finalidad del texto afecta a cómo formula una recomendación.",
+      "Una comparación necesita explicar qué documentos se incluyen."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-witcher-kingdom",
@@ -10159,7 +10460,13 @@
     "resumen": "El trabajo analiza formas de trabajar la poesía mediante el diseño.",
     "referencia": "Masaryk University · repositorio académico",
     "fuente": "https://is.muni.cz/th/hqc1d/",
-    "cuerpo": "El trabajo analiza formas de trabajar la poesía mediante el diseño.\n\n## Cómo llevarlo a un proyecto\n\nDistingue el texto que se lee de la interacción que modifica su lectura."
+    "cuerpo": "## Qué explica la fuente\n\nTereza Szegényová pregunta cómo cambia la forma y la interpretación de elementos poéticos cuando se incorporan al diseño de un videojuego. Una pieza puede aparecer como texto que se encuentra o como elemento cuya estructura depende de acciones, recorridos y orden de lectura. El planteamiento pide observar cómo el medio organiza ese encuentro con el texto.\n\n## Aplicación al diseño\n\nOfrece dos fragmentos en orden fijo y luego permite encontrarlos en otro orden. Registra qué interpreta la persona antes de ver el segundo. Cambia una condición de interacción y revisa si altera el sentido que se atribuye al mismo verso.\n\nDistingue el texto que se lee de la interacción que modifica su lectura.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La interacción puede determinar el orden de lectura.",
+      "La interpretación depende de cuándo y dónde aparece el texto."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-cine",
@@ -10170,7 +10477,13 @@
     "resumen": "La investigación examina técnicas cinematográficas y vídeo en videojuegos.",
     "referencia": "Masaryk University · repositorio académico",
     "fuente": "https://is.muni.cz/th/uzyv1/",
-    "cuerpo": "La investigación examina técnicas cinematográficas y vídeo en videojuegos.\n\n## Cómo llevarlo a un proyecto\n\nCompara una escena que se recorre con otra en la que el encuadre controla la información."
+    "cuerpo": "## Qué explica la fuente\n\nJan-Sebastian Uruba examina el uso de técnicas cinematográficas y vídeo en videojuegos. La memoria incluye el desarrollo de experiencias con vídeo interactivo, incorporado en algunos juegos junto con imágenes generadas por ordenador o en su lugar. El recurso permite discutir qué parte de la escena se fija al grabarla y cuál sigue abierta a la interacción.\n\n## Aplicación al diseño\n\nCompara una transición rodada con otra ejecutada dentro del motor. Registra si se puede interrumpir, qué sabe la persona mientras se reproduce y cómo recupera el control. Comprueba si señales de montaje y de interacción comunican el mismo momento para volver a actuar.\n\nCompara una escena que se recorre con otra en la que el encuadre controla la información.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "El vídeo y la imagen en tiempo real ofrecen distintos márgenes de modificación.",
+      "La devolución del control forma parte del diseño de la secuencia."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-narracion",
@@ -10181,7 +10494,13 @@
     "resumen": "Trabajo sobre videojuegos y narración.",
     "referencia": "Masaryk University · repositorio académico",
     "fuente": "https://is.muni.cz/th/tfx8y/",
-    "cuerpo": "Trabajo sobre videojuegos y narración.\n\n## Cómo llevarlo a un proyecto\n\nSigue qué información recibe el jugador antes de actuar y qué descubre como consecuencia de la acción."
+    "cuerpo": "## Qué explica la fuente\n\nLa memoria se pregunta cómo evaluar el potencial narrativo de los videojuegos frente a posturas tempranas que lo relegaban. El texto sitúa ese problema en los desarrollos del medio y en la discusión entre enfoques que estudian el juego o el relato. Evaluar esa relación exige mirar cómo una obra organiza lo que se cuenta y cuándo permite intervenir.\n\n## Aplicación al diseño\n\nCompara dos secuencias que comunican el mismo acontecimiento. Registra qué se descubre al recorrer el espacio, qué se explica de forma explícita y qué puede cambiar con una decisión. Describe luego qué propiedad de la interacción contribuye a la forma del relato.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La pregunta narrativa debe aplicarse a casos concretos.",
+      "Presentar un acontecimiento y dejar intervenir en él son decisiones distintas."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-elinor",
@@ -10248,7 +10567,13 @@
     "resumen": "Michal Kolejak presenta una charla sobre UX en videojuegos.",
     "referencia": "Game Days · intervenciones grabadas",
     "fuente": "https://www.youtube.com/watch?v=lbTsvxhZWYA",
-    "cuerpo": "Michal Kolejak presenta una charla sobre UX en videojuegos.\n\n## Cómo llevarlo a un proyecto\n\nIdentifica qué fricciones impiden actuar y cuáles forman parte del reto."
+    "cuerpo": "## Qué explica la fuente\n\nEl episodio entrevista a Michal Kolejak, responsable de UX en Pixel Federation, sobre qué distingue ese trabajo en videojuegos y qué dificultades encuentran estas funciones dentro de un estudio. Su presentación anuncia ejemplos de experiencia favorable y desfavorable. El material permite situar la UX como trabajo sobre lo que las personas entienden y pueden hacer en situaciones jugables.\n\n## Aplicación al diseño\n\nSelecciona una pantalla que se use durante un reto. Anota qué objetivo intenta cumplir la persona y qué acciones realiza antes de encontrar el control adecuado. Contrasta ese recorrido con una tarea fuera del combate para localizar qué obstáculo solo aparece bajo presión.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La UX se examina en el contexto de una acción.",
+      "Un mismo aviso puede funcionar de manera distinta según la presión del momento."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-spotak-obra",
@@ -10420,7 +10745,13 @@
     "resumen": "Trabajo de grado sobre el uso de Unity para plataformas móviles.",
     "referencia": "Universidad de Maribor · DKUM",
     "fuente": "https://dk.um.si/IzpisGradiva.php?id=97792",
-    "cuerpo": "Trabajo de grado sobre el uso de Unity para plataformas móviles.\n\n## Cómo llevarlo a un proyecto\n\nMide el tiempo para pulsar la acción y el recorrido que exige cada obstáculo."
+    "cuerpo": "## Qué explica la fuente\n\nEl trabajo de grado examina el uso de Unity para crear juegos de plataformas en dispositivos móviles. El proyecto permite analizar cómo la entrada y las dimensiones de pantalla cambian las condiciones de un salto. El registro del repositorio identifica la aplicación técnica, mientras que cualquier afirmación sobre la experiencia requiere observar cómo se juega en el dispositivo.\n\n## Aplicación al diseño\n\nPrueba el mismo tramo con el control táctil en dos tamaños de pantalla. Registra si la mano oculta la plataforma o un aviso al pulsar. Mide la precisión del aterrizaje con el mismo impulso para separar problemas de entrada y de distancia percibida.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "El dispositivo condiciona qué parte del nivel se ve al actuar.",
+      "La entrada táctil se debe probar durante la partida."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-juego-ia",
@@ -10431,7 +10762,13 @@
     "resumen": "Memoria de máster centrada en un juego apoyado por IA.",
     "referencia": "Universidad de Maribor · DKUM",
     "fuente": "https://dk.um.si/IzpisGradiva.php?id=96000",
-    "cuerpo": "Memoria de máster centrada en un juego apoyado por IA.\n\n## Cómo llevarlo a un proyecto\n\nIdentifica qué comportamiento se delega al sistema y qué necesita una comprobación manual."
+    "cuerpo": "## Qué explica la fuente\n\nLa memoria de máster desarrolla un juego multiplataforma en Java con libGDX e incorpora un componente de inteligencia artificial. El trabajo permite examinar cómo una parte destinada a responder a la partida se integra en un juego que también tiene reglas, estados y una presentación. La pertinencia de esa parte se puede comprobar a través de su conducta durante situaciones específicas.\n\n## Aplicación al diseño\n\nDefine dos estados de partida con información distinta y registra qué acción escoge el componente en cada uno. Prueba los mismos casos al reiniciar la escena y anota qué condiciones explican cualquier cambio. Distingue qué comportamiento pertenece al juego y qué corresponde al componente.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La IA se comprueba mediante situaciones de juego reproducibles.",
+      "Registrar el estado ayuda a interpretar por qué cambia la respuesta."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-delve",
@@ -10486,7 +10823,13 @@
     "resumen": "Proyecto de realidad virtual educativa con referencia a Unreal y Unity.",
     "referencia": "Universidad de Maribor · DKUM",
     "fuente": "https://dk.um.si/IzpisGradiva.php?id=98740",
-    "cuerpo": "Proyecto de realidad virtual educativa con referencia a Unreal y Unity.\n\n## Cómo llevarlo a un proyecto\n\nDistingue comprender el objetivo de encontrar y ejecutar el gesto correcto."
+    "cuerpo": "## Qué explica la fuente\n\nEl registro de Maribor identifica un trabajo de desarrollo de un juego educativo interactivo en realidad virtual, con Unreal Engine 5 y Unity en el título. El caso conviene leerlo distinguiendo la meta educativa, el modo de interactuar y las herramientas con que se implementa. El registro disponible delimita el proyecto y deja detalles de la evaluación por verificar.\n\n## Aplicación al diseño\n\nPide a otra persona localizar, coger y colocar un objeto sencillo. Registra en qué paso deduce qué mando usar y qué señal confirma la acción. Si la tarea tiene un objetivo educativo, comprueba por separado qué principio puede explicar tras haberla completado.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La interacción requiere señales de inicio y confirmación.",
+      "Completar una tarea física y comprender su objetivo son resultados distintos."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-flame",
@@ -10497,7 +10840,13 @@
     "resumen": "Trabajo final sobre desarrollo de juegos en Flame.",
     "referencia": "Universidad de Maribor · DKUM",
     "fuente": "https://dk.um.si/IzpisGradiva.php?id=79747&lang=slv",
-    "cuerpo": "Trabajo final sobre desarrollo de juegos en Flame.\n\n## Cómo llevarlo a un proyecto\n\nExamina qué necesita una escena mínima para probar un cambio de reglas."
+    "cuerpo": "## Qué explica la fuente\n\nEl trabajo introduce el desarrollo de juegos con Flame y describe su relación con Flutter y Dart. La memoria permite separar qué piezas se utilizan para actualizar una escena de juego y cuáles corresponden a la aplicación que la contiene. El valor de la descripción está en conectar el flujo del framework con acciones que se puedan probar en una pantalla.\n\n## Aplicación al diseño\n\nMonta una escena pequeña con un objeto que responda a una entrada y añade un menú para reiniciarla. Registra qué componente procesa cada evento y cuándo se limpia el estado al volver. Prueba varias transiciones para detectar comportamientos que solo aparecen al cambiar de pantalla.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "Flame se apoya en Flutter y Dart.",
+      "El ciclo de la escena y el de la interfaz deben coordinarse."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-phaser",
@@ -10508,7 +10857,13 @@
     "resumen": "Memoria sobre un juego web que combina Phaser y React.",
     "referencia": "Universidad de Maribor · DKUM",
     "fuente": "https://dk.um.si/IzpisGradiva.php?id=98138&lang=slv",
-    "cuerpo": "Memoria sobre un juego web que combina Phaser y React.\n\n## Cómo llevarlo a un proyecto\n\nEstudia la frontera entre estado jugable e interfaz que presenta ese estado."
+    "cuerpo": "## Qué explica la fuente\n\nLa memoria estudia cómo integrar Phaser.js y React en un juego web. Una cuestión de arquitectura es dónde vive el estado de la partida y qué parte necesita mostrarse en la interfaz externa. El proyecto permite comprobar el intercambio de datos entre ambas capas sin confundir cambiar de pantalla con reiniciar el juego.\n\n## Aplicación al diseño\n\nExpón en una vista React un contador actualizado desde la escena. Registra qué ocurre al navegar a otra pantalla, volver y reiniciar. Prueba que una misma acción se refleja una vez en la interfaz y que los eventos anteriores dejan de dispararse tras cerrar la escena.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La escena y la interfaz necesitan acordar cómo se comunica el estado.",
+      "Las transiciones permiten detectar eventos que siguen activos."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-android-unity-blender",
@@ -10519,7 +10874,13 @@
     "resumen": "Trabajo sobre un proceso de desarrollo para Android.",
     "referencia": "Universidad de Maribor · DKUM",
     "fuente": "https://dk.um.si/IzpisGradiva.php?id=54359&lang=slv",
-    "cuerpo": "Trabajo sobre un proceso de desarrollo para Android.\n\n## Cómo llevarlo a un proyecto\n\nExamina qué decisiones de geometría afectan tanto al aspecto visual como al espacio por el que se juega."
+    "cuerpo": "## Qué explica la fuente\n\nLa memoria de Maribor describe el uso de Unity y Blender para un proyecto de juego en Android. Construir una pieza en un editor de modelado y convertirla en un objeto jugable son tareas diferentes. La segunda incluye incorporar el recurso al motor y comprobar que su aspecto y comportamiento se mantienen bajo las condiciones del dispositivo.\n\n## Aplicación al diseño\n\nLleva un objeto de Blender a Unity y verifica unidades, origen y escala en una escena pequeña. Registra qué se conserva al exportar y qué ajustes corresponden al motor. Ejecuta la escena en el dispositivo antes de preparar más objetos con el mismo flujo.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La importación conecta el recurso visual con un objeto jugable.",
+      "La prueba en dispositivo ayuda a validar el flujo."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-mangu-editor",
@@ -10679,7 +11040,13 @@
     "resumen": "Memoria dedicada al proceso de desarrollo de videojuegos.",
     "referencia": "Universidad de Zagreb · repositorio académico",
     "fuente": "https://repozitorij.foi.unizg.hr/islandora/object/foi%3A8617/datastream/PDF/view",
-    "cuerpo": "Memoria dedicada al proceso de desarrollo de videojuegos.\n\n## Cómo llevarlo a un proyecto\n\nBusca qué entregables demuestran que una mecánica está lista para una prueba."
+    "cuerpo": "## Qué explica la fuente\n\nLa memoria croata dedica secciones a las fases del desarrollo, la producción práctica y aspectos como la optimización continua. Organizar esas actividades permite ver dependencias entre objetivos, recursos y tareas. El interés del caso es examinar cuándo se puede comprobar una decisión sin esperar a que todos los componentes del juego estén terminados.\n\n## Aplicación al diseño\n\nAnota qué necesita una escena para poder jugarse con elementos provisionales. Comprueba qué parte se puede medir antes del acabado y qué problemas vuelven a aparecer cuando se integran modelos y efectos. Incluye las revisiones de rendimiento durante el desarrollo.\n\nBusca qué entregables demuestran que una mecánica está lista para una prueba.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La producción tiene dependencias que conviene hacer visibles.",
+      "La optimización puede acompañar a las iteraciones."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-bonds-concept",
@@ -10729,7 +11096,13 @@
     "resumen": "Informe universitario de prácticas sobre Biodroid Entertainment.",
     "referencia": "Instituto Politécnico de Lisboa · repositorio académico",
     "fuente": "https://repositorio.ipl.pt/entities/publication/03c7d996-9fe0-4a13-af7a-1fb711da0392",
-    "cuerpo": "Informe universitario de prácticas sobre Biodroid Entertainment.\n\n## Cómo llevarlo a un proyecto\n\nSirve como caso de producción para revisar cómo se documenta el trabajo realizado y sus límites."
+    "cuerpo": "## Qué explica la fuente\n\nEl informe del Instituto Superior de Engenharia de Lisboa documenta el trabajo de prácticas de un estudiante de Redes de Comunicación y Multimedia en Biodroid Entertainment. El contexto de prácticas delimita qué tareas pudo observar y ejecutar. La lectura sirve para conectar entregables técnicos con las necesidades de un equipo durante la producción de videojuegos.\n\n## Aplicación al diseño\n\nTraza una tarea desde el encargo inicial hasta el momento en que otra persona utiliza el resultado. Registra qué decisiones se discuten dentro del equipo y qué problemas aparecen al integrar el trabajo en una escena o una versión compartida.\n\nSirve como caso de producción para revisar cómo se documenta el trabajo realizado y sus límites.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "Un informe de prácticas describe una perspectiva situada.",
+      "La integración permite evaluar qué información faltaba al entregar."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-ivan-equipo",
@@ -10762,7 +11135,13 @@
     "resumen": "Kristiina Vääräniemi examina el uso del diálogo y su programación desde la perspectiva de quien empieza.",
     "referencia": "Theseus · repositorio universitario",
     "fuente": "https://www.theseus.fi/bitstream/10024/500980/2/Kristiina_V%C3%A4%C3%A4r%C3%A4niemi.pdf",
-    "cuerpo": "Kristiina Vääräniemi examina el uso del diálogo y su programación desde la perspectiva de quien empieza.\n\n## Cómo llevarlo a un proyecto\n\nIdentifica dónde debe conservarse cada decisión del jugador."
+    "cuerpo": "## Qué explica la fuente\n\nKristiina Vääräniemi estudia el uso del diálogo en videojuegos y si una persona al inicio de su formación puede programar un sistema con herramientas de Unity. Se centra en diálogos de rol, donde escribir el contenido y construir la lógica de opciones son tareas conectadas. Para comprobar el sistema hay que recorrer las condiciones y comprobar qué texto aparece cuando se cumplen.\n\n## Aplicación al diseño\n\nEscribe una conversación con una respuesta condicionada por un objeto anterior. Comprueba ambas rutas, vuelve al diálogo y registra si conserva el estado adecuado. Entrega el guion a otra persona y observa si puede modificar la condición sin romper la conversación.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "Escribir diálogos y programar sus condiciones son tareas relacionadas.",
+      "Probar varios estados evita revisar solo la ruta que funciona."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-arte-gdd",
@@ -10773,7 +11152,13 @@
     "resumen": "El trabajo relaciona guion, arte conceptual y documentación.",
     "referencia": "Theseus · repositorio universitario",
     "fuente": "https://www.theseus.fi/bitstream/handle/10024/354562/pelisunnitteludokumentin_luominen_konseptitaiteen_avulla.pdf",
-    "cuerpo": "El trabajo relaciona guion, arte conceptual y documentación.\n\n## Cómo llevarlo a un proyecto\n\nAñade a cada imagen anotaciones que expliquen qué puede hacer el jugador en ese lugar."
+    "cuerpo": "## Qué explica la fuente\n\nLa memoria de Karelia parte del arte conceptual para construir un documento de diseño. Una imagen puede fijar decisiones de atmósfera y forma, mientras que el documento explica cómo se usan en el proyecto. El vínculo permite conservar una intención visual junto a reglas y limitaciones que otras personas necesitan entender para producir una escena jugable.\n\n## Aplicación al diseño\n\nElige una imagen de referencia y anota tres propiedades que debería conservar la escena. Convierte una de ellas en una condición verificable al recorrer el nivel. Revisa el documento si la imagen sugiere una acción que la escena todavía no permite.\n\nAñade a cada imagen anotaciones que expliquen qué puede hacer el jugador en ese lugar.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La imagen puede orientar una decisión que el documento debe detallar.",
+      "Los requisitos deben poder comprobarse en una escena."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-ia-stenius",
@@ -10801,7 +11186,13 @@
     "resumen": "Marko Hietaranta diseña elementos de rol para un juego educativo.",
     "referencia": "Theseus · repositorio universitario",
     "fuente": "https://www.theseus.fi/bitstream/10024/859190/2/Hietaranta_Marko.pdf",
-    "cuerpo": "Marko Hietaranta diseña elementos de rol para un juego educativo.\n\n## Cómo llevarlo a un proyecto\n\nSepara la recompensa que mantiene activo al jugador de la tarea con la que practica la habilidad."
+    "cuerpo": "## Qué explica la fuente\n\nMarko Hietaranta examina elementos de diseño de rol para un juego educativo. Incorporar perfiles o capacidades permite que una tarea se intente desde distintas configuraciones. El interés educativo exige decidir qué varía con el perfil y qué principio se mantiene para poder comprobar si la persona lo aprende usando cualquiera de las alternativas.\n\n## Aplicación al diseño\n\nPropón el mismo objetivo con dos perfiles y anota qué herramientas tendría cada uno. Comprueba si ambos permiten mostrar la competencia que se quiere evaluar. Registra si alguien resuelve la actividad gracias a una ventaja del personaje sin entender el principio.\n\nSepara la recompensa que mantiene activo al jugador de la tarea con la que practica la habilidad.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "El perfil puede modificar las posibilidades de resolver una tarea.",
+      "La evidencia de aprendizaje debe ser comparable entre perfiles."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-ruta-aku",

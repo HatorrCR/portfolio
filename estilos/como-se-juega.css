@@ -110,6 +110,12 @@ input, select { display: block; width: 100%; margin-top: 5px; padding: 9px; back
 #lectura h1 { font-size: clamp(2.15rem, 5vw, 3.5rem); margin-block: 16px; }
 footer { border-top: 1px solid var(--linea); }
 .pie { padding-block: 22px; display: flex; gap: 8px 24px; justify-content: space-between; flex-wrap: wrap; }
+.pie { align-items: center; }
+.pie a { text-decoration: none; }
+.pie a:hover { text-decoration: none; }
+.pie a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.pie .marca { font-size: 1.65rem; gap: .45rem; color: var(--tinta); }
+.pie .marca-icono { inline-size: 1.5rem; block-size: 1.5rem; }
 @media (max-width: 690px) {
   .rejilla, .filtros { grid-template-columns: 1fr; }
   .areas { grid-template-columns: repeat(2,minmax(0,1fr)); }

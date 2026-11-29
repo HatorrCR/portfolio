@@ -389,13 +389,13 @@
         "url": "https://revistas.ucm.es/index.php/CLAC/article/download/72000/4564456555893/4564456607763"
       }
     ],
-    "cuerpo": "## Qué estudia\n\nEl estudio combina observaciones, análisis de la comunicación en partidas, entrevistas y evaluación de destrezas. Analiza cómo usan una lengua extranjera jugadores vinculados a los esports.\n\n## Idea clave\n\nLa necesidad de coordinarse da un propósito inmediato a la comunicación. El artículo relaciona ese uso con el aprendizaje mediante la interacción y con conocimientos que los participantes ya traían del aula.\n\n## Qué puedes sacar de aquí\n\nEs un estudio de caso con jugadores que ya percibían una relación entre jugar y aprender otra lengua. Sus resultados permiten entender el proceso en esos casos.\n\n## Cómo llevarlo a la práctica\n\nDiseña una tarea cooperativa donde cada persona tenga información que la otra necesite. Observa si aparecen peticiones de aclaración, reformulaciones y correcciones cuando cambia el objetivo de la partida.\n\n## Coordinarse no es lo mismo que memorizar\n\nUna llamada breve sirve para pedir ayuda en el momento. Para ver si hay aprendizaje, comprueba si esa misma persona entiende la llamada en otra partida, puede hacerla sin imitar a su equipo y sabe adaptarla cuando cambia la situación. Así separas lo que consigue decir de lo que ya puede usar en un contexto nuevo.",
-    "juegos": [
-      {
-        "nombre": "Rocket League",
-        "observacion": "En una partida de equipo, escucha cuándo un aviso en otro idioma sirve para pedir un pase o cubrir una posición."
-      }
-    ]
+    "cuerpo": "## Qué explica la fuente\n\nPostigo Fuentes y Fernández Navas investigan el aprendizaje de otra lengua mediante un estudio de caso en esports. Recogen observaciones, discurso durante partidas, entrevistas y medidas de destrezas. Sus resultados relacionan el proceso con la necesidad de comunicarse, el aprendizaje a través de la interacción y el contacto entre lo aprendido en el aula y lo que se pone en práctica al jugar.\n\n## Aplicación al diseño\n\nRegistra un momento en que el equipo necesita coordinarse y anota qué expresión se usa, cómo responde el resto y si la vuelve a usar en otra situación. Distingue la capacidad de entender el mensaje de la de producirlo a tiempo.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "juegos": [],
+    "puntosClave": [
+      "La coordinación da un propósito inmediato a la comunicación.",
+      "Un estudio de caso describe mecanismos dentro de su contexto."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "produccion-videojuegos-espana-2016-2024",
@@ -516,15 +516,15 @@
     "idioma": "Inglés",
     "formato": "Conferencia",
     "resumen": "Parte de tres preguntas: cuánto subes, cuánto tardas y hasta dónde llegas.",
-    "cuerpo": "## Qué aporta\n\nLa charla parte de objetivos que el diseñador puede medir y deriva los valores que gobiernan la trayectoria. Extiende el modelo a saltos de altura variable y a ascensos y caídas con ritmos distintos.\n\n## Cómo llevarlo a la práctica\n\nElige un hueco objetivo y calcula el alcance dos veces, primero con gravedad simétrica y luego con una caída más rápida. Comprueba cuánto margen queda al aterrizar.\n\n## Diseña para el hueco que quieres\n\nEmpieza por la altura que necesitas y el tiempo que quieres dar para llegar arriba. Con gravedad constante, esos dos objetivos te permiten calcular la velocidad inicial y la aceleración. Después comprueba cuánto recorres en horizontal a la velocidad real del personaje. Si diseñas para el alcance máximo, prueba también un despegue sin carrera: verás cuánto margen tiene alguien que no llega al borde a toda velocidad.",
+    "cuerpo": "## Qué explica la fuente\n\nKyle Pittman presenta una forma de elegir parámetros del salto a partir de objetivos de diseño, como altura, duración y alcance. Relaciona la velocidad inicial con la gravedad y muestra por qué cambiar una variable puede afectar otras propiedades. La charla resulta útil para expresar los objetivos del movimiento antes de ajustar los valores directamente en el motor.\n\n## Aplicación al diseño\n\nFija una altura y un tiempo hasta el punto más alto. Mide luego cuánto alcanza el personaje en horizontal al avanzar a velocidad constante. Si cambias la gravedad al soltar el botón, vuelve a medir ambas variantes del salto.\n\nEmpieza por la altura que necesitas y el tiempo que quieres dar para llegar arriba. Con gravedad constante, esos dos objetivos te permiten calcular la velocidad inicial y la aceleración. Después comprueba cuánto recorres en horizontal a la velocidad real del personaje. Si diseñas para el alcance máximo, prueba también un despegue sin carrera: verás cuánto margen tiene alguien que no llega al borde a toda velocidad.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
     "referencia": "Kyle Pittman. Building a Better Jump. GDC 2016.",
-    "fuente": "https://www.gdcvault.com/play/1023559/Math-for-Game-Programmers-Building%3A",
-    "juegos": [
-      {
-        "nombre": "Super Mario Bros.",
-        "observacion": "Compara el mismo foso saltando desde parado y con carrera para ver qué parte del alcance aporta la velocidad horizontal."
-      }
-    ]
+    "fuente": "https://www.gdcvault.com/play/1023148/Math-for-Game-Programmers-Building",
+    "juegos": [],
+    "puntosClave": [
+      "Altura, duración y alcance se pueden comprobar con medidas distintas.",
+      "Cambiar la gravedad modifica la trayectoria a lo largo del tiempo."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "salto-2d-thorson",
@@ -1059,11 +1059,11 @@
     "referencia": "Michael Booth (2009). The AI Systems of Left 4 Dead. AIIDE.",
     "fuente": "https://cdn.cloudflare.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf",
     "resumen": "Michael Booth explica cómo alterna el juego los apuros y los ratos para respirar.",
-    "cuerpo": "La presentación de Valve explica cómo el director ajusta el ritmo de la partida. Alterna fases de tensión y descanso a partir de una estimación de la intensidad. Sirve para pensar cuándo conviene presionar al jugador y cuándo dejarle recuperar el aliento.\n\n## Cuándo dejar respirar\n\nLa presentación describe cómo el director observa la intensidad de los supervivientes para ajustar el ritmo de las amenazas. Si quieres ensayar la idea, registra en una partida cuándo el grupo empieza a recibir presión, cuándo alcanza el pico y qué ocurre en la pausa. En el prototipo, compara retirar amenazas nuevas durante el descanso con limitarte a bajar su daño. Mira cuál deja tiempo real para curarse o reagruparse.",
+    "cuerpo": "## Qué explica la fuente\n\nBooth describe el director de Left 4 Dead como un sistema que estima la intensidad de la partida y alterna momentos de presión y recuperación. La idea se aplica a la colocación y activación de amenazas dentro del recorrido. El ritmo resultante responde a lo que está ocurriendo mientras el equipo juega, con el objetivo de que no todo el trayecto tenga la misma tensión.\n\n## Aplicación al diseño\n\nRegistra la presión estimada y el lugar de cada grupo de enemigos. Contrasta la gráfica con las pausas en las que la gente recarga o se reorganiza y comprueba si llega otra amenaza cuando vuelve a estar preparada.",
     "juegos": [
       {
         "nombre": "Left 4 Dead",
-        "observacion": "Compara un tramo de presión con el descanso que viene después. El recurso explica cómo interviene el director."
+        "observacion": "Caso o referencia identificado en la fuente."
       }
     ],
     "esquemaBiblioteca": {
@@ -1073,7 +1073,12 @@
         "Vuelve la presión"
       ],
       "pie": "Esquema propio del patrón de tensión y descanso que explica Booth."
-    }
+    },
+    "puntosClave": [
+      "El director usa intensidad como señal del estado de la partida.",
+      "Los intervalos de recuperación forman parte del ritmo."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "hunt-guia-extraccion",
@@ -2088,15 +2093,15 @@
     "formato": "Documentación",
     "referencia": "IGDA Localization SIG. Best Practices for Game Localization, v2.2.",
     "fuente": "https://igda-website.s3.us-east-2.amazonaws.com/wp-content/uploads/2021/04/09142137/Best-Practices-for-Game-Localization-v22.pdf",
-    "cuerpo": "Al preparar un texto para traducir, acompaña las líneas de diálogo con el hablante y lo que está pasando en la escena. Si la frase aparece en un botón, indica cuánto espacio hay. En la revisión, abre el juego y comprueba si la línea sigue sonando natural y cabe donde se muestra.\n\n## Prepara lo que rodea a la frase\n\nDos botones pueden decir «Salir» y llevar a sitios distintos. Envía junto al texto la pantalla, la acción y el límite de espacio. En diálogo añade quién habla, a quién responde y si aparece a mitad de una escena. Luego revisa en el juego los saltos de línea y el tono. Son detalles que una hoja de frases sueltas puede ocultar.",
+    "cuerpo": "## Qué explica la fuente\n\nLa guía del grupo de localización de IGDA describe preparativos y prácticas para que quienes traducen reciban contexto útil. Un glosario y una guía de estilo ayudan a mantener nombres, registros de voz y convenciones. La revisión dentro del juego sirve para detectar problemas que permanecen invisibles si las frases se comparan solo en una tabla.\n\n## Aplicación al diseño\n\nEntrega una frase ambigua con una captura, un identificador y el objetivo de la pantalla. Pide a otra persona interpretarla antes y después de ver la escena y registra qué información evita la ambigüedad. Verifica luego el texto en el espacio real.\n\nDos botones pueden decir «Salir» y llevar a sitios distintos. Envía junto al texto la pantalla, la acción y el límite de espacio. En diálogo añade quién habla, a quién responde y si aparece a mitad de una escena. Luego revisa en el juego los saltos de línea y el tono. Son detalles que una hoja de frases sueltas puede ocultar.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
     "idioma": "Inglés",
     "resumen": "Qué conviene mandar junto al texto del juego para que se pueda traducir y revisar con contexto.",
-    "juegos": [
-      {
-        "nombre": "The Witcher 3: Wild Hunt",
-        "observacion": "Compara el registro con el que habla un personaje a alguien conocido y a un desconocido. Mira qué pistas necesita quien traduzca las dos escenas."
-      }
-    ]
+    "juegos": [],
+    "puntosClave": [
+      "El contexto ayuda a decidir sentido y registro.",
+      "La revisión en pantalla detecta casos que una tabla no muestra."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "prioridad-hud",
@@ -2336,15 +2341,20 @@
     "formato": "Conferencia",
     "idioma": "Inglés",
     "resumen": "La charla recorre cómo thatgamecompany llegó al concepto de Journey y qué buscaba hacer sentir al jugador.",
-    "cuerpo": "## En qué fijarte\n\nLee el proceso desde la emoción que se quiere provocar. Pregúntate qué decisiones de movimiento, espacio y presencia de otra persona sostienen esa experiencia. El destino visible da dirección, y la escala del paisaje puede cambiar cómo te percibes dentro de él.\n\n## Para probarlo\n\nPrueba un tramo una vez a solas y otra pendiente de alguien que pasa cerca. Anota qué entiendes de sus intenciones con las acciones que el juego permite. Eso te da material para estudiar cómo se cuenta algo con la interacción.",
+    "cuerpo": "## Qué explica la fuente\n\nJenova Chen repasa el proceso con el que thatgamecompany trató de expresar una experiencia emocional mediante el recorrido y el encuentro con otras personas. La charla permite seguir cómo una intención se convierte en decisiones que se prueban en partida. Importa tanto la estructura de cada tramo como el efecto de la transición entre momentos solitarios y compartidos.\n\n## Aplicación al diseño\n\nDibuja la secuencia de intensidad que busca el recorrido y registra dónde alguien altera su paso para esperar o seguir a otro personaje. Compara esa conducta con el momento que el diseño reservaba para el encuentro.\n\nPrueba un tramo una vez a solas y otra pendiente de alguien que pasa cerca. Anota qué entiendes de sus intenciones con las acciones que el juego permite. Eso te da material para estudiar cómo se cuenta algo con la interacción.",
     "referencia": "Jenova Chen (2013). Designing Journey. GDC.",
     "fuente": "https://gdcvault.com/play/1017700/Designing",
     "juegos": [
       {
         "nombre": "Journey",
-        "observacion": "Fíjate en cómo cambia tu forma de avanzar cuando encuentras a otra persona en el camino."
+        "observacion": "Caso o referencia identificado en la fuente."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Procesar la curva emocional exige examinar el orden de los tramos.",
+      "Las reglas de encuentro afectan al sentido de compañía."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "gdc-dan-taylor-niveles",
@@ -2353,15 +2363,15 @@
     "formato": "Conferencia",
     "idioma": "Inglés",
     "resumen": "Una charla que reúne principios de diseño de niveles alrededor de la participación, la inmersión y la claridad.",
-    "cuerpo": "## En qué fijarte\n\nLa mejor forma de usar una lista así es llevarla a un recorrido concreto. Escoge un cruce y pregunta qué puede deducir la persona que llega, qué opciones reales tiene y qué ocurre si se equivoca. Puedes descubrir que un tramo legible da pocas decisiones, o que uno con buenas alternativas las esconde.\n\n## Para probarlo\n\nHaz dos recorridos del mismo nivel con observadores distintos. Registra dónde se paran antes de explicar tu intención. Luego elige un único ajuste y comprueba si cambia la lectura.",
+    "cuerpo": "## Qué explica la fuente\n\nDan Taylor organiza la charla de GDC alrededor de diez principios para construir niveles. Trata el vínculo entre enseñar, dar una dirección reconocible y permitir que quien juega explore opciones. También plantea que un nivel participa en la comunicación de lo que sucede mediante el espacio y el ritmo, además de ordenar obstáculos y encuentros.\n\n## Aplicación al diseño\n\nAntes de dar una pista verbal, observa qué objetivo deduce otra persona al entrar. Cambia solo la posición de un punto de referencia y registra si la ruta se vuelve más fácil de interpretar. Comprueba después que los desvíos siguen resultando visibles.\n\nHaz dos recorridos del mismo nivel con observadores distintos. Registra dónde se paran antes de explicar tu intención. Luego elige un único ajuste y comprueba si cambia la lectura.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
     "referencia": "Dan Taylor (2013). Ten Principles for Good Level Design. GDC.",
-    "fuente": "https://www.gdcvault.com/play/1019023/Ten-Principles-for-Good-Level",
-    "juegos": [
-      {
-        "nombre": "Half-Life 2",
-        "observacion": "Detente al entrar en una zona y señala qué te da una pista sobre la dirección antes de seguir avanzando."
-      }
-    ]
+    "fuente": "https://gdcvault.com/play/1017803/Ten-Principles-for-Good-Level",
+    "juegos": [],
+    "puntosClave": [
+      "El nivel puede enseñar una regla mediante el recorrido.",
+      "El espacio puede ofrecer una dirección sin conservar una única solución."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "donut-county-agujero",
@@ -2466,15 +2476,20 @@
     "formato": "Código fuente",
     "idioma": "Inglés",
     "resumen": "El repositorio reúne el proyecto de una aventura hecha en abierto y conserva su código y materiales.",
-    "cuerpo": "## En qué fijarte\n\nUna manera de leer un proyecto grande es seguir una única acción. Empieza por una interacción del jugador y anota dónde nace el aviso, qué sistema actualiza el estado y qué cambia en pantalla. Así vas entendiendo las dependencias sin abrir todos los archivos a la vez.\n\n## Para probarlo\n\nConsulta el README antes de importar. El proyecto dejó de desarrollarse en diciembre de 2021. Su valor está en estudiar la organización de un ejemplo real y comprobar qué piezas funcionan con la versión que pide.",
+    "cuerpo": "## Qué explica la fuente\n\nEl repositorio conserva un proyecto abierto de Unity con código y materiales de una aventura. Se puede estudiar cómo el equipo compone escenas y conecta sistemas del personaje con las reglas de una tarea. La revisión resulta más manejable si se sigue una interacción completa, desde que el jugador detecta un objeto hasta que el juego actualiza su estado.\n\n## Aplicación al diseño\n\nEmpieza por una escena pequeña. Localiza qué componente detecta la acción, quién recibe el evento y qué muestra el resultado. Duplica una interacción y cambia únicamente su efecto para comprobar qué partes del flujo se pueden reutilizar con seguridad.\n\nConsulta el README antes de importar. El proyecto dejó de desarrollarse en diciembre de 2021. Su valor está en estudiar la organización de un ejemplo real y comprobar qué piezas funcionan con la versión que pide.",
     "referencia": "Unity Technologies y colaboradores. Unity Open Project #1: Chop Chop. Repositorio oficial.",
     "fuente": "https://github.com/UnityTechnologies/open-project-1",
     "juegos": [
       {
         "nombre": "Chop Chop",
-        "observacion": "Elige una interacción pequeña y sigue cómo viaja desde la escena hasta el sistema que registra su efecto."
+        "observacion": "Caso o referencia identificado en la fuente."
       }
-    ]
+    ],
+    "puntosClave": [
+      "El proyecto permite seguir sistemas integrados en escenas.",
+      "Una interacción de principio a fin es una unidad útil de lectura."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "demo-spelunky-kazemi",
@@ -2505,15 +2520,20 @@
     "formato": "Demo",
     "idioma": "Inglés",
     "resumen": "Una pieza interactiva corta para observar un ciclo en el que lo que eliges fotografiar altera lo que ocurre después.",
-    "cuerpo": "## En qué fijarte\n\nLa foto funciona como una selección de lo que entra en la conversación. Mira qué imágenes consigue publicar el juego y cómo reacciona la gente al verlas. El interés del ejemplo está en seguir un ciclo de respuesta: la situación cambia y el siguiente encuadre nace de esa situación nueva.\n\n## Para probarlo\n\nJuega una vez intentando retratar la calma y otra buscando el conflicto. Compara qué acciones acepta el juego. La pieza propone una lectura deliberada del ciclo de noticias que puedes discutir a partir de sus reglas.",
+    "cuerpo": "## Qué explica la fuente\n\nLa pieza de Nicky Case permite fotografiar acontecimientos de una plaza. La selección se muestra públicamente y las personas reaccionan a la imagen. El bucle relaciona qué consigue captar atención y qué hechos pasan a ser más probables después de mostrarlos. Se trata de una alegoría interactiva con un alcance deliberadamente breve.\n\n## Aplicación al diseño\n\nRegistra una captura, la reacción que aparece al publicarla y el siguiente tipo de escena que la reacción produce. Compara el ciclo con lo que ocurre al intentar fotografiar un encuentro cotidiano. Describe la diferencia antes de proponer una lectura del conjunto.\n\nJuega una vez intentando retratar la calma y otra buscando el conflicto. Compara qué acciones acepta el juego. La pieza propone una lectura deliberada del ciclo de noticias que puedes discutir a partir de sus reglas.",
     "referencia": "Nicky Case (2016). We Become What We Behold. itch.io.",
     "fuente": "https://ncase.itch.io/wbwwb",
     "juegos": [
       {
         "nombre": "We Become What We Behold",
-        "observacion": "Prueba fotografías distintas y fíjate en cuáles pueden cambiar la siguiente escena."
+        "observacion": "Caso o referencia identificado en la fuente."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La selección de imágenes modifica la escena posterior.",
+      "La mecánica representa un bucle de retroalimentación."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "guia-accesibilidad-basica",
@@ -2556,15 +2576,24 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Mark Brown explica varias ayudas discretas que cambian lo que ocurre cuando una pulsación llega un poco antes o un poco después de lo previsto.",
-    "cuerpo": "## En qué fijarte\n\nSepara dos momentos: salir por el borde y llegar al suelo tras un salto. El primero te sirve para revisar cuánto margen hay al pulsar tarde. El segundo permite estudiar qué ocurre cuando la pulsación se anticipa al aterrizaje.\n\n## Para probarlo\n\nEn tu prototipo, añade ambos márgenes de uno en uno. Repite el mismo hueco y comprueba si el resultado coincide con lo que el jugador esperaba hacer. Enlaza la observación del vídeo con la explicación de Maddy Thorson si quieres ver las técnicas por separado.",
+    "cuerpo": "## Qué explica la fuente\n\nMark Brown estudia ayudas de movimiento de Celeste que toleran pequeños desfases entre una pulsación y el estado del personaje. Analiza cómo estos márgenes se integran con el control y el diseño del nivel. La transcripción también recoge Super Mario Sunshine como ejemplo de un movimiento agradable sin depender de superar un reto complejo.\n\n## Aplicación al diseño\n\nPrueba por separado saltar después de abandonar un borde y pulsar antes de aterrizar. Observa qué ayuda responde en cada caso. Repite con la misma separación de plataformas y desactiva solo una concesión para ver qué fallos reaparecen.\n\nEn tu prototipo, añade ambos márgenes de uno en uno. Repite el mismo hueco y comprueba si el resultado coincide con lo que el jugador esperaba hacer. Enlaza la observación del vídeo con la explicación de Maddy Thorson si quieres ver las técnicas por separado.",
     "referencia": "Mark Brown (2019). Why Does Celeste Feel So Good to Play? Game Maker’s Toolkit.",
     "fuente": "https://www.youtube.com/watch?v=yorTG9at90g",
     "juegos": [
       {
         "nombre": "Celeste",
-        "observacion": "Prueba a saltar justo antes de aterrizar y justo después de dejar atrás un borde."
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Super Mario Sunshine",
+        "observacion": "Referencia de movimiento mencionada durante el vídeo."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La entrada temprana y la tardía se resuelven con ayudas distintas.",
+      "El nivel permite observar cuándo se nota cada margen."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "video-gmtk-tutoriales-complejos",
@@ -2590,15 +2619,24 @@
     "formato": "Entrevista",
     "idioma": "Inglés",
     "resumen": "Derek Yu explica cómo pensó la secuela y qué quería añadir a un juego de sistemas que ya se combinaban de muchas maneras.",
-    "cuerpo": "## En qué fijarte\n\nLee la entrevista atendiendo a qué aporta una novedad cuando coincide con algo que el jugador ya entiende. Un efecto nuevo puede cambiar el recorrido, abrir una cadena de reacciones o alterar dónde merece la pena detenerse. La medida concreta es qué decisiones aparecen en partida.\n\n## Para probarlo\n\nCompara una sala del primer juego con otra de la secuela. Apunta qué puedes anticipar gracias al juego anterior y qué tienes que averiguar por primera vez.",
+    "cuerpo": "## Qué explica la fuente\n\nDerek Yu explica decisiones de Spelunky 2 al presentar material de juego. La secuela añade elementos a un sistema donde niveles, enemigos y objetos se combinan. La entrevista permite estudiar cómo una novedad puede afectar a otras reglas ya conocidas, en vez de funcionar como un añadido que solo aparece en una situación aislada.\n\n## Aplicación al diseño\n\nEscoge un objeto o elemento visible en la secuela y registra cómo combina con dos situaciones del original. Distingue qué regla conserva quien ya conocía el juego y qué tendría que reaprender al encontrar una variante.\n\nCompara una sala del primer juego con otra de la secuela. Apunta qué puedes anticipar gracias al juego anterior y qué tienes que averiguar por primera vez.",
     "referencia": "PlayStation.Blog (2018). First look at Spelunky 2 gameplay, plus new Derek Yu interview.",
     "fuente": "https://blog.playstation.com/archive/2018/08/29/first-look-at-spelunky-2-gameplay-plus-new-derek-yu-interview/",
     "juegos": [
       {
+        "nombre": "Spelunky",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
         "nombre": "Spelunky 2",
-        "observacion": "Observa qué pasa cuando un líquido cambia un camino que dabas por seguro."
+        "observacion": "Caso o referencia identificado en la fuente."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La secuela amplía las combinaciones del sistema.",
+      "Una novedad merece probarse en contextos distintos."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "entrevista-tim-schafer-psychonauts-2",
@@ -2607,13 +2645,13 @@
     "formato": "Entrevista",
     "idioma": "Inglés",
     "resumen": "Tim Schafer habla de cómo el mundo mental de Psychonauts 2 permite convertir rasgos de un personaje en espacios que se pueden recorrer.",
-    "cuerpo": "## En qué fijarte\n\nEl punto de partida es qué puedes saber de una persona al entrar en su nivel. Mira qué se repite, qué cambia cuando avanzas y qué obstáculos te obligan a ver la escena desde otra perspectiva. Un tema empieza a pesar en el juego cuando influye en lo que haces allí.\n\n## Para probarlo\n\nAl diseñar una escena parecida, escribe una idea del personaje y tradúcela en una regla del espacio. Prueba la escena con personas que no conozcan esa idea y pregúntales qué parte del recorrido les hizo pensar en ella.",
+    "cuerpo": "## Qué explica la fuente\n\nTim Schafer explica cómo las mentes de Psychonauts 2 se convierten en escenarios que se recorren. Cada entorno puede expresar rasgos o experiencias del personaje al cambiar la organización, los objetos y las acciones posibles. La entrevista proporciona una perspectiva del diseño que después se puede contrastar con lo que una escena comunica jugándola.\n\n## Aplicación al diseño\n\nSelecciona una sección mental y enumera qué se entiende del personaje antes y después de completar el recorrido. Identifica una regla o cambio de entorno que aporte esa información sin apoyarse solo en el diálogo.\n\nAl diseñar una escena parecida, escribe una idea del personaje y tradúcela en una regla del espacio. Prueba la escena con personas que no conozcan esa idea y pregúntales qué parte del recorrido les hizo pensar en ella.",
     "referencia": "Xbox Wire (2021). Getting Psyched for Psychonauts 2 with Tim Schafer.",
     "fuente": "https://news.xbox.com/en-us/2021/08/26/getting-psyched-for-psychonauts-2-with-tim-schafer/",
     "juegos": [
       {
         "nombre": "Psychonauts 2",
-        "observacion": "Fíjate en cómo el tema de un personaje cambia las reglas de una de sus escenas mentales."
+        "observacion": "Caso o referencia identificado en la fuente."
       }
     ],
     "figuras": [
@@ -2622,7 +2660,12 @@
         "alt": "Imagen de Psychonauts 2 publicada junto a la entrevista en Xbox Wire.",
         "pie": "Imagen de Psychonauts 2 publicada junto a la entrevista en Xbox Wire."
       }
-    ]
+    ],
+    "puntosClave": [
+      "El espacio puede expresar rasgos del personaje.",
+      "La interpretación se apoya en acciones y escenarios observables."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "fernandez-vara-narrativa-indicial",
@@ -2695,15 +2738,15 @@
     "formato": "Estudio",
     "idioma": "Inglés",
     "resumen": "Sicart discute el lugar que ocupan las reglas y la apropiación del jugador al interpretar un juego.",
-    "cuerpo": "## En qué fijarte\n\nPrueba a observar dos partidas con el mismo conjunto de reglas. Busca algún gesto cuyo significado cambie según la intención de quien lo hace. Una lectura apoyada en las reglas se vuelve más útil si también explica qué margen hay para usarlas de otra forma.",
+    "cuerpo": "## Qué explica la fuente\n\nMiguel Sicart revisa críticamente la retórica procedural para discutir los límites de explicar el significado de un juego a partir de sus procesos. Las reglas ofrecen estructuras y restricciones, y quien juega las interpreta, las usa con propósitos propios y a veces se apropia de ellas de formas que exceden una intención de diseño.\n\n## Aplicación al diseño\n\nPide a dos personas explicar por qué repiten una acción dentro de la misma regla. Compara cómo describe cada una su propósito y qué conductas respaldan su lectura. Examina qué parte de tu análisis procede del sistema y cuál de observar cómo se juega. La lectura crítica se puede contrastar con ejemplos de apropiación observados en partidas.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
     "referencia": "Miguel Sicart. Against Procedurality. Game Studies, edición alojada en 14(1).",
     "fuente": "https://www.gamestudies.org/1401/articles/sicart_ap",
-    "juegos": [
-      {
-        "nombre": "Animal Crossing: New Horizons",
-        "observacion": "Compara qué sentido tiene colocar el mismo objeto al decorar, al guiar una visita o al preparar un juego con otra persona."
-      }
-    ]
+    "juegos": [],
+    "puntosClave": [
+      "El significado también depende del uso y la interpretación.",
+      "La misma regla puede integrarse en propósitos distintos."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "gdc-into-the-breach-postmortem",
@@ -2712,16 +2755,21 @@
     "formato": "Conferencia",
     "idioma": "Inglés",
     "resumen": "El equipo repasa la iteración y el contenido que quedó fuera del juego durante el desarrollo.",
-    "cuerpo": "## En qué fijarte\n\nEn un prototipo con muchas opciones, compara el turno antes y después de quitar una regla. Mira qué decisiones desaparecen y qué otras se entienden mejor. El postmortem es una forma de seguir cómo cambian las prioridades con las pruebas, a partir de situaciones concretas del desarrollo.",
+    "cuerpo": "## Qué explica la fuente\n\nSubset Games repasa la evolución de Into the Breach durante el desarrollo. La charla permite situar las reglas publicadas junto a prototipos y contenido que quedó fuera. Es un testimonio sobre cómo se afina una experiencia de combate táctico: una regla adicional interesa por las decisiones que abre y por el esfuerzo que exige para entender el turno.\n\n## Aplicación al diseño\n\nElige un turno y dibuja sus alternativas antes de añadir un modificador. Registra si la regla nueva cambia cómo se protege un objetivo o solo exige una comprobación más antes de actuar. Evalúa qué información necesita una persona para anticipar el resultado.",
     "referencia": "Subset Games (2019). Into the Breach Design Postmortem. GDC.",
-    "fuente": "https://gdcvault.com/play/1026333/-Into-the-Breach-Design",
+    "fuente": "https://www.gdcvault.com/play/1025772/-Into-the-Breach-Design",
     "juegos": [
       {
         "nombre": "Into the Breach",
-        "observacion": "Antes de actuar, cuenta cuántas amenazas puedes explicar con lo que ya está visible en el tablero."
+        "observacion": "Caso o referencia identificado en la fuente."
       }
     ],
-    "video": "https://www.youtube.com/watch?v=s_I07Iq_2XM"
+    "video": "https://www.youtube.com/watch?v=s_I07Iq_2XM",
+    "puntosClave": [
+      "El postmortem muestra decisiones sobre contenido descartado.",
+      "Una regla se evalúa por cómo cambia el turno."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "gdc-ftl-postmortem",
@@ -2730,16 +2778,21 @@
     "formato": "Conferencia",
     "idioma": "Inglés",
     "resumen": "Subset Games explica cómo prototipó una experiencia a partir de la sensación de estar al mando de una nave.",
-    "cuerpo": "## En qué fijarte\n\nEl objetivo inicial sirve para comparar ideas que en papel parecen igual de buenas. Monta una avería mientras queda otra amenaza activa y observa qué prioriza quien juega. Si la situación solo se resuelve haciendo clic más deprisa, revisa qué información te permite decidir dónde mandar a la tripulación.",
+    "cuerpo": "## Qué explica la fuente\n\nSubset Games explica cómo el desarrollo de FTL se orientó por una intención de experiencia: sentirse al mando de una nave. Probar mecánicas permitió evaluar cómo se distribuía la atención entre distintas tareas y qué decisiones reforzaban ese papel. El postmortem documenta las razones para conservar y descartar elementos durante la creación.\n\n## Aplicación al diseño\n\nEn un prototipo de mando, crea una crisis con dos problemas simultáneos y observa si la persona delega o intenta resolverlo todo de manera directa. Quita un sistema que no genere decisiones y compara qué parte de la experiencia se pierde.\n\nEl objetivo inicial sirve para comparar ideas que en papel parecen igual de buenas. Monta una avería mientras queda otra amenaza activa y observa qué prioriza quien juega. Si la situación solo se resuelve haciendo clic más deprisa, revisa qué información te permite decidir dónde mandar a la tripulación.",
     "referencia": "Subset Games (2013). Designing Without a Pitch: FTL Postmortem. GDC.",
     "fuente": "https://www.gdcvault.com/play/1018034/Designing-Without-a-Pitch-FTL",
     "juegos": [
       {
         "nombre": "FTL: Faster Than Light",
-        "observacion": "Fíjate en qué te hace mandar ayuda a un compartimento y dejar otro problema sin resolver por un momento."
+        "observacion": "Caso o referencia identificado en la fuente."
       }
     ],
-    "video": "https://www.youtube.com/watch?v=P4Um97AUqp4"
+    "video": "https://www.youtube.com/watch?v=P4Um97AUqp4",
+    "puntosClave": [
+      "El prototipo permite evaluar una intención de experiencia.",
+      "Descartar un sistema puede conservar el foco de las decisiones."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "level-design-metrics",
@@ -2962,15 +3015,20 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "El episodio estudia cómo se enlazan las habitaciones de las mazmorras de The Minish Cap.",
-    "cuerpo": "## En qué fijarte\n\nRepresenta cada puerta como una decisión: puede estar abierta, pedir una llave o permitir volver por un camino más corto. Después dibuja dónde se consigue lo que falta. El esquema ayuda a comprobar si una bifurcación ofrece dos recorridos reales o si solo retrasa el mismo paso.",
+    "cuerpo": "## Qué explica la fuente\n\nEl episodio de Boss Keys estudia la estructura de las mazmorras de The Minish Cap. En la Fortaleza de los Vientos, el orden de accesos y desvíos exige recordar cómo se conectan espacios visitados. La descripción del vídeo advierte de una barrera omitida en el gráfico de esa mazmorra, así que conviene comprobar esa secuencia con el recorrido.\n\n## Aplicación al diseño\n\nDibuja las habitaciones alcanzables antes de conseguir una llave y vuelve a dibujarlas después. Anota qué puertas comparten ese requisito y qué referencias permiten recordar una salida. Contrasta el diagrama con una partida si una conexión altera el orden obligatorio.\n\nRepresenta cada puerta como una decisión: puede estar abierta, pedir una llave o permitir volver por un camino más corto. Después dibuja dónde se consigue lo que falta. El esquema ayuda a comprobar si una bifurcación ofrece dos recorridos reales o si solo retrasa el mismo paso.",
     "referencia": "Mark Brown. The Legend of Zelda: The Minish Cap’s dungeon design. Boss Keys, Game Maker’s Toolkit.",
     "fuente": "https://www.youtube.com/watch?v=KEVJXqV7XMc",
     "juegos": [
       {
         "nombre": "The Legend of Zelda: The Minish Cap",
-        "observacion": "Marca una puerta que recuerdes antes de tener la llave y mira qué vueltas ahorra al abrirse."
+        "observacion": "Caso o referencia identificado en la fuente."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Una llave modifica qué partes del espacio están disponibles.",
+      "El gráfico necesita conservar las barreras que condicionan el recorrido."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "video-gmtk-discapacidad-motriz",
@@ -2995,17 +3053,22 @@
     "tema": "Espacios y recorridos",
     "formato": "Conferencia",
     "idioma": "Inglés",
-    "resumen": "Alex Beachum cuenta cómo una pista puede convertirse en recompensa y a la vez en motivo para viajar a otro lugar.",
-    "cuerpo": "## En qué fijarte\n\nTermina una visita con algo que puedas explicar y una pregunta que aún te lleve a decidir. Si la pista solo indica una dirección, observa qué se gana al explicar qué podría encontrarse allí. En un mapa con varios destinos, ensaya qué pasa si una pregunta te interesa menos que otra.",
-    "referencia": "Alex Beachum. Sparking Curiosity-Driven Exploration in Outer Wilds. GDC 2021.",
-    "fuente": "https://media.gdcvault.com/GDC%2B2021/beachum_gdc_2021%281%29.pdf",
+    "resumen": "Kelsey Beachum cuenta cómo una pista puede convertirse en recompensa y a la vez en motivo para viajar a otro lugar.",
+    "cuerpo": "## Qué explica la fuente\n\nKelsey Beachum explica cómo Outer Wilds utiliza la curiosidad como motor para moverse entre lugares. La información obtenida al investigar una incógnita puede señalar otra y funciona como recompensa del recorrido. Esto exige diseñar conexiones que alguien pueda recordar y suficientes preguntas para elegir qué investigar cuando aún no conoce la solución.\n\n## Aplicación al diseño\n\nDibuja tres lugares y conecta cada uno con la pregunta que deja abierta en otro. Pide a quien juega que explique por qué quiere viajar antes de salir. Si solo menciona una marca en el mapa, revisa qué misterio concreto le comunica la pista.\n\nTermina una visita con algo que puedas explicar y una pregunta que aún te lleve a decidir. Si la pista solo indica una dirección, observa qué se gana al explicar qué podría encontrarse allí. En un mapa con varios destinos, ensaya qué pasa si una pregunta te interesa menos que otra.",
+    "referencia": "Kelsey Beachum (2021). Sparking Curiosity-Driven Exploration Through Narrative in Outer Wilds. GDC Independent Games Summit.",
+    "fuente": "https://gdcvault.com/play/1027008/Independent-Games-Summit-Sparking-Curiosity",
     "juegos": [
       {
         "nombre": "Outer Wilds",
-        "observacion": "Después de leer una pista, anota a dónde te apetece ir y qué esperas averiguar."
+        "observacion": "Caso o referencia identificado en la fuente."
       }
     ],
-    "video": "https://www.youtube.com/watch?v=QaGu9tGCNbI"
+    "video": "https://www.youtube.com/watch?v=QaGu9tGCNbI",
+    "puntosClave": [
+      "Una pista puede recompensar y orientar al mismo tiempo.",
+      "La motivación se comprueba preguntando qué quiere averiguar la persona."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "level-design-massing",
@@ -3065,15 +3128,20 @@
     "formato": "Demo",
     "idioma": "Inglés",
     "resumen": "Una explicación interactiva sobre cómo la estructura de las conexiones cambia lo que sucede dentro de un grupo.",
-    "cuerpo": "## En qué fijarte\n\nCambia primero las conexiones y conserva la regla de comportamiento. Observa qué queda aislado y qué puede extenderse a más puntos. Repite con la misma red y una regla distinta. Comparar las dos pruebas ayuda a saber si la conducta cambia por quién está conectado con quién o por lo que cada persona hace.",
+    "cuerpo": "## Qué explica la fuente\n\nLa demostración de Nicky Case usa una red de personas representadas como nodos y conexiones. El jugador puede observar cómo reglas locales y relaciones distintas modifican lo que se propaga por el grupo. La simulación permite explorar casos acotados; el resultado describe el modelo y no sustituye los datos de un grupo real.\n\n## Aplicación al diseño\n\nConserva el sistema de propagación y cambia solo dónde están los enlaces. Registra cuántos nodos cambian y cuándo se interrumpe el proceso. Repite con la misma cantidad de conexiones pero en otros lugares para ver cuánto importa la estructura.\n\nCambia primero las conexiones y conserva la regla de comportamiento. Observa qué queda aislado y qué puede extenderse a más puntos. Repite con la misma red y una regla distinta. Comparar las dos pruebas ayuda a saber si la conducta cambia por quién está conectado con quién o por lo que cada persona hace.",
     "referencia": "Nicky Case. The Wisdom and/or Madness of Crowds, prototipo interactivo.",
     "fuente": "https://ncase.me/crowds-prototype/",
     "juegos": [
       {
         "nombre": "The Wisdom and/or Madness of Crowds",
-        "observacion": "Mueve o añade enlaces y sigue en qué parte de la red cambia primero el resultado."
+        "observacion": "Caso o referencia identificado en la fuente."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La ubicación de los enlaces puede cambiar el resultado.",
+      "Las conclusiones dependen de las reglas locales del modelo."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "xag-103-contraste",
@@ -3228,15 +3296,15 @@
     "formato": "Estudio",
     "idioma": "Inglés",
     "resumen": "Jesper Juul estudia tensiones entre el tiempo de una historia y el tiempo en que interactúa quien juega.",
-    "cuerpo": "## En qué fijarte\n\nCompara una escena que presenta algo ya ocurrido con otra que te deja intervenir mientras ocurre. Mira cuándo puedes cambiar el resultado y cuándo tu acción solo cambia qué sabes. Distinguir esas dos cosas ayuda a plantear qué tipo de participación pide cada escena.",
+    "cuerpo": "## Qué explica la fuente\n\nJesper Juul examina la relación entre tiempo narrado, orden del relato y tiempo de la interacción. Una secuencia de juego que todavía depende de lo que haga la persona plantea condiciones distintas de un acontecimiento ya narrado. El artículo explora estas tensiones como herramienta para describir casos donde un juego alterna momentos de acción y de relato.\n\n## Aplicación al diseño\n\nDibuja los acontecimientos en orden cronológico y después en el orden en que se experimentan. Marca qué puede modificar quien juega y qué hechos ya están fijados cuando empieza la escena. Comprueba qué información hace legible cada cambio de tiempo. El análisis también permite describir por qué algunas escenas piden esperar antes de recuperar el control.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
     "referencia": "Jesper Juul (2001). Games Telling Stories? Game Studies, 1(1).",
     "fuente": "https://gamestudies.org/0101/juul-gts/",
-    "juegos": [
-      {
-        "nombre": "Return of the Obra Dinn",
-        "observacion": "Compara el presente de la investigación con los momentos anteriores que vuelves a observar."
-      }
-    ]
+    "juegos": [],
+    "puntosClave": [
+      "La cronología del mundo y el orden de presentación pueden diferir.",
+      "La capacidad de actuar cambia la relación con lo narrado."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "video-ai-games-director",
@@ -3327,15 +3395,20 @@
     "formato": "Conferencia",
     "idioma": "Inglés",
     "resumen": "La charla presenta el reto de convertir una aventura arqueológica en una investigación que puede avanzar por caminos distintos.",
-    "cuerpo": "## En qué fijarte\n\nMonta tres pistas que puedan aparecer en distinto orden y escribe qué puede deducirse con una, con dos o con las tres. Comprueba que la historia avance aunque una se encuentre más tarde. La estructura se deja estudiar mejor al mirar qué sabe quien investiga en cada momento.",
+    "cuerpo": "## Qué explica la fuente\n\nLa charla de Inkle examina cómo estructurar una investigación arqueológica que no obliga a descubrir todas sus pistas en la misma secuencia. El recorrido y las interpretaciones permiten que las personas formulen hipótesis distintas. Para el diseño, importa qué información queda registrada y qué conexiones pueden reconstruirse cuando se llega a un lugar en otro orden.\n\n## Aplicación al diseño\n\nDibuja dos itinerarios hacia un hallazgo. Introduce en cada uno una pista que permita elaborar una hipótesis propia y comprueba si la conversación posterior reconoce ambas rutas. Revisa qué información debe reaparecer si la primera ocasión de verla se pasa por alto.\n\nMonta tres pistas que puedan aparecer en distinto orden y escribe qué puede deducirse con una, con dos o con las tres. Comprueba que la historia avance aunque una se encuentre más tarde. La estructura se deja estudiar mejor al mirar qué sabe quien investiga en cada momento.",
     "referencia": "Inkle. Heaven’s Vault: Creating a Dynamic Detective Story. GDC Vault.",
-    "fuente": "https://www.gdcvault.com/play/1025392/contactUs",
+    "fuente": "https://www.gdcvault.com/play/1025149/-Heaven-s-Vault-Creating",
     "juegos": [
       {
         "nombre": "Heaven’s Vault",
-        "observacion": "Apunta qué interpretación provisional tienes de una inscripción y qué descubrimiento posterior podría cambiarla."
+        "observacion": "Caso o referencia identificado en la fuente."
       }
-    ]
+    ],
+    "puntosClave": [
+      "El orden de descubrimiento puede variar.",
+      "La continuidad depende de lo que el sistema recuerda."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "demo-vi-hart-poligonos",
@@ -3454,13 +3527,17 @@
     "formato": "Entrevista",
     "idioma": "Inglés",
     "resumen": "David Erosa y Enrique Cabeza cuentan cómo The Game Kitchen replanteó la base de Blasphemous II para dar más peso a las armas, las habilidades de movimiento y el diseño de niveles.",
-    "cuerpo": "## Qué decidió el equipo\n\nDavid Erosa explica que el equipo rehízo la base del proyecto para introducir tres armas, habilidades de movimiento más elaboradas y niveles que las aprovecharan.\n\n## Qué salió mal\n\nEn el primer juego, las restricciones de presupuesto dejaron fuera armas, jefes y diseños de mazmorras. Según Erosa, la base de código original también habría dificultado mucho las nuevas funciones de la secuela.\n\n## Pruébalo en tu juego\n\nDiseña una sala con dos salidas y un obstáculo que solo se resuelva con una habilidad asociada a un arma. Observa si quien juega entiende qué puede hacer con cada arma y si cambia de ruta al descubrir la segunda salida.",
+    "cuerpo": "## Qué explica la fuente\n\nDavid Erosa y Enrique Cabeza cuentan cómo The Game Kitchen replanteó la relación entre armas, movimiento y niveles en la secuela. El cambio afecta a qué herramientas tiene el personaje y dónde adquieren sentido dentro del mapa. El reportaje muestra decisiones de producción que desbordan el equilibrio de un combate aislado.\n\n## Aplicación al diseño\n\nElige un arma o capacidad y compara qué permite hacer en un encuentro y en un acceso del mapa. Registra dónde se aprende la acción y en qué situación se vuelve necesario aplicarla sin que se repita la explicación.\n\nDiseña una sala con dos salidas y un obstáculo que solo se resuelva con una habilidad asociada a un arma. Observa si quien juega entiende qué puede hacer con cada arma y si cambia de ruta al descubrir la segunda salida.",
     "referencia": "Game Developer y The Game Kitchen. Making big, genre-specific swings in Blasphemous II.",
     "fuente": "https://www.gamedeveloper.com/design/making-huge-genre-specific-swings-in-blasphemous-ii",
     "juegos": [
       {
+        "nombre": "Blasphemous",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
         "nombre": "Blasphemous II",
-        "observacion": "Compara qué puede resolver cada arma y cómo cambia lo que haces al entrar en una sala."
+        "observacion": "Caso o referencia identificado en la fuente."
       }
     ],
     "figuras": [
@@ -3475,7 +3552,12 @@
         "nombre": "Leer la entrevista con Enrique Cabeza y David Erosa",
         "url": "https://www.gamedeveloper.com/design/making-huge-genre-specific-swings-in-blasphemous-ii"
       }
-    ]
+    ],
+    "puntosClave": [
+      "El repertorio de acciones afecta a cómo se construye el mapa.",
+      "Una misma herramienta puede tener usos de combate y exploración."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "blasphemous-ii-armas-team17",
@@ -3580,15 +3662,20 @@
     "formato": "Entrevista",
     "idioma": "Inglés",
     "resumen": "La entrevista examina cómo crear cartas propias puede cambiar tu relación con el relato.",
-    "cuerpo": "## En qué fijarte\n\nLa selección durante la creación y la interpretación posterior son dos decisiones distintas. Haz que puedas reconocer ambas al jugar.",
+    "cuerpo": "## Qué explica la fuente\n\nLa entrevista analiza el papel de las cartas fabricadas por el jugador. Crear la carta es una decisión que puede volver a aparecer cuando Fortuna interpreta una lectura y la integra en una conversación. Examinar ambas etapas permite ver cómo una herramienta expresiva también organiza elecciones posteriores y cómo un objeto construido por el jugador adquiere sentido narrativo.\n\n## Aplicación al diseño\n\nSigue una carta desde la creación hasta una lectura. Registra qué partes dependen de la composición elegida y cuáles dependen de la interpretación disponible en ese momento. Compáralas con una lectura en que la carta hubiera sido asignada de antemano.\n\nLa selección durante la creación y la interpretación posterior son dos decisiones distintas. Haz que puedas reconocer ambas al jugar.",
     "referencia": "Game Developer y Deconstructeam. How The Cosmic Wheel Sisterhood uses player-crafted tarot cards to better connect them to the story.",
     "fuente": "https://www.gamedeveloper.com/design/how-the-cosmic-wheel-sisterhood-uses-player-crafted-tarot-cards-to-better-connect-them-to-the-story?trk=article-ssr-frontend-pulse_little-text-block",
     "juegos": [
       {
         "nombre": "The Cosmic Wheel Sisterhood",
-        "observacion": "Cuando leas una carta creada por ti, observa si su significado depende del dibujo, de lo que permite decir o de ambos."
+        "observacion": "Caso o referencia identificado en la fuente."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La creación y la interpretación forman decisiones separadas.",
+      "Una carta propia puede dar contexto a una elección posterior."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "red-strings-flashback",
@@ -3957,15 +4044,20 @@
     "formato": "Entrevista",
     "idioma": "Inglés",
     "resumen": "La entrevista aborda decisiones de desarrollo de esta reinterpretación de la serie.",
-    "cuerpo": "## En qué fijarte\n\nUn cambio de tono de la serie también se puede observar en cómo se encuadran y encadenan los primeros encuentros.",
+    "cuerpo": "## Qué explica la fuente\n\nDave Cox habla de la colaboración de Konami con MercurySteam para reinterpretar Castlevania como una aventura en tres dimensiones. La entrevista recoge razones para intentar llegar a un público más amplio. Su fecha importa: recoge decisiones y expectativas durante la promoción del proyecto, que se pueden contrastar con lo que se materializó al publicar el juego.\n\n## Aplicación al diseño\n\nElige un elemento que dé continuidad a la serie y otro que dependa del salto a tres dimensiones. Examina ambos en el inicio del juego y anota qué información necesitan un jugador nuevo y uno que llega con expectativas de entregas anteriores.\n\nUn cambio de tono de la serie también se puede observar en cómo se encuadran y encadenan los primeros encuentros.",
     "referencia": "VideoGamer y MercurySteam. Castlevania: Lords of Shadow Interview - VideoGamer.",
     "fuente": "https://www.videogamer.com/previews/20100602070000-castlevania-lords-of-shadow-interview/",
     "juegos": [
       {
         "nombre": "Castlevania: Lords of Shadow",
-        "observacion": "Busca cómo conviven la presentación oscura del mundo y las acciones que te pide el combate en el primer tramo."
+        "observacion": "Caso o referencia identificado en la fuente."
       }
-    ]
+    ],
+    "puntosClave": [
+      "El cambio de formato exige reinterpretar referencias anteriores.",
+      "La entrevista documenta expectativas que se pueden contrastar con la versión publicada."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "samus-returns-sakamoto-entrevista",
@@ -3974,15 +4066,24 @@
     "formato": "Entrevista",
     "idioma": "Inglés",
     "resumen": "El productor Yoshio Sakamoto repasa decisiones del remake desarrollado con MercurySteam.",
-    "cuerpo": "## En qué fijarte\n\nEl contraataque pide leer un aviso y decidir si conviene aproximarse. Si ambos pasos fallan, revisa cada señal por separado.",
+    "cuerpo": "## Qué explica la fuente\n\nYoshio Sakamoto comenta cómo el equipo modernizó Metroid II al desarrollar Samus Returns con MercurySteam. La entrevista permite distinguir qué rasgos del original sirven de base al recorrido y qué acciones cambian para la nueva versión. En un remake, esos cambios pueden alterar qué señales necesita leer el jugador durante un encuentro.\n\n## Aplicación al diseño\n\nCompara el inicio de ambas versiones y localiza dónde aparece una acción o ayuda nueva. Registra qué problema resuelve y si cambia el ritmo para enfrentarse a la amenaza. Comprueba qué parte del recorrido se conserva aunque cambien los controles.\n\nEl contraataque pide leer un aviso y decidir si conviene aproximarse. Si ambos pasos fallan, revisa cada señal por separado.",
     "referencia": "Nintendo UK y Yoshio Sakamoto. Metroid: Samus Returns producer Yoshio Sakamoto delves into Samus’ upcoming adventure | News | Nintendo UK.",
     "fuente": "https://www.nintendo.com/en-gb/News/2017/August/Metroid-Samus-Returns-producer-Yoshio-Sakamoto-delves-into-Samus-upcoming-adventure-1260805.html",
     "juegos": [
       {
         "nombre": "Metroid: Samus Returns",
-        "observacion": "Observa qué ocurría antes de disparar y cómo el contraataque altera tu posición y tu siguiente decisión."
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Metroid II: Return of Samus",
+        "observacion": "Caso o referencia identificado en la fuente."
       }
-    ]
+    ],
+    "puntosClave": [
+      "El remake combina referencias del original con acciones nuevas.",
+      "Una acción nueva puede cambiar el modo de leer un encuentro."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "the-last-door-sugerencia",
@@ -4348,15 +4449,20 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "El informe de Nintendo describe qué detectan los E.M.M.I. y cómo se plantea el encuentro.",
-    "cuerpo": "## En qué fijarte\n\nSepara el momento en que se anuncia la presencia del perseguidor del momento en que te obliga a cambiar de plan.",
+    "cuerpo": "## Qué explica la fuente\n\nEl informe de Nintendo se centra en el encuentro con los E.M.M.I. Dentro de sus zonas, las señales y el comportamiento de los robots condicionan qué ruta puede usar Samus. La secuencia se puede estudiar como un cambio de reglas de lectura: importa reconocer indicios de detección y elegir una salida mientras se mantiene la vigilancia sobre la amenaza.\n\n## Aplicación al diseño\n\nRecorre una zona y lista primero qué anuncia que el robot busca y qué cambia al ser detectada Samus. Registra cuándo se puede decidir una salida y si la información necesaria llega antes de que el encuentro exija reaccionar.",
     "referencia": "Nintendo y MercurySteam. Metroid™ Dread for the Nintendo Switch™ home gaming system | Metroid Dread Report Vol. 2: Researching the E.M.M.I.",
     "fuente": "https://metroid.nintendo.com/dread/news/metroid-dread-report-vol-2/",
     "juegos": [
       {
         "nombre": "Metroid Dread",
-        "observacion": "Localiza una salida antes de que empiece la persecución y fíjate en cuándo dejas de explorar para improvisar una huida."
+        "observacion": "Caso o referencia identificado en la fuente."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Las zonas E.M.M.I. cambian la forma de leer el recorrido.",
+      "Las señales de detección necesitan aparecer a tiempo."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "gris-devolver-color",
@@ -6069,13 +6175,13 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "El tutorial oficial de All On Board! dedica capítulos distintos a manipular componentes, manejar cartas y abrir los tutoriales propios de cada juego de mesa.",
-    "cuerpo": "El tutorial oficial de All On Board! dedica capítulos distintos a manipular componentes, manejar cartas y abrir los tutoriales propios de cada juego de mesa.\n\n## Puntos clave\n\nAprender a coger una carta en VR y entender cuándo se puede jugar son tareas distintas. Si alguien falla en la primera, cuesta saber si ha entendido las reglas de la partida.\n\n## Ejemplo de análisis\n\nCompara el capítulo de manejo de cartas (05:53) con el acceso a los tutoriales específicos (07:30). En una prueba, pide primero coger y colocar una carta y, después, elegir una jugada legal. Registra por separado dónde surge la duda.",
+    "cuerpo": "## Qué explica la fuente\n\nEl tutorial oficial separa la manipulación de componentes, el manejo de cartas y la consulta de tutoriales de cada juego de mesa disponible. El orden permite aprender gestos comunes a la plataforma antes de estudiar reglas de una mesa. En realidad virtual, coger una pieza, mantenerla a la vista y depositarla son acciones que pueden requerir señales diferentes.\n\n## Aplicación al diseño\n\nDa a una persona una pieza para que la recoja, la mueva y la deje en una zona concreta sin ayuda adicional. Observa qué parte se aprende con el tutorial común y qué indicación tiene que aparecer junto a la mesa.\n\nCompara el capítulo de manejo de cartas (05:53) con el acceso a los tutoriales específicos (07:30). En una prueba, pide primero coger y colocar una carta y, después, elegir una jugada legal. Registra por separado dónde surge la duda.",
     "referencia": "All On Board! / The Game Kitchen. Tutorial oficial Mastering All On Board! in 9 minutes!",
     "fuente": "https://www.youtube.com/watch?v=mfJe5h7qpoc",
     "juegos": [
       {
         "nombre": "All On Board!",
-        "observacion": "Aprender a coger una carta en VR y entender cuándo se puede jugar son tareas distintas. Si alguien falla en la primera, cuesta saber si ha entendido las reglas de la partida."
+        "observacion": "Caso o referencia identificado en la fuente."
       }
     ],
     "materiales": [
@@ -6084,7 +6190,12 @@
         "url": "https://www.youtube.com/watch?v=mfJe5h7qpoc"
       }
     ],
-    "video": "https://www.youtube.com/watch?v=mfJe5h7qpoc"
+    "video": "https://www.youtube.com/watch?v=mfJe5h7qpoc",
+    "puntosClave": [
+      "El tutorial separa manejo general y reglas particulares.",
+      "La transferencia se comprueba al cambiar de mesa."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "curse-sea-rats-mejoras-personaje",
@@ -8401,7 +8512,13 @@
     "resumen": "El artículo reconsidera el ajuste dinámico desde el diseño de videojuegos. Sirve para plantear qué se modifica y con qué propósito.",
     "referencia": "Rethinking dynamic difficulty adjustment for video game design",
     "fuente": "https://www.sciencedirect.com/science/article/pii/S1875952124000314",
-    "cuerpo": "El artículo reconsidera el ajuste dinámico desde el diseño de videojuegos. Sirve para plantear qué se modifica y con qué propósito.\n\n## Aplicación al diseño\n\nAntes de automatizar el ajuste, identifica si los fallos vienen de ejecución, lectura o comprensión. Cada caso admite una intervención diferente."
+    "cuerpo": "## Qué explica la fuente\n\nGuo, Thawonmas y Ren revisan los fundamentos del ajuste dinámico de dificultad a partir de resultados dispares en la literatura. El trabajo plantea qué se quiere conseguir con la intervención y cómo relacionarlo con la parte del juego que cambia. Aumentar la tasa de éxito puede resultar insuficiente si el objetivo era preservar un reto que la persona considera justo.\n\n## Aplicación al diseño\n\nDefine una regla de ajuste y especifica qué experiencia se supone que mejora. Compara un tramo con y sin intervención. Registra rendimiento y percepciones por separado y comprueba si la persona puede atribuir el resultado a su propia estrategia.\n\nAntes de automatizar el ajuste, identifica si los fallos vienen de ejecución, lectura o comprensión. Cada caso admite una intervención diferente.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "El éxito de la intervención requiere definir el objetivo.",
+      "Rendimiento y percepción pueden cambiar en sentidos distintos."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-emotion-level",
@@ -8468,7 +8585,13 @@
     "resumen": "El artículo examina problemas de navegación y organización de espacios virtuales a gran escala.",
     "referencia": "Navigating large virtual spaces",
     "fuente": "https://doi.org/10.1080/10447319609526140",
-    "cuerpo": "El artículo examina problemas de navegación y organización de espacios virtuales a gran escala.\n\n## Aplicación al diseño\n\nCompara recorridos con la misma meta y distinta organización espacial, observando desvíos y retrocesos."
+    "cuerpo": "## Qué explica la fuente\n\nDarken y Sibert presentan un experimento sobre cómo aplicar principios de orientación y organización espacial a mundos virtuales amplios. La finalidad es evaluar qué señales permiten construir un itinerario y reconocer dónde se está. La navegación se estudia como actividad con decisiones observables, y el rendimiento depende de la tarea concreta y de cómo se ha construido el entorno.\n\n## Aplicación al diseño\n\nPide localizar dos destinos desde un punto inicial y después regresar por un camino diferente. Registra desvíos, pausas y marcas que se consultan. Retira una señal mientras conservas la geometría para comprobar a qué parte del recorrido apoya.\n\nCompara recorridos con la misma meta y distinta organización espacial, observando desvíos y retrocesos.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La orientación se puede medir mediante tareas de navegación.",
+      "Las señales pueden cumplir funciones distintas al ir y al volver."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-vinson-landmarks",
@@ -8513,7 +8636,13 @@
     "resumen": "La tesis estudia cómo las señales intrínsecas del espacio virtual influyen en elecciones de navegación.",
     "referencia": "The Influence of Intrinsic Cues on Navigational Choices in Virtual Environments",
     "fuente": "https://eprints.hud.ac.uk/id/eprint/34448/1/FINAL%20THESIS%20-%20Marples.pdf",
-    "cuerpo": "La tesis estudia cómo las señales intrínsecas del espacio virtual influyen en elecciones de navegación.\n\n## Aplicación al diseño\n\nPrueba una bifurcación sin flechas y cambia una característica ambiental. Registra la primera elección antes de preguntar por qué."
+    "cuerpo": "## Qué explica la fuente\n\nMarples estudia si introducir señales intrínsecas como la iluminación modifica decisiones de navegación en entornos virtuales. La tesis utiliza variantes en pantalla y realidad virtual. Una versión con iluminación uniforme sirve de control para comparar elecciones de recorrido al añadir una señal sin alterar la geometría.\n\n## Aplicación al diseño\n\nConstruye un cruce con rutas equivalentes e ilumina una de manera más visible. Registra la primera elección y pide explicar cuál parecía más adecuada. Repite con luz uniforme y conserva las proporciones para aislar el efecto del cambio de iluminación. La comparación entre pantalla y realidad virtual permite comprobar si la misma pista conserva su efecto al cambiar cómo se mira.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La iluminación es una señal que se puede introducir sin mover muros.",
+      "La elección de ruta permite observar su efecto."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-pcg-book",
@@ -8722,7 +8851,13 @@
     "resumen": "La investigación combina observación mediante seguimiento ocular, entrevistas y manipulación del HUD. Los resultados dependen del género y la experiencia previa.",
     "referencia": "Influence of head-up displays’ characteristics on user experience in video games",
     "fuente": "https://www.sciencedirect.com/science/article/pii/S1071581915001779",
-    "cuerpo": "La investigación combina observación mediante seguimiento ocular, entrevistas y manipulación del HUD. Los resultados dependen del género y la experiencia previa.\n\n## Aplicación al diseño\n\nCambia la colocación de una señal y separa resultados de principiantes y jugadores habituales."
+    "cuerpo": "## Qué explica la fuente\n\nCaroux e Isbister diseñan dos experimentos para estudiar el HUD desde el género y la experiencia de quien juega. La investigación utiliza observación visual y entrevistas para relacionar características del indicador con lo que necesita consultar la persona. La posición y composición tienen efectos que dependen de la tarea, de modo que una preferencia por una interfaz concreta necesita contexto.\n\n## Aplicación al diseño\n\nCompara la posición de un indicador manteniendo fija su información. Separa a personas familiarizadas con el género de quienes lo prueban por primera vez y registra si miran el dato antes de actuar.\n\nCambia la colocación de una señal y separa resultados de principiantes y jugadores habituales.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "El género condiciona qué se consulta y cuándo.",
+      "La experiencia previa influye en cómo se interpreta el HUD."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-hud-types",
@@ -8985,7 +9120,13 @@
     "resumen": "El estudio compara condiciones de sonido en un FPS y combina medidas subjetivas y psicofisiológicas.",
     "referencia": "More than a feeling: Measurement of sonic user experience and psychophysiology in a first-person shooter game",
     "fuente": "https://www.sciencedirect.com/science/article/abs/pii/S0953543810000391",
-    "cuerpo": "El estudio compara condiciones de sonido en un FPS y combina medidas subjetivas y psicofisiológicas.\n\n## Aplicación al diseño\n\nSepara la pregunta sobre presencia o tensión del resultado de juego. Una medida fisiológica admite varias interpretaciones."
+    "cuerpo": "## Qué explica la fuente\n\nEl estudio sobre experiencia sonora en un juego de disparos combina mediciones psicométricas y psicofisiológicas. Las primeras recogen cómo se describe o valora lo que se oye. Las segundas permiten observar cambios corporales durante la tarea, con interpretaciones que dependen del contexto y de qué estímulos cambian. La combinación evita tratar una sola medida como descripción completa de la experiencia.\n\n## Aplicación al diseño\n\nFija la secuencia de juego y documenta cuándo cambia el sonido que quieres evaluar. Anota qué registras durante la acción y qué preguntas haces al final. Compara ambas observaciones antes de interpretar un pico como señal de agrado o de tensión.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "Las medidas corporales y los cuestionarios ofrecen perspectivas distintas.",
+      "La interpretación depende del momento y del estímulo."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-playing-with-sound",
@@ -8996,7 +9137,13 @@
     "resumen": "El capítulo académico examina funciones del sonido y la música en la experiencia de juego.",
     "referencia": "Playing with sound: The role of music and sound effects in gaming",
     "fuente": "https://academic.oup.com/book/3160/chapter-abstract/144041337",
-    "cuerpo": "El capítulo académico examina funciones del sonido y la música en la experiencia de juego.\n\n## Aplicación al diseño\n\nDistingue las pistas que aportan información operativa de las que enmarcan el tono de una escena."
+    "cuerpo": "## Qué explica la fuente\n\nEl capítulo recorre la evolución del audio de videojuegos desde los primeros sistemas y relaciona sus funciones con cambios en tecnología de sonido, imagen y almacenamiento. También trata el papel de música y efectos en la cognición, la percepción y el rendimiento. Un cambio de capacidad técnica amplía lo posible y deja abierta la decisión sobre qué información necesita oír quien juega.\n\n## Aplicación al diseño\n\nCompara dos generaciones o versiones de un aviso sonoro y apunta qué función cumple cada una. Conserva el contexto de juego cuando evalúes si una forma más compleja hace el estado más fácil de reconocer.\n\nDistingue las pistas que aportan información operativa de las que enmarcan el tono de una escena.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La tecnología condiciona qué sonidos se pueden producir.",
+      "La función del audio se mide dentro de una tarea."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-unpleasant-sounds",
@@ -9007,7 +9154,13 @@
     "resumen": "El capítulo aborda la relación entre sonidos intrínsecamente desagradables y experiencia del jugador.",
     "referencia": "Intrinsically Unpleasant Sounds and Player Experience",
     "fuente": "https://academic.oup.com/edited-volume/57534/chapter-abstract/468363136",
-    "cuerpo": "El capítulo aborda la relación entre sonidos intrínsecamente desagradables y experiencia del jugador.\n\n## Aplicación al diseño\n\nPrueba si el sonido sigue comunicando el estado que te interesa a menor intensidad y registra las reacciones por separado."
+    "cuerpo": "## Qué explica la fuente\n\nDenis Zlobin trata el uso de sonidos desagradables desde el diseño de la experiencia. El capítulo sitúa sus propiedades acústicas en relación con el contexto y con el efecto buscado en quien juega. Un sonido que provoca rechazo puede contribuir a una escena, pero se debe valorar qué comunica y qué ocurre si se repite muchas veces.\n\n## Aplicación al diseño\n\nPrueba el mismo efecto dentro y fuera de la situación que le da sentido. Recoge qué emoción provoca, qué información transmite y a qué volumen sigue resultando interpretable. Compara el primer encuentro con la exposición repetida.\n\nPrueba si el sonido sigue comunicando el estado que te interesa a menor intensidad y registra las reacciones por separado.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "El contexto condiciona el efecto del sonido.",
+      "La intensidad percibida puede cambiar con la repetición."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-health-ui-audio",
@@ -9075,7 +9228,13 @@
     "resumen": "El trabajo investiga la sincronización audiovisual y considera tanto la experiencia como el desempeño.",
     "referencia": "Synchronization in Games Sound: An Audiovisual Study on Player Experience and Performance",
     "fuente": "https://faculty.washington.edu/weicaics/paper/papers/YuCMC2022.pdf",
-    "cuerpo": "El trabajo investiga la sincronización audiovisual y considera tanto la experiencia como el desempeño.\n\n## Aplicación al diseño\n\nPrueba la misma acción con una señal alineada y otra retrasada. Registra la detección del desfase y los errores por separado."
+    "cuerpo": "## Qué explica la fuente\n\nEl estudio aborda la sincronización audiovisual de sonidos de juego. Examina la sensibilidad a desfases y utiliza medidas de experiencia y de ejecución para distinguir notar una desincronización de sufrir un cambio de rendimiento. La comparación depende de qué evento auditivo y visual marca cada acción.\n\n## Aplicación al diseño\n\nIntroduce pequeños desfases alrededor de una señal y conserva la regla de puntuación. Pregunta cuándo se nota el desfase y registra a qué momento se ajustan las pulsaciones. Si aparecen diferencias, comprueba si proceden del aviso o del propio retraso de la entrada. Registra el tipo de pantalla y de salida de audio porque el equipo también puede introducir un desfase.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "Notar un desfase y cometer un error son resultados distintos.",
+      "La referencia necesaria depende de la tarea que se evalúe."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-design-patterns",
@@ -9103,7 +9262,13 @@
     "resumen": "El artículo estudia cómo extraer patrones a partir de la actividad de diseño en talleres.",
     "referencia": "Extracting game design patterns from game design workshops",
     "fuente": "https://hci.ece.upatras.gr/wp-content/uploads/publications/2015_j67_Extracting%20game%20design%20patterns%20from%20game%20design%20workshops.pdf",
-    "cuerpo": "El artículo estudia cómo extraer patrones a partir de la actividad de diseño en talleres.\n\n## Aplicación al diseño\n\nConserva ejemplos de decisiones tomadas por equipos diferentes antes de formular una regularidad."
+    "cuerpo": "## Qué explica la fuente\n\nLos autores estudian conceptos producidos en seis talleres de diseño de juegos basados en localización. Aplican análisis de contenido a los documentos para extraer patrones que aparecen en las propuestas y observar cómo incorporan el aprendizaje. El resultado describe ideas y soluciones recurrentes en esos talleres. Su aplicación en partidas reales requiere otra prueba.\n\n## Aplicación al diseño\n\nReúne tres conceptos para un mismo espacio y etiqueta qué acciones se repiten, qué información usa cada una y qué debe aprender quien participa. Registra qué patrón se reconoce en varios diseños y cuál depende de una condición específica del lugar.\n\nConserva ejemplos de decisiones tomadas por equipos diferentes antes de formular una regularidad.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "Los patrones se extraen de propuestas de diseño.",
+      "La recurrencia en documentos no demuestra eficacia durante el juego."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-gameplay-gestalts",
@@ -9312,7 +9477,18 @@
     "resumen": "Proyecto de diseño y prototipo de un roguelike táctico.",
     "referencia": "UPCommons · Universitat Politècnica de Catalunya",
     "fuente": "https://upcommons.upc.edu/entities/publication/f1492569-58f4-4f6e-8ef1-8f9e6b8549cd",
-    "cuerpo": "Proyecto de diseño y prototipo de un roguelike táctico.\n\n## Cómo llevarlo a un proyecto\n\nExamina qué información tiene el jugador antes de comprometer una acción y qué consecuencias puede anticipar."
+    "cuerpo": "## Qué explica la fuente\n\nEl trabajo final desarrolla Arliths, un prototipo de roguelike táctico que combina construcción de mazo y elementos de juego de mesa. La propuesta permite estudiar cómo una decisión tomada al preparar recursos modifica lo que se puede hacer en el tablero. El prototipo documenta el enfoque del proyecto y permite formular pruebas sobre la relación entre sistemas.\n\n## Aplicación al diseño\n\nRepite una situación con dos conjuntos de cartas. Registra qué posiciones dejan de ser viables y qué acciones nuevas aparecen. Pregunta después en qué momento la persona cambió de plan por una carta o por la disposición del tablero.\n\nExamina qué información tiene el jugador antes de comprometer una acción y qué consecuencias puede anticipar.",
+    "puntosClave": [
+      "Preparar el mazo modifica opciones tácticas posteriores.",
+      "Las decisiones de tablero y de recursos se pueden observar por separado."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Arliths",
+        "observacion": "Caso o referencia identificado en la fuente."
+      }
+    ]
   },
   {
     "id": "lenguas-uefn-produccion",
@@ -9384,7 +9560,18 @@
     "resumen": "Marko Pakanen trata componentes del equilibrio y sus interacciones.",
     "referencia": "Theseus · repositorio de universidades finlandesas",
     "fuente": "https://www.theseus.fi/bitstream/10024/787295/2/Pakanen_Marko.pdf",
-    "cuerpo": "Marko Pakanen trata componentes del equilibrio y sus interacciones.\n\n## Cómo llevarlo a un proyecto\n\nAl aplicar un ajuste, registra qué otros sistemas toca antes de juzgar si ha resuelto el problema."
+    "cuerpo": "## Qué explica la fuente\n\nMarko Pakanen revisa modalidades de equilibrio y métodos para examinarlas. Sigue el desarrollo de Kilta desde las decisiones iniciales hasta ajustes posteriores al lanzamiento. El caso permite ver cómo los objetivos de equilibrio influyen en elecciones de mecánicas y tecnología antes de que existan datos de partidas públicas.\n\n## Aplicación al diseño\n\nElige una opción de juego y registra en qué contexto debe ser útil. Compara modificar su coste al final con revisar una regla que condiciona cuándo aparece. Define qué observación cambiaría la decisión en cada fase del proyecto. El caso distingue las razones para intervenir antes de publicar de las que aparecen tras observar el comportamiento del público.",
+    "puntosClave": [
+      "El equilibrio se trabaja antes de ajustar cifras finales.",
+      "Un cambio local puede afectar a otras decisiones del sistema."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Kilta",
+        "observacion": "Caso o referencia identificado en la fuente."
+      }
+    ]
   },
   {
     "id": "lenguas-rpg-demo",
@@ -9440,7 +9627,13 @@
     "resumen": "El estudio combina una revisión del diseño de personajes con el examen de tres ejemplos.",
     "referencia": "Theseus · repositorio de universidades finlandesas",
     "fuente": "https://www.theseus.fi/handle/10024/861938",
-    "cuerpo": "El estudio combina una revisión del diseño de personajes con el examen de tres ejemplos.\n\n## Cómo llevarlo a un proyecto\n\nComprueba qué rasgos se pueden leer solo a partir de la presentación visual."
+    "cuerpo": "## Qué explica la fuente\n\nNiklas Tikka estudia el diseño de personajes y documenta la creación de uno para un proyecto independiente mediante bocetos y arte conceptual. La memoria combina una revisión histórica, tres personajes conocidos como ejemplos y una reflexión sobre el efecto de las mecánicas, la historia y el carácter en la forma visible del personaje.\n\n## Aplicación al diseño\n\nPide que otra persona identifique qué acción espera del personaje a partir de su silueta. Compáralo con lo que muestran los bocetos y con la función prevista para la mecánica. Cambia un rasgo y observa cómo cambia la interpretación. Contrasta además qué comunica la postura en reposo con lo que transmite la primera animación al ejecutar la acción.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "El arte conceptual documenta alternativas antes de implementar.",
+      "La función del personaje condiciona qué debe comunicar la forma."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-interfaz-aventuras",
@@ -9536,8 +9729,14 @@
     "idioma": "Finés",
     "resumen": "Trabajo sobre un editor de entornos para Unreal con enfoque modular.",
     "referencia": "Theseus · repositorio de universidades finlandesas",
-    "fuente": "https://www.theseus.fi/handle/11111/202383",
-    "cuerpo": "Trabajo sobre un editor de entornos para Unreal con enfoque modular.\n\n## Cómo llevarlo a un proyecto\n\nComprueba si reutilizar piezas sigue permitiendo diferenciar rutas y puntos de decisión."
+    "fuente": "https://hamk.finna.fi/Record/theseus_hamk.11111_202383?lng=en-gb",
+    "cuerpo": "## Qué explica la fuente\n\nLa memoria describe un editor de niveles desarrollado en Unreal Engine 4 para colocar y manipular modelos 3D modulares. Incluye el diseño de las piezas, las herramientas de edición y una forma de guardar y cargar niveles desde un archivo. La reutilización exige acordar escalas y puntos de unión para que una pieza funcione en más de un contexto.\n\n## Aplicación al diseño\n\nConstruye dos espacios con el mismo conjunto de módulos y vuelve a abrirlos desde un archivo. Registra qué objetos conservan su posición y qué juntas requieren correcciones. Añade una pieza nueva y comprueba si mantiene las dimensiones esperadas sin modificar los niveles anteriores.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "El editor combina colocación y persistencia.",
+      "La modularidad depende de compatibilidad entre piezas."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-cinco-niveles",
@@ -9713,7 +9912,13 @@
     "resumen": "Transcripción en sueco de la sesión sobre mundos narrativos y diseño basado en IA.",
     "referencia": "Universidad de Estocolmo · conferencia abierta con transcripción",
     "fuente": "https://www.score.su.se/forskning/poddar-och-bloggar/oppna-forelasningar---vetenskap-for-vetgiriga/utskrift-av-spelvarldens-berattande-och-ai-i-speldesign",
-    "cuerpo": "Transcripción en sueco de la sesión sobre mundos narrativos y diseño basado en IA.\n\n## Cómo llevarlo a un proyecto\n\nSepara la construcción del espacio que cuenta la historia del modo en que se generan o modifican sus elementos."
+    "cuerpo": "## Qué explica la fuente\n\nLa conversación transcrita por la Universidad de Estocolmo reúne a Mirjam Palosaari Eladhari y Tobias Falk para hablar del atractivo de los mundos narrativos y del papel de la IA en el diseño. Presenta el juego como una actividad donde se construye parte de la experiencia al interactuar. Esa perspectiva abre preguntas sobre quién define las posibilidades de la historia y qué se modifica durante la partida.\n\n## Aplicación al diseño\n\nDibuja una escena con reglas para generar respuestas y otra con reacciones prefijadas. Registra qué puede explicar la persona sobre las consecuencias de sus decisiones y cuáles de esas consecuencias permiten continuar una historia coherente.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La narrativa puede desarrollarse durante la interacción.",
+      "Las respuestas generadas siguen necesitando coherencia con lo que ya ocurrió."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-teatro-objetos",
@@ -9735,7 +9940,18 @@
     "resumen": "El proyecto toma un plataformas en tercera persona como caso de diseño.",
     "referencia": "Aalborg Universitet · repositorio de máster",
     "fuente": "https://projekter.aau.dk/road-to-valhalla-en-3d-third-person-platformer-til-hardcore-gamers-dcf3c9e4.html",
-    "cuerpo": "El proyecto toma un plataformas en tercera persona como caso de diseño.\n\n## Cómo llevarlo a un proyecto\n\nÚsalo para distinguir exigencia de ejecución y dificultad para leer el recorrido."
+    "cuerpo": "## Qué explica la fuente\n\nEl máster de Aalborg estudia un plataformas 3D en tercera persona orientado a jugadores experimentados. El grupo construye Road to Valhalla e itera con un enfoque centrado en el juego. El entorno se sitúa en un más allá de inspiración nórdica y sirve para explorar el equilibrio entre exigencia del salto y lectura previa del recorrido.\n\n## Aplicación al diseño\n\nPresenta una variante con la misma dificultad de ejecución y una referencia de destino más clara. Compara dónde se comete el primer error y qué se aprende al repetirlo. Así puedes distinguir un salto exigente de un reto que falla porque su objetivo resulta difícil de leer.",
+    "puntosClave": [
+      "La experiencia del público influye en el reto previsto.",
+      "La lectura anticipada se puede comprobar sin reducir la dificultad de ejecución."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Road to Valhalla",
+        "observacion": "Caso o referencia identificado en la fuente."
+      }
+    ]
   },
   {
     "id": "lenguas-mecanismos-holisticos",
@@ -9801,7 +10017,13 @@
     "resumen": "Material publicado por el ponente de una intervención educativa sobre diseño en Sploder.",
     "referencia": "Espens klasserom · charla de Spill og koding i skolen",
     "fuente": "https://espensklasserom.com/2015/10/29/spilldesign-i-sploder-mitt-innlegg-pa-spill-og-koding-i-skolen-2015/",
-    "cuerpo": "Material publicado por el ponente de una intervención educativa sobre diseño en Sploder.\n\n## Cómo llevarlo a un proyecto\n\nObserva qué decisión puede probar el alumnado al editar y jugar un mismo nivel."
+    "cuerpo": "## Qué explica la fuente\n\nLa crónica de Espen describe un taller en Bergen en el que usó Sploder para construir juegos con pocos requisitos de programación. El formato permitía pasar de una idea a un nivel funcional durante la sesión. El autor también señala el uso transversal en el aula. La crónica muestra una práctica docente, con un alcance distinto al de un estudio que mida resultados de aprendizaje.\n\n## Aplicación al diseño\n\nHaz que el alumnado construya una escena y que otra persona intente completarla. Registra qué regla deduce quien juega y pide al autor revisar un obstáculo a partir de esa observación. Evalúa el cambio de diseño y no solo si el proyecto llega a abrirse.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La herramienta reduce el tiempo de puesta en marcha.",
+      "Probar con otra persona convierte el nivel en material de discusión."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-terminologia",
@@ -9867,7 +10089,18 @@
     "resumen": "Testimonio audiovisual de Alex González sobre The Wall.",
     "referencia": "Arquivo do Deseño Galego · ARDE",
     "fuente": "https://arde.gal/recurso-audiovisual/pioneiros-1-alex-gonzalez-the-wall-o-primeiro-videoxogo-galego",
-    "cuerpo": "Testimonio audiovisual de Alex González sobre The Wall.\n\n## Cómo llevarlo a un proyecto\n\nLee el caso para identificar cómo las condiciones materiales de desarrollo influyen en las decisiones de diseño."
+    "cuerpo": "## Qué explica la fuente\n\nEl Arquivo do Deseño Galego presenta el testimonio de Álex González en el marco del proyecto Pioneiros del Museo do Videoxogo. La fuente identifica The Wall como la primera obra comercial gallega de la que tiene constancia y sitúa su difusión entre 1986 y 1989. El testimonio aporta la perspectiva del creador y puede leerse junto con documentación de distribución y preservación.\n\n## Aplicación al diseño\n\nAl estudiar cómo se produjo una obra de esa época, registra por separado qué cuenta el autor, qué datos aporta el archivo y qué puede comprobarse en una copia jugable. Conserva el contexto de plataforma al describir cualquier decisión de diseño.",
+    "puntosClave": [
+      "El testimonio aporta contexto de producción.",
+      "La atribución histórica depende de la documentación conservada."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "The Wall",
+        "observacion": "Caso o referencia identificado en la fuente."
+      }
+    ]
   },
   {
     "id": "lenguas-minimalismo",
@@ -10136,7 +10369,13 @@
     "resumen": "Sesión divulgativa universitaria sobre el proceso de diseño.",
     "referencia": "Universidad SWPS · Strefa Wiedzy",
     "fuente": "https://strefawiedzy.swps.pl/artykuly/projektowanie-gier-o-procesie-tworzenia-czyli-od-czego-zaczac",
-    "cuerpo": "Sesión divulgativa universitaria sobre el proceso de diseño.\n\n## Cómo llevarlo a un proyecto\n\nDefine la pregunta que tiene que resolver la primera versión que alguien pueda jugar."
+    "cuerpo": "## Qué explica la fuente\n\nLa presentación de SWPS introduce el desarrollo de videojuegos como un proceso donde participan perfiles diversos. En una fase temprana conviene explicitar qué experiencia se busca y qué parte se puede convertir en una prueba pequeña. El material sirve como punto de partida para identificar preguntas de producción antes de describir cada pantalla o cada requisito técnico.\n\n## Aplicación al diseño\n\nElige una acción central y formula una hipótesis que otra persona pueda poner a prueba. Decide qué necesitan aportar diseño, programación y arte para observarla y limita la primera versión a ese recorrido. Anota qué decisión sobre el alcance se puede tomar después.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "La producción reúne responsabilidades distintas.",
+      "Un prototipo inicial debe permitir tomar una decisión concreta."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-creatividad-swps",
@@ -10147,7 +10386,13 @@
     "resumen": "Intervención de SWPS sobre creatividad y práctica de diseño.",
     "referencia": "Universidad SWPS · Strefa Wiedzy",
     "fuente": "https://strefawiedzy.swps.pl/artykuly/kreatywnosc-w-akcji-sztuka-i-nauka-projektowania-gier",
-    "cuerpo": "Intervención de SWPS sobre creatividad y práctica de diseño.\n\n## Cómo llevarlo a un proyecto\n\nUsa la sesión para distinguir generar opciones de elegir qué probar primero."
+    "cuerpo": "## Qué explica la fuente\n\nLa presentación de SWPS aborda el diseño de juegos como práctica creativa y como herramienta didáctica. Destaca que el alumnado puede participar en la creación de los recursos con los que aprende. Así, definir una regla y observar lo que produce son también actividades de aprendizaje, además de pasos para crear un juego que otras personas puedan probar.\n\n## Aplicación al diseño\n\nPide a un grupo que diseñe una regla que represente un concepto visto en clase. Haz que otro grupo juegue sin recibir una explicación previa y compara lo que deduce con el propósito original. Usa esa diferencia para revisar la regla con el alumnado.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "Diseñar una actividad exige traducir una idea a acciones.",
+      "Probar con otro grupo permite revisar las decisiones tomadas."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-ux-swps",
@@ -10158,7 +10403,13 @@
     "resumen": "Material divulgativo universitario sobre diseño de juegos y UX.",
     "referencia": "Universidad SWPS · Strefa Wiedzy",
     "fuente": "https://strefawiedzy.swps.pl/artykuly/game-design-i-user-experience-jak-tworzyc-gry-przyjazne-graczom",
-    "cuerpo": "Material divulgativo universitario sobre diseño de juegos y UX.\n\n## Cómo llevarlo a un proyecto\n\nSigue una acción desde que el jugador identifica una opción hasta que entiende el resultado."
+    "cuerpo": "## Qué explica la fuente\n\nEl material de SWPS relaciona diseño y experiencia de usuario. Quien diseña necesita entender qué espera hacer el público y graduar la dificultad de manera que el juego siga ofreciendo un reto. Una obstrucción puede venir de la regla, de su ejecución o de una interfaz que oculta lo que hace falta para comprenderla.\n\n## Aplicación al diseño\n\nObserva a una persona enfrentarse al primer reto y registra qué intentó, qué señal buscó y qué cambió tras fallar. Ajusta solo la presentación antes de reducir la exigencia de la tarea. Compara si la persona mejora al entender el problema o si aún le cuesta resolverlo.\n\n## Juegos mencionados\n\nEn el material consultado no se ha confirmado un título como caso de análisis.",
+    "puntosClave": [
+      "Comprender y ejecutar son problemas distintos.",
+      "Conviene observar la causa antes de cambiar la dificultad."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-plataformas-movil",
@@ -10191,7 +10442,18 @@
     "resumen": "Trabajo de grado sobre el desarrollo de un videojuego concreto.",
     "referencia": "Universidad de Maribor · DKUM",
     "fuente": "https://dk.um.si/IzpisGradiva.php?id=84704&lang=slv",
-    "cuerpo": "Trabajo de grado sobre el desarrollo de un videojuego concreto.\n\n## Cómo llevarlo a un proyecto\n\nUsa su memoria para seguir una decisión desde el planteamiento hasta la implementación."
+    "cuerpo": "## Qué explica la fuente\n\nLa memoria de Maribor documenta el diseño y la implementación de un juego de disparos visto desde arriba. El proyecto abarca elementos gráficos y mecánicas individuales. El caso permite seguir cómo la posición de la cámara, el movimiento y la representación de las amenazas se relacionan al construir una escena de combate legible.\n\n## Aplicación al diseño\n\nMonta una sala con un enemigo y registra dónde aparece y cuándo se reconoce su ataque. Cambia el encuadre conservando la misma regla de movimiento y compara qué información llega a tiempo para decidir cómo esquivar. Comprueba qué amenazas se leen al cambiar de dirección con el mando y cuáles requieren sonido o una animación anticipatoria.",
+    "puntosClave": [
+      "La perspectiva condiciona la información visible.",
+      "Los elementos visuales deben comprobarse con amenazas en movimiento."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Delve into the Void",
+        "observacion": "Caso o referencia identificado en la fuente."
+      }
+    ]
   },
   {
     "id": "lenguas-chronoslime",
@@ -10307,7 +10569,18 @@
     "resumen": "Battle for Success se presenta como híbrido de juego casual y de estrategia en móvil.",
     "referencia": "Universidad de Tartu · DSpace",
     "fuente": "https://dspace.ut.ee/items/19fa0bea-23cb-4fb6-8e00-034f27ad90ee",
-    "cuerpo": "Battle for Success se presenta como híbrido de juego casual y de estrategia en móvil.\n\n## Cómo llevarlo a un proyecto\n\nBusca qué decisión permite que las dos capas se alimenten entre sí."
+    "cuerpo": "## Qué explica la fuente\n\nKert Karsna documenta Battle for Success, un híbrido de estrategia y juego casual para móvil desarrollado en Unity. La memoria presenta el género, explica decisiones de implementación y patrones de programación y recoge una fase de pruebas. El autor aplicó cambios según los comentarios recibidos y distingue esos ajustes de posibles ampliaciones futuras.\n\n## Aplicación al diseño\n\nDibuja el recorrido desde una primera acción sencilla hasta una decisión estratégica que dependa de ella. En la prueba anota cuándo la persona reconoce esa relación. Separa un cambio necesario para aclarar la regla de una función nueva que aumentaría el alcance.\n\nBusca qué decisión permite que las dos capas se alimenten entre sí.",
+    "puntosClave": [
+      "El prototipo permite probar cómo se enlazan dos capas de juego.",
+      "Los comentarios se pueden traducir en ajustes acotados."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Battle for Success",
+        "observacion": "Caso o referencia identificado en la fuente."
+      }
+    ]
   },
   {
     "id": "lenguas-taherik",
@@ -10417,7 +10690,18 @@
     "resumen": "Trabajo sobre concept art e impacto visual en Bonds of Time.",
     "referencia": "Instituto Politécnico de Lisboa · repositorio académico",
     "fuente": "https://repositorio.ipl.pt/entities/publication/daa59811-a663-4e5e-bd35-b6b7175731c0",
-    "cuerpo": "Trabajo sobre concept art e impacto visual en Bonds of Time.\n\n## Cómo llevarlo a un proyecto\n\nCompara una imagen de exploración con la función que sus elementos cumplen durante el juego."
+    "cuerpo": "## Qué explica la fuente\n\nLa memoria de Patrícia Francisco examina el arte conceptual como parte de la preproducción y como guía estética y narrativa. Utiliza Bonds of Time para situar esas decisiones en un proyecto concreto. El trabajo permite seguir cómo una imagen de referencia comunica una intención que otras personas pueden trasladar a personajes, espacios u objetos.\n\n## Aplicación al diseño\n\nEscoge un concepto de entorno y anota qué decisiones de luz, forma y escala debería preservar un modelo jugable. Comprueba después qué rasgos siguen leyéndose con la cámara y las distancias reales de partida. El documento sirve para comparar un referente visual con decisiones posteriores que preservan o cambian la intención inicial.",
+    "puntosClave": [
+      "El arte conceptual comunica decisiones a otras áreas.",
+      "El efecto de una imagen debe comprobarse en el contexto jugable."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Bonds of Time",
+        "observacion": "Caso o referencia identificado en la fuente."
+      }
+    ]
   },
   {
     "id": "lenguas-universo-sonoro",
@@ -10528,7 +10812,30 @@
     "resumen": "La memoria documenta un prototipo de plataformas con un nivel lineal y tareas en el recorrido.",
     "referencia": "Theseus · repositorio universitario",
     "fuente": "https://www.theseus.fi/bitstream/10024/49426/1/Aku_Seppala.pdf",
-    "cuerpo": "La memoria documenta un prototipo de plataformas con un nivel lineal y tareas en el recorrido.\n\n## Cómo llevarlo a un proyecto\n\nRegistra en qué momento la tarea interrumpe o aclara la dirección de avance."
+    "cuerpo": "## Qué explica la fuente\n\nAku Seppälä construye una demo de plataformas con una zona amplia y un nivel lineal con objetivos. La memoria cruza decisiones de implementación con el estudio de la coherencia interna del mundo y el distanciamiento teatral. Recurre a casos como Wolfenstein 3D para discutir convenciones que pueden interrumpir la lectura del mundo.\n\n## Aplicación al diseño\n\nEscoge un objetivo y compara una indicación de interfaz con una señal integrada en el contexto. Mantén la tarea y registra en cuál se entiende antes qué hacer. Pregunta también si la señal resulta coherente con lo que la persona esperaba del escenario.\n\nRegistra en qué momento la tarea interrumpe o aclara la dirección de avance.",
+    "puntosClave": [
+      "La memoria combina prototipo e interpretación teórica.",
+      "La coherencia se comprueba en situaciones concretas de interacción."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Wolfenstein 3D",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Fallout",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Infinity Blade",
+        "observacion": "Caso o referencia identificado en la fuente."
+      },
+      {
+        "nombre": "Far Cry 2",
+        "observacion": "Caso o referencia identificado en la fuente."
+      }
+    ]
   },
   {
     "id": "lenguas-guia-vallen",
@@ -10556,7 +10863,18 @@
     "resumen": "Sami Lindqvist documenta un proceso de diseño de niveles en Source y trata teorías de guiado y mecánicas.",
     "referencia": "Theseus · repositorio universitario",
     "fuente": "https://www.theseus.fi/bitstream/10024/63371/1/Lindqvist_Sami.pdf",
-    "cuerpo": "Sami Lindqvist documenta un proceso de diseño de niveles en Source y trata teorías de guiado y mecánicas.\n\n## Cómo llevarlo a un proyecto\n\nObserva cómo se traduce una intención de recorrido en geometría que se pueda probar."
+    "cuerpo": "## Qué explica la fuente\n\nSami Lindqvist describe el proceso de diseño de un nivel con Source y Valve Hammer Editor. Examina las fases de Riviera, un proyecto para Counter-Strike: Source, desde planificación y geometría hasta materiales y luz. También sitúa las decisiones de guiado y mecánicas dentro del proceso para entender qué problemas conviene comprobar antes de terminar el escenario.\n\n## Aplicación al diseño\n\nEscoge un cruce del mapa y pruébalo primero con geometría provisional. Registra rutas, visibilidad y acceso a zonas de interés. Después añade iluminación sin cambiar el trazado y observa si cambia la interpretación de la ruta.\n\nObserva cómo se traduce una intención de recorrido en geometría que se pueda probar.",
+    "puntosClave": [
+      "Riviera sirve para seguir la producción de un nivel concreto.",
+      "El guiado se puede revisar antes y después del acabado."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Counter-Strike: Source",
+        "observacion": "Caso o referencia identificado en la fuente."
+      }
+    ]
   },
   {
     "id": "lenguas-donostitron",

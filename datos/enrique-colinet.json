@@ -1,0 +1,95 @@
+[
+  {
+    "id": "enrique-colinet-general",
+    "titulo": "Enrique Colinet",
+    "tema": "Diseño de videojuegos",
+    "formato": "Serie",
+    "idioma": "Español",
+    "resumen": "Diseño de niveles y producción en The Game Kitchen, con dos masterclasses que permiten comparar las decisiones del primer Blasphemous y su secuela.",
+    "cuerpo": "## Qué reúne la colección\n\nDiseño de niveles y producción en The Game Kitchen, con dos masterclasses que permiten comparar las decisiones del primer Blasphemous y su secuela.",
+    "puntosClave": [
+      "La charla permite situar el diseño de jefes dentro de las decisiones del proyecto."
+    ],
+    "referencia": "Enrique Colinet",
+    "fuente": "https://enriquecoli.net/"
+  },
+  {
+    "id": "enrique-colinet-pilares",
+    "titulo": "Los pilares del diseño de Blasphemous",
+    "tema": "Diseño de niveles",
+    "formato": "Vídeo",
+    "idioma": "Español",
+    "resumen": "Colinet explica cómo el equipo dio forma al diseño de Blasphemous tras su incorporación a The Game Kitchen.",
+    "cuerpo": "## Qué explica la fuente\n\nLa masterclass recorre la organización del trabajo de diseño y dedica un tramo específico a los jefes, que comienza en el minuto 59:52. El propio Colinet aporta contexto adicional en su blog.\n\n## Aplicación al diseño\n\nEscoge un jefe y dibuja qué información ofrece la animación antes del ataque. Compara lo que se puede anticipar al verlo por primera vez con lo que se aprende tras un intento.",
+    "puntosClave": [
+      "La charla permite situar el diseño de jefes dentro de las decisiones del proyecto."
+    ],
+    "juegos": [
+      {
+        "nombre": "Blasphemous",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://www.youtube.com/watch?v=pIphBavE474",
+    "video": "https://www.youtube.com/watch?v=pIphBavE474",
+    "referencia": "Enrique Colinet",
+    "revisado": true,
+    "materiales": [
+      {
+        "nombre": "Recurso complementario",
+        "url": "https://enriquecoli.net/2024/08/15/los-pilares-del-diseno-de-blasphemous/"
+      }
+    ]
+  },
+  {
+    "id": "enrique-colinet-secuela",
+    "titulo": "Postmortem de diseño de Blasphemous 2",
+    "tema": "Producción",
+    "formato": "Vídeo",
+    "idioma": "Español",
+    "resumen": "Enrique Colinet presenta en U-tad el trabajo de diseño de Blasphemous 2.",
+    "cuerpo": "## Qué explica la fuente\n\nLa charla ofrece el punto de vista del diseñador sobre cómo se abordó una segunda entrega. Vista junto a la masterclass del primer juego, permite comparar qué preguntas había que resolver de nuevo y qué criterios venían del trabajo anterior.",
+    "puntosClave": [
+      "Es un relato de producción centrado en decisiones de una secuela."
+    ],
+    "juegos": [
+      {
+        "nombre": "Blasphemous 2",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Blasphemous",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://www.youtube.com/watch?v=rkJoAWcMRW8",
+    "video": "https://www.youtube.com/watch?v=rkJoAWcMRW8",
+    "referencia": "Enrique Colinet",
+    "revisado": true
+  },
+  {
+    "id": "enrique-colinet-entrevista",
+    "titulo": "La trayectoria de Enrique Colinet como diseñador de niveles",
+    "tema": "Oficio",
+    "formato": "Vídeo",
+    "idioma": "Español",
+    "resumen": "La entrevista recorre la trayectoria de Colinet y su experiencia como diseñador de niveles en Blasphemous.",
+    "cuerpo": "## Qué explica la fuente\n\nEl formato aporta contexto profesional al trabajo descrito en las masterclasses. Colinet habla de su paso por la industria y de lo que observó al trabajar como diseñador, en una conversación centrada en su recorrido personal.",
+    "puntosClave": [
+      "La entrevista recoge el punto de vista de Colinet sobre su trayectoria profesional."
+    ],
+    "juegos": [
+      {
+        "nombre": "Blasphemous",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://www.youtube.com/watch?v=v7kcu_AOhc4",
+    "video": "https://www.youtube.com/watch?v=v7kcu_AOhc4",
+    "referencia": "Enrique Colinet",
+    "revisado": true
+  }
+]

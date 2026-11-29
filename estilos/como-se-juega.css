@@ -1104,7 +1104,18 @@ body { padding-bottom: 60px; }
 @media (max-width: 540px) { .rutas-inicio { grid-template-columns: minmax(0, 1fr); } }
 
 .leyenda-conceptos { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 0 0 1rem; }
-.leyenda-conceptos li { padding: .2rem .65rem; border: 1px solid var(--tema-linea); border-inline-start: 4px solid var(--tema-acento); background: var(--tema-fondo); }
+.leyenda-conceptos button {
+  padding: .35rem .7rem;
+  border: 1px solid var(--tema-linea);
+  border-inline-start: 4px solid var(--tema-acento);
+  background: var(--tema-fondo);
+  color: var(--tinta);
+  font: inherit;
+  cursor: pointer;
+}
+.leyenda-conceptos button:is(:hover, [aria-pressed="true"]) { border-color: var(--tema-acento); }
+.leyenda-conceptos button[aria-pressed="true"] { box-shadow: inset 0 -2px var(--tema-acento); font-weight: 700; }
+.leyenda-conceptos button:focus-visible { outline: 2px solid var(--tema-acento); outline-offset: 2px; }
 .grupo-conceptos { padding-block: .9rem; border-block-start: 2px solid var(--tema-linea); }
 .grupo-conceptos > h3 { color: var(--tema-acento); font-size: clamp(1.25rem, 3vw, 1.8rem); }
 .grupo-conceptos > h4 { margin: 1rem 0 .45rem; }

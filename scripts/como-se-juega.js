@@ -3382,10 +3382,18 @@ async function loadCatalog() {
     sections.hidden = false;
     sections.classList.add('estanteria');
     sections.setAttribute('aria-label', 'Colecciones de la Biblioteca');
-    const sakuraiLink = link('', sakuraiUrl + '#catalogo');
-    sakuraiLink.classList.add('lomo-coleccion');
-    sakuraiLink.append(element('strong', 'Masahiro Sakurai'), element('span', 'Colección de vídeos'));
-    sections.append(sakuraiLink);
+    const creators = [['Masahiro Sakurai', sakuraiUrl + '#catalogo']];
+    const creatorShelf = element('details', '', 'coleccion-creativos');
+    const creatorTitle = element('summary', '', 'lomo-coleccion');
+    creatorTitle.append(element('strong', 'Creativos de la industria'), element('span', 'Ver colecciones'));
+    const creatorList = element('ul', '');
+    for (const [name, href] of creators) {
+      const item = element('li', '');
+      item.append(link(name, href));
+      creatorList.append(item);
+    }
+    creatorShelf.append(creatorTitle, creatorList);
+    sections.append(creatorShelf);
     const collections = [
       ['Estudios', ['Estudio']],
       ['Charlas', ['Charla', 'Conferencia']],

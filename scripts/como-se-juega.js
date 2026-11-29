@@ -3579,21 +3579,34 @@ async function loadCatalog() {
 
   const conceptLabels = {sistemas: 'Diseño de sistemas', niveles: 'Diseño de niveles',
     narrativa: 'Diseño narrativo', interfaz: 'Interfaz y UX', aprendizaje: 'Tutoriales y aprendizaje', biblioteca: 'Otros conceptos'};
+  let activeConceptArea = '';
   if (sectionKey === 'conceptos') {
     const legend = element('ul', '', 'leyenda-conceptos');
-    legend.setAttribute('aria-label', 'Colores por área');
+    legend.setAttribute('aria-label', 'Filtrar conceptos por área');
     for (const [area, label] of Object.entries(conceptLabels)) {
       if (!relevant.some(entry => resourceArea(entry) === area)) continue;
-      const item = element('li', label);
+      const item = element('li', '');
       item.dataset.areaDiseno = area;
+      const button = element('button', label);
+      button.type = 'button';
+      button.setAttribute('aria-pressed', 'false');
+      button.addEventListener('click', () => {
+        activeConceptArea = activeConceptArea === area ? '' : area;
+        for (const control of legend.querySelectorAll('button')) {
+          control.setAttribute('aria-pressed', String(control === button && activeConceptArea === area));
+        }
+        render();
+      });
+      item.append(button);
       legend.append(item);
     }
-    results.before(element('p', 'Los colores identifican el área de diseño. Dentro de cada área, las fichas se agrupan por tipo.'), legend);
+    results.before(element('p', 'Los colores identifican el área de diseño. Pulsa un área para filtrar las fichas.'), legend);
   }
 
   function render() {
     const query = normalize(search.value.trim());
     const matches = relevant.filter(entry =>
+      (!activeConceptArea || resourceArea(entry) === activeConceptArea) &&
       (!topic.value || entry.tema === topic.value) &&
       (!libraryHub || ((!activeCollection || activeCollection.includes(entry.formato)) &&
         (!languageFilter.value || sourceLanguage(entry) === languageFilter.value))) &&

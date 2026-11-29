@@ -1,0 +1,98 @@
+[
+  {
+    "id": "lucas-pope-general",
+    "titulo": "Lucas Pope",
+    "tema": "Diseño de videojuegos",
+    "formato": "Serie",
+    "idioma": "Inglés",
+    "resumen": "Diseño de deducción, dirección visual y diarios de desarrollo de Return of the Obra Dinn y Papers, Please.",
+    "cuerpo": "## Qué reúne la colección\n\nDiseño de deducción, dirección visual y diarios de desarrollo de Return of the Obra Dinn y Papers, Please.",
+    "puntosClave": [
+      "La dirección de arte y la lectura de pistas se pueden evaluar en la misma escena."
+    ],
+    "referencia": "Lucas Pope",
+    "fuente": "https://dukope.com/devlogs/"
+  },
+  {
+    "id": "lucas-pope-obra-dinn",
+    "titulo": "Cómo se hizo Return of the Obra Dinn",
+    "tema": "Dirección visual",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Pope responde preguntas sobre la producción de Return of the Obra Dinn en una sesión de GDC.",
+    "cuerpo": "## Qué explica la fuente\n\nLa conversación recorre la dirección visual de un bit y los problemas técnicos y de diseño que se fueron resolviendo durante el proyecto. El caso pone en relación una restricción de imagen muy visible con la necesidad de examinar escenas y reconocer detalles durante una investigación.\n\n## Aplicación al diseño\n\nRenderiza una escena con dos valores y pide a alguien que identifique una pista pequeña sin conocer su posición. Cambia la silueta o el patrón y comprueba si encuentra la pista sin abandonar la restricción visual.",
+    "puntosClave": [
+      "La dirección de arte y la lectura de pistas se pueden evaluar en la misma escena."
+    ],
+    "juegos": [
+      {
+        "nombre": "Return of the Obra Dinn",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://www.youtube.com/watch?v=eTUMnE6gzoE",
+    "video": "https://www.youtube.com/watch?v=eTUMnE6gzoE",
+    "referencia": "Lucas Pope",
+    "revisado": true,
+    "materiales": [
+      {
+        "nombre": "Recurso complementario",
+        "url": "https://www.gamedeveloper.com/design/watch-lucas-pope-discuss-the-making-of-i-return-of-the-obra-dinn-i-"
+      }
+    ]
+  },
+  {
+    "id": "lucas-pope-cuaderno",
+    "titulo": "Los diarios de desarrollo de Lucas Pope",
+    "tema": "Producción",
+    "formato": "Documentación",
+    "idioma": "Inglés",
+    "resumen": "Pope reúne los registros publicados durante el desarrollo de Papers, Please y Return of the Obra Dinn.",
+    "cuerpo": "## Qué explica la fuente\n\nEl índice agrupa entradas cronológicas y vídeos de trabajo. En Obra Dinn se pueden localizar registros del modelado, esquemas y bocetos del manifiesto. Estas piezas permiten reconstruir cambios siguiendo el material original de producción.\n\n## Aplicación al diseño\n\nSigue dos entradas sobre un mismo elemento. Registra qué problema tenía la primera versión y qué diferencia observable introduce la segunda.",
+    "puntosClave": [
+      "El índice enlaza materiales de trabajo y registros fechados de ambos juegos."
+    ],
+    "juegos": [
+      {
+        "nombre": "Papers, Please",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Return of the Obra Dinn",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://dukope.com/devlogs/",
+    "referencia": "Lucas Pope",
+    "revisado": true
+  },
+  {
+    "id": "lucas-pope-mars",
+    "titulo": "Lucas Pope sobre Mars After Midnight y Return of the Obra Dinn",
+    "tema": "Diseño de videojuegos",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Cressup entrevista a Pope sobre Mars After Midnight y vuelve sobre Return of the Obra Dinn.",
+    "cuerpo": "## Qué explica la fuente\n\nLa conversación permite comparar dos etapas de su trabajo desde el punto de vista del autor. Su interés para la colección está en el contexto de proyectos y en las decisiones que Pope comenta directamente.",
+    "puntosClave": [
+      "La entrevista reúne el proyecto de Playdate y preguntas sobre el regreso a Obra Dinn."
+    ],
+    "juegos": [
+      {
+        "nombre": "Mars After Midnight",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "Return of the Obra Dinn",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://www.youtube.com/watch?v=a8IMDfnLULI",
+    "video": "https://www.youtube.com/watch?v=a8IMDfnLULI",
+    "referencia": "Lucas Pope",
+    "revisado": true
+  }
+]

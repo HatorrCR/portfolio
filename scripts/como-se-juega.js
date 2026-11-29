@@ -138,7 +138,18 @@ function tagLinks(tags) {
   return list;
 }
 
+const conceptAreas = {
+  'Mecánicas': 'sistemas', 'Dinámicas': 'sistemas', 'Sistemas y economías': 'sistemas',
+  'Espacios y recorridos': 'niveles', 'Encuentros y puzles': 'niveles',
+  'Diseño narrativo': 'narrativa',
+  'Interfaz e interacción': 'interfaz', 'Respuesta y legibilidad': 'interfaz',
+  'Experiencia de usuario y accesibilidad': 'interfaz', 'Tutoriales y aprendizaje': 'aprendizaje'
+};
+
 function resourceArea(entry) {
+  if (entry.seccionAcademica === 'conceptos' && Object.hasOwn(conceptAreas, entry.tema)) {
+    return conceptAreas[entry.tema];
+  }
   const topic = designTopic(entry);
   const extra = {'Historia y memoria': 'narrativa', 'Accesibilidad': 'interfaz',
     'Música y sonido': 'sonido', 'Comunidades competitivas': 'industria',
@@ -183,7 +194,8 @@ function editorialCard(entry, href) {
   card.className = 'tarjeta-editorial tarjeta-editorial--' + kind;
   colorCard(card, entry);
   if (entry.diagnostico === true) card.classList.add('tarjeta-editorial--diagnostico');
-  card.append(element('span', entry.diagnostico ? (disciplines[card.dataset.areaDiseno]?.[0] ?? entry.tema) : editorialLabel(entry), 'etiqueta-editorial'),
+  card.append(element('span', entry.seccionAcademica === 'conceptos' ? entry.tema :
+    entry.diagnostico ? (disciplines[card.dataset.areaDiseno]?.[0] ?? entry.tema) : editorialLabel(entry), 'etiqueta-editorial'),
     element('h3', entry.titulo), element('p', entry.resumen));
   return card;
 }
@@ -3565,6 +3577,20 @@ async function loadCatalog() {
   }
   if (sectionHub || papersHub || mechanicsView) return;
 
+  const conceptLabels = {sistemas: 'Diseño de sistemas', niveles: 'Diseño de niveles',
+    narrativa: 'Diseño narrativo', interfaz: 'Interfaz y UX', aprendizaje: 'Tutoriales y aprendizaje', biblioteca: 'Otros conceptos'};
+  if (sectionKey === 'conceptos') {
+    const legend = element('ul', '', 'leyenda-conceptos');
+    legend.setAttribute('aria-label', 'Colores por área');
+    for (const [area, label] of Object.entries(conceptLabels)) {
+      if (!relevant.some(entry => resourceArea(entry) === area)) continue;
+      const item = element('li', label);
+      item.dataset.areaDiseno = area;
+      legend.append(item);
+    }
+    results.before(element('p', 'Los colores identifican el área de diseño. Dentro de cada área, las fichas se agrupan por tipo.'), legend);
+  }
+
   function render() {
     const query = normalize(search.value.trim());
     const matches = relevant.filter(entry =>
@@ -3575,9 +3601,8 @@ async function loadCatalog() {
     );
     const paginated = libraryHub || creatorSection;
     more.hidden = !paginated || matches.length <= pageSize;
-    const visible = paginated ? matches.slice(0, pageSize) : sectionKey === 'conceptos'
-      ? [...matches].sort((a, b) => a.titulo.localeCompare(b.titulo, 'es')) : matches;
-    results.replaceChildren(...visible.map(entry => {
+    const visible = paginated ? matches.slice(0, pageSize) : matches;
+    const makeCard = entry => {
       if (isEditorial(entry)) {
         return editorialCard(entry, '?' + new URLSearchParams({
           ...(isDiagnosis ? {seccion: 'diagnostico'} : editorialSection(entry).query), lectura: entry.id
@@ -3591,7 +3616,29 @@ async function loadCatalog() {
       const video = videoFor(entry);
       if (video) card.append(link('Ver vídeo', video.url));
       return card;
-    }));
+    };
+    if (sectionKey === 'conceptos') {
+      const groups = [];
+      for (const [area, label] of Object.entries(conceptLabels)) {
+        const concepts = visible.filter(entry => resourceArea(entry) === area);
+        if (!concepts.length) continue;
+        const group = element('section', '', 'grupo-conceptos');
+        group.dataset.areaDiseno = area;
+        group.append(element('h3', label));
+        const types = [...new Set(concepts.map(entry => entry.tema))].sort((a, b) => a.localeCompare(b, 'es'));
+        for (const type of types) {
+          if (type !== label) group.append(element('h4', type));
+          const cards = element('div', '', 'archivo-guias');
+          cards.append(...concepts.filter(entry => entry.tema === type)
+            .sort((a, b) => a.titulo.localeCompare(b.titulo, 'es')).map(makeCard));
+          group.append(cards);
+        }
+        groups.push(group);
+      }
+      results.replaceChildren(...groups);
+    } else {
+      results.replaceChildren(...visible.map(makeCard));
+    }
     status.textContent = matches.length === 1 ? '1 recurso' : matches.length ? matches.length + ' recursos' :
       editorialView ? 'Todavía no hemos publicado nada aquí.' : 'No encontramos nada con esa búsqueda.';
   }

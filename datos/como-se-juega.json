@@ -9528,20 +9528,25 @@
   },
   {
     "id": "lenguas-plataformas",
-    "titulo": "Construir un plataformas 2D como proyecto",
+    "titulo": "Construir un plataformas 2D para practicar cálculo mental",
     "tema": "Mecánicas",
     "formato": "Estudio",
     "idioma": "Catalán",
-    "resumen": "Memoria de desarrollo de un plataformas 2D.",
+    "resumen": "Israel Martínez Martínez documenta el desarrollo de Ja ho tinc, un plataformas educativo para Windows.",
     "referencia": "UPCommons · Universitat Politècnica de Catalunya",
     "fuente": "https://upcommons.upc.edu/entities/publication/34a36d82-1086-4e93-ad86-b569902bc69d",
-    "cuerpo": "## Qué explica la fuente\n\nLa ficha del repositorio de la UPC registra una memoria de desarrollo de un plataformas 2D. Su interés está en seguir el proyecto como un conjunto: cómo se concreta la idea en acciones, cómo el nivel pone a prueba esas acciones y qué queda por hacer para convertir un prototipo en una entrega que se pueda jugar. La descripción disponible permite identificar el género y el tipo de trabajo. Los detalles de implementación y los referentes del autor requieren consultar la memoria.\n\n## Aplicación al diseño\n\nTraza tres saltos con objetivos distintos y anota qué cambia al ajustar uno de los parámetros del movimiento. Después comprueba si los otros dos siguen funcionando.\n\n## Juegos mencionados\n\nLos títulos que pueda citar el trabajo quedan pendientes de cotejo con el texto completo.",
+    "cuerpo": "## Qué explica la fuente\n\nIsrael Martínez Martínez desarrolló Ja ho tinc para alumnado de primaria con C++ y Allegro. El objetivo es formar el resultado indicado recogiendo números y signos en orden antes de que se agote el tiempo. La partida termina al acumular tres fallos o superar los 30 niveles. La ficha académica describe archivos de configuración para ajustar la dificultad, ampliar pantallas o cambiar gráficos. El resumen oficial confirma el juego desarrollado. La memoria completa no se pudo cotejar para identificar otros referentes.\n\n## Aplicación al diseño\n\nPrueba un mismo cálculo con dos distribuciones de plataformas. Registra si los errores se deben a la operación, a la ruta o al tiempo.",
     "puntosClave": [
-      "Usa la ficha para localizar una memoria de producción de un plataformas 2D.",
-      "En una lectura de diseño, vincula cada decisión de movimiento con una situación del nivel que la ponga a prueba."
+      "La operación aritmética se ejecuta al escoger objetos durante el recorrido.",
+      "Los archivos de configuración permiten adaptar dificultad y contenidos."
     ],
-    "juegosAnalizados": false,
-    "juegos": []
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Ja ho tinc",
+        "observacion": "Plataformas educativo desarrollado en el proyecto."
+      }
+    ]
   },
   {
     "id": "lenguas-tower-defense",
@@ -10338,20 +10343,57 @@
   },
   {
     "id": "lenguas-diseno-aula",
-    "titulo": "Introducir desarrollo de videojuegos en artes y diseño",
+    "titulo": "Cómo se organiza el videojuego como actividad cultural para jóvenes",
     "tema": "Prototipado y pruebas",
     "formato": "Estudio",
     "idioma": "Noruego",
-    "resumen": "Trabajo de máster que investiga el desarrollo de juegos en una materia de artes.",
-    "referencia": "OsloMet · repositorio ODA",
+    "resumen": "Embla Alm estudia iniciativas noruegas que acercan el videojuego a jóvenes a través de bibliotecas, centros y organizaciones.",
+    "referencia": "OsloMet · Embla Alm, 2025",
     "fuente": "https://oda.oslomet.no/oda-xmlui/bitstream/handle/11250/3201931/no.oslomet%3Ainspera%3A340886868%3A167397919.pdf?sequence=1",
-    "cuerpo": "## Qué explica la fuente\n\nEl registro de OsloMet sitúa el desarrollo de videojuegos dentro de una asignatura de artes y diseño. La pregunta que orienta la lectura es qué se puede trabajar al crear una obra interactiva en clase. Un proyecto de este tipo obliga a conectar representación visual y comportamiento del prototipo. La descripción disponible permite delimitar el tema. La metodología y los resultados del trabajo quedan pendientes de cotejo con el texto completo.\n\n## Aplicación al diseño\n\nPide un boceto de una escena y una versión jugable con una interacción. Compara qué decisiones tuvieron que cambiar cuando la escena pasó a responder a una acción.\n\n## Juegos mencionados\n\nLos títulos que pueda citar el trabajo quedan pendientes de cotejo con el texto completo.",
+    "cuerpo": "## Qué explica la fuente\n\nEn Dataspill som kunst og kultur (OsloMet, 2025), Embla Alm estudia cómo se presenta el videojuego como actividad artística y cultural para jóvenes en Noruega. A través de entrevistas semiestructuradas examina iniciativas como el torneo de construcción de Biblogames y las actividades de esports de Voldsløkka. El trabajo permite comparar cómo la institución anfitriona, las reglas de participación y la mediación cambian lo que se hace con un juego. La competición, la construcción colectiva y la retransmisión aparecen en contextos distintos.\n\n## Aplicación al diseño\n\nCompara dos actividades para jóvenes y anota qué papel cumple el juego, quién organiza las sesiones y qué margen tienen los participantes para decidir qué crear.",
     "puntosClave": [
-      "El objeto del trabajo es el desarrollo de juegos en una materia de artes.",
-      "El planteamiento permite revisar cómo se documenta el proceso de creación dentro de la asignatura."
+      "La unidad de análisis son las actividades y organizaciones que acercan el videojuego a jóvenes.",
+      "Un mismo medio permite organizar actividades con objetivos de creación, competición y encuentro social."
     ],
-    "juegosAnalizados": false,
-    "juegos": []
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Minecraft",
+        "observacion": "Base de la competición de construcción de Biblogames."
+      },
+      {
+        "nombre": "Fortnite",
+        "observacion": "Se practica en las actividades de esports de Voldsløkka."
+      },
+      {
+        "nombre": "Valorant",
+        "observacion": "Se practica en las actividades de esports de Voldsløkka."
+      },
+      {
+        "nombre": "League of Legends",
+        "observacion": "Se practica en las actividades de esports de Voldsløkka."
+      },
+      {
+        "nombre": "Roblox",
+        "observacion": "Ejemplo de plataforma donde se juega y se crean juegos."
+      },
+      {
+        "nombre": "Call of Duty",
+        "observacion": "Se menciona al comparar actividades con jóvenes de distintas edades."
+      },
+      {
+        "nombre": "Flåklypa Grand Prix",
+        "observacion": "Ejemplo de un juego noruego dirigido al público local que llegó a traducirse."
+      },
+      {
+        "nombre": "My Child Lebensborn",
+        "observacion": "Caso noruego que también se llevó a centros escolares."
+      },
+      {
+        "nombre": "Dustborn",
+        "observacion": "Ejemplo en la discusión sobre el apoyo público a la producción."
+      }
+    ]
   },
   {
     "id": "lenguas-sploder",
@@ -11160,20 +11202,69 @@
   },
   {
     "id": "lenguas-espacio-croata",
-    "titulo": "Analizar cómo se presenta el espacio en un videojuego",
+    "titulo": "Cómo BioShock representa el espacio de Rapture",
     "tema": "Espacios y recorridos",
     "formato": "Estudio",
     "idioma": "Croata",
-    "resumen": "Trabajo sobre la representación del espacio en el medio.",
-    "referencia": "Universidad de Zagreb · repositorio académico",
-    "fuente": "https://zir.nsk.hr/islandora/object/ffzg%3A1850/datastream/PDF/download",
-    "cuerpo": "## Qué explica la fuente\n\nEl registro remite a un trabajo en croata sobre la representación del espacio en videojuegos. El tema permite preguntar cómo un lugar llega a ser reconocible para quien juega y qué papel desempeña la posibilidad de recorrerlo. Para leerlo desde diseño conviene atender a dos planos: lo que la imagen muestra en cada momento y lo que el juego permite hacer en ese lugar. El texto completo queda pendiente de cotejo.\n\n## Aplicación al diseño\n\nCaptura el mismo lugar desde dos entradas. Dibuja las rutas que cada imagen parece ofrecer y comprueba cuáles existen al jugar.\n\n## Juegos mencionados\n\nLos títulos que pueda citar el trabajo quedan pendientes de cotejo con el texto completo.",
+    "resumen": "Sara Žganjar analiza cómo BioShock construye Rapture mediante arquitectura, jerarquía visual y narración ambiental.",
+    "referencia": "Universidad de Zagreb · Sara Žganjar, 2020",
+    "fuente": "https://repozitorij.ffzg.unizg.hr/theses/ffzg%3A1850/show-file/0",
+    "cuerpo": "## Qué explica la fuente\n\nEn su trabajo de máster de la Universidad de Zagreb (2020), Sara Žganjar toma BioShock como caso principal. Estudia cómo las ideas filosóficas y visuales que dan forma a Rapture se trasladan a un entorno recorrible. Analiza el papel de la arquitectura y el interiorismo, la jerarquía visual y la función de los espacios. El análisis conecta el art déco y el relato ambiental con decisiones concretas sobre qué puede ver, recorrer e interpretar el jugador. El texto también sitúa la obra en el contexto de otros proyectos de Ken Levine.\n\n## Aplicación al diseño\n\nElige una sala de Rapture y señala qué elementos orientan el recorrido, cuáles sugieren la función del lugar y cuáles cuentan algo de quienes lo habitaron.",
     "puntosClave": [
-      "El objeto registrado es la representación del espacio en el medio.",
-      "El encuadre y el recorrido son dos aspectos que se pueden examinar al estudiar una escena."
+      "La arquitectura y el interiorismo ayudan a construir la identidad y la función de los espacios.",
+      "El análisis relaciona el planteamiento ideológico de Rapture con su representación dentro del juego."
     ],
-    "juegosAnalizados": false,
-    "juegos": []
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "BioShock",
+        "observacion": "Caso principal de estudio. El trabajo usa BioShock Remastered como fuente de material visual."
+      },
+      {
+        "nombre": "Thief: The Dark Project",
+        "observacion": "Antecedente citado en el contexto de los proyectos de Ken Levine."
+      },
+      {
+        "nombre": "System Shock 2",
+        "observacion": "Antecedente de BioShock y referencia para las primeras ideas de un escenario aislado."
+      },
+      {
+        "nombre": "Duke Nukem 3D",
+        "observacion": "Figura en las referencias multimedia del trabajo."
+      },
+      {
+        "nombre": "Warcraft III: Reign of Chaos",
+        "observacion": "Figura en las referencias multimedia del trabajo."
+      },
+      {
+        "nombre": "The Witcher 3: Wild Hunt",
+        "observacion": "Figura en las referencias multimedia del trabajo."
+      },
+      {
+        "nombre": "Doom",
+        "observacion": "Figura en las referencias multimedia del trabajo."
+      },
+      {
+        "nombre": "Night in the Woods",
+        "observacion": "Figura en las referencias multimedia del trabajo."
+      },
+      {
+        "nombre": "Call of Duty",
+        "observacion": "Figura en las referencias multimedia del trabajo."
+      },
+      {
+        "nombre": "Europa Universalis",
+        "observacion": "Figura en las referencias multimedia del trabajo."
+      },
+      {
+        "nombre": "Rayman Origins",
+        "observacion": "Figura en las referencias multimedia del trabajo."
+      },
+      {
+        "nombre": "Učilica",
+        "observacion": "Figura en las referencias multimedia del trabajo."
+      }
+    ]
   },
   {
     "id": "lenguas-proceso-croata",

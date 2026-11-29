@@ -7,7 +7,7 @@
     "formato": "Serie",
     "tema": "Diseño de videojuegos",
     "resumen": "Koster aborda el aprendizaje, la creatividad y el diseño de sistemas.",
-    "cuerpo": "## Qué explica la fuente\n\nKoster aborda el aprendizaje, la creatividad y el diseño de sistemas. Sus charlas permiten pasar de una hipótesis sobre qué aprende una persona jugando a formas concretas de definir acciones, valores y límites.\n\n## Aplicación al diseño\n\nEscoge una regla de un prototipo. Anota qué patrón debería aprender una persona y qué observarías para saber si lo puede aplicar en una situación nueva.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "cuerpo": "## Qué explica la fuente\n\nKoster aborda el aprendizaje, la creatividad y el diseño de sistemas. Sus charlas permiten pasar de una hipótesis sobre qué aprende una persona jugando a formas concretas de definir acciones, valores y límites.",
     "puntosClave": [
       "El proceso de generar alternativas se puede practicar de forma deliberada.",
       "Un panel permite comprobar cómo se comportan las acciones y sus límites."
@@ -24,7 +24,7 @@
     "formato": "Vídeo",
     "tema": "Proceso creativo",
     "resumen": "En GDC Next, Koster presenta la creatividad como una capacidad que se puede entrenar y comenta investigaciones y ejercicios aplicables al diseño.",
-    "cuerpo": "## Qué explica la fuente\n\nEn GDC Next, Koster presenta la creatividad como una capacidad que se puede entrenar y comenta investigaciones y ejercicios aplicables al diseño. La charla ofrece un marco para observar cómo un equipo amplía el conjunto de soluciones antes de elegir.\n\n## Aplicación al diseño\n\nParte de una restricción concreta y genera varias soluciones conservándola. Prueba dos de ellas para separar la facilidad de imaginarlas de su comportamiento en juego.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "cuerpo": "## Qué explica la fuente\n\nEn GDC Next, Koster presenta la creatividad como una capacidad que se puede entrenar y comenta investigaciones y ejercicios aplicables al diseño. La charla ofrece un marco para observar cómo un equipo amplía el conjunto de soluciones antes de elegir.",
     "puntosClave": [
       "El proceso de generar alternativas se puede practicar de forma deliberada."
     ],
@@ -42,7 +42,7 @@
     "formato": "Vídeo",
     "tema": "Diseño de sistemas",
     "resumen": "La entrevista organiza el diseño en cinco pasos: reconocer objetos, encontrar sus valores, definir las acciones que los modifican, establecer límites y construir un panel que permita observarlos.",
-    "cuerpo": "## Qué explica la fuente\n\nLa entrevista organiza el diseño en cinco pasos: reconocer objetos, encontrar sus valores, definir las acciones que los modifican, establecer límites y construir un panel que permita observarlos. La secuencia ayuda a pasar de una descripción general a algo que se pueda ajustar.\n\n## Aplicación al diseño\n\nDibuja un sistema de inventario mínimo. Para cada acción, especifica qué valor cambia y cuál es su límite. Monta una vista de depuración que muestre esos cambios en tiempo real.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "cuerpo": "## Qué explica la fuente\n\nLa entrevista organiza el diseño en cinco pasos: reconocer objetos, encontrar sus valores, definir las acciones que los modifican, establecer límites y construir un panel que permita observarlos. La secuencia ayuda a pasar de una descripción general a algo que se pueda ajustar.\n\n## Aplicación al diseño\n\nDibuja un sistema de inventario mínimo. Para cada acción, especifica qué valor cambia y cuál es su límite. Monta una vista de depuración que muestre esos cambios en tiempo real.",
     "puntosClave": [
       "Un panel permite comprobar cómo se comportan las acciones y sus límites."
     ],
@@ -60,7 +60,7 @@
     "formato": "Vídeo",
     "tema": "Aprendizaje",
     "resumen": "Koster vuelve sobre las tesis de su libro, recoge objeciones e incorpora avances que matizan algunas ideas de la edición original.",
-    "cuerpo": "## Qué explica la fuente\n\nKoster vuelve sobre las tesis de su libro, recoge objeciones e incorpora avances que matizan algunas ideas de la edición original. La segunda parte se centra en su aplicación práctica y se apoya en su análisis de Connections.\n\n## Aplicación al diseño\n\nDiseña dos retos que compartan un patrón y cambia su presentación. Observa si quien resuelve el primero reconoce la regla en el segundo y qué pistas le permitieron transferirla.",
+    "cuerpo": "## Qué explica la fuente\n\nKoster vuelve sobre las tesis de su libro, recoge objeciones e incorpora avances que matizan algunas ideas de la edición original. La segunda parte se centra en su aplicación práctica y se apoya en su análisis de Connections.",
     "puntosClave": [
       "La charla distingue la tesis inicial, sus revisiones y su uso en diseño."
     ],

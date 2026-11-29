@@ -509,20 +509,25 @@
     "subtema": "Salto 2D",
     "idioma": "Inglés",
     "formato": "Código fuente",
-    "resumen": "Lectura guiada del controlador",
-    "cuerpo": "## Qué aporta\n\nBusca JumpGraceTime, VarJumpTime, HalfGravThreshold y el método Jump. Sigue dónde se arma y consume la tolerancia y dónde se mantiene el ascenso durante la ventana variable. El código emplea su propia convención vertical y depende de los estados del personaje.\n\n## Cómo llevarlo a la práctica\n\nAnota para cada temporizador quién lo inicia, quién lo consume y qué lo cancela. Conserva esa separación en tu controlador aunque cambien los valores.\n\n## Sigue el temporizador entero\n\nBusca dónde recibe un valor, dónde va bajando y qué acción lo consume. Si solo lees el método de salto, te pierdes qué otros estados lo preparan o lo cancelan. Al llevar la idea a Unity, anota cuándo consideras que se pierde el suelo y en qué momento lees la pulsación. Ese orden puede decidir si el último paso antes del borde cuenta.",
+    "resumen": "Una lectura del controlador de Celeste para distinguir la gracia al salir del suelo y el búfer de la pulsación de salto.",
+    "cuerpo": "## Qué explica el recurso\n\nEl código de Player.cs permite seguir el salto desde la lectura de la entrada hasta el impulso y el cambio de estado. Para auditar la tolerancia conviene seguir separadamente el temporizador de suelo y la entrada de salto almacenada.\n\n## Cómo comprobarlo\n\nPrueba presionar justo antes de aterrizar y justo después de salir de un borde. Registra cuál de las dos ayudas explica el salto, porque ambas pueden parecer iguales al mirar solo el resultado.\n\nBusca JumpGraceTime, VarJumpTime, HalfGravThreshold y el método Jump. Sigue dónde se arma y consume la tolerancia y dónde se mantiene el ascenso durante la ventana variable. El código emplea su propia convención vertical y depende de los estados del personaje.",
     "referencia": "Noel Berry y equipo de Celeste. Player.cs, código publicado.",
     "fuente": "https://github.com/NoelFB/Celeste/blob/master/Source/Player/Player.cs",
     "juegos": [
       {
         "nombre": "Celeste",
-        "observacion": "Busca el salto cerca del borde y sigue en el código cuándo se activa y cuándo se consume su margen."
+        "observacion": "Caso que presenta el recurso."
       }
     ],
     "fragmento": {
       "texto": "private float jumpGraceTimer;",
       "atribucion": "NoelFB/Celeste, Source/Player/Player.cs. Este temporizador guarda el tiempo restante del margen de salto."
-    }
+    },
+    "puntosClave": [
+      "La gracia de suelo extiende una condición pasada.",
+      "El búfer conserva una entrada previa."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "salto-2d-gmtk",
@@ -532,13 +537,13 @@
     "idioma": "Inglés",
     "formato": "Demo",
     "resumen": "Prueba la misma pantalla con varios saltos y fíjate en qué cambia al jugarlos.",
-    "cuerpo": "## Qué aporta\n\nEl ensayo interactivo permite ajustar más de treinta variables, entre ellas la altura, la velocidad máxima y el margen de coyote. El mismo recorrido permite comparar cambios sin rediseñar los obstáculos entre pruebas.\n\n## Cómo llevarlo a la práctica\n\nHaz una repetición de referencia y modifica una sola variable. Describe el efecto observado con algo medible: el hueco que cruzas, las correcciones que haces o los saltos que pierdes al borde.\n\n## Haz una comparación limpia\n\nQuédate en el mismo obstáculo y alterna entre la configuración de partida y una con un único cambio. Para estudiar la altura, por ejemplo, evita tocar también la velocidad horizontal. Anota qué aterrizajes se vuelven posibles y cuáles simplemente se vuelven más cómodos. En una prueba posterior puedes cambiar el nivel, cuando ya sepas qué parte aportó el ajuste.",
+    "cuerpo": "## Qué explica el recurso\n\nEl recurso de Game Maker’s Toolkit permite variar parámetros del control y seguir probando en un entorno común. La comparación sirve para ver cómo los cambios en el movimiento alteran qué errores se pueden corregir una vez iniciado un salto.\n\n## Cómo comprobarlo\n\nGuarda un ajuste base y cambia una variable antes de atravesar el mismo hueco. Registra altura y aterrizaje por separado. Si el salto parece mejor, anota en qué acción se aprecia, como frenar en el aire o alcanzar el borde.\n\nEl ensayo interactivo permite ajustar más de treinta variables, entre ellas la altura, la velocidad máxima y el margen de coyote. El mismo recorrido permite comparar cambios sin rediseñar los obstáculos entre pruebas.",
     "referencia": "Mark Brown. Platformer Toolkit.",
     "fuente": "https://gmtk.itch.io/platformer-toolkit",
     "juegos": [
       {
         "nombre": "Platformer Toolkit",
-        "observacion": "Juega el recorrido original y repítelo cambiando solo la altura del salto."
+        "observacion": "Caso que presenta el recurso."
       }
     ],
     "figuras": [
@@ -548,7 +553,12 @@
         "pie": "Captura del material original en itch.io. Fuente: Game Maker’s Toolkit."
       }
     ],
-    "video": "https://www.youtube.com/watch?v=zWi0jgghGcI"
+    "video": "https://www.youtube.com/watch?v=zWi0jgghGcI",
+    "puntosClave": [
+      "Reutilizar el mismo tramo facilita comparar ajustes.",
+      "La sensación se puede relacionar con una acción observable."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "salto-2d-unity-velocidad",
@@ -1101,13 +1111,18 @@
     "referencia": "Age of Empires. Expanding Your Empire, guía oficial de Age of Empires II: Definitive Edition.",
     "fuente": "https://www.ageofempires.com/learn-to-play/expanding-your-empire-aoe2/",
     "resumen": "La guía relaciona el entrenamiento de aldeanos en el centro urbano con la recolección de recursos.",
-    "cuerpo": "La guía relaciona el entrenamiento de aldeanos en el centro urbano con la recolección de recursos. Es un ejemplo de inversión en capacidad productiva, limitada por comida, tiempo, población e infraestructura.\n\n## Qué se paga al crecer\n\nEntrenar un aldeano cuesta comida y ocupa tiempo que podrías dedicar a otra cosa. A cambio, aumenta tu capacidad de recoger recursos cuando empieza a trabajar. Compara dos aperturas con la misma cantidad inicial y anota cuándo recuperas el gasto. La diferencia entre poder pagar un trabajador y que convenga pagarlo aparece al mirar qué otra compra se retrasa.",
+    "cuerpo": "## Qué explica el recurso\n\nLa guía oficial presenta el centro urbano como punto de entrenamiento de aldeanos y relaciona esas unidades con la recolección. Una mejora de la economía puede exigir invertir recursos ahora para ampliar lo que se obtendrá más adelante. La exploración influye en qué depósitos se encuentran.\n\n## Cómo comprobarlo\n\nJuega dos aperturas. En una, entrena un aldeano temprano y en otra dirige esos recursos a una necesidad inmediata. Registra cuándo se recupera la inversión y si encontrar un nuevo depósito cambia el valor de cada plan.\n\nLa guía relaciona el entrenamiento de aldeanos en el centro urbano con la recolección de recursos. Es un ejemplo de inversión en capacidad productiva, limitada por comida, tiempo, población e infraestructura.",
     "juegos": [
       {
         "nombre": "Age of Empires II",
-        "observacion": "Mira qué dejas de comprar cuando inviertes comida en otro aldeano y cuándo empieza a compensar."
+        "observacion": "Caso que presenta el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Los aldeanos cuestan recursos antes de producirlos.",
+      "La exploración descubre opciones que alteran la asignación."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "estus-hogueras",
@@ -2219,15 +2234,15 @@
     "formato": "Código fuente",
     "idioma": "Inglés",
     "resumen": "Un proyecto inicial en Godot con escenas y código para probar el movimiento de un plataformas 3D.",
-    "cuerpo": "## En qué fijarte\n\nEmpieza por ejecutar la escena de muestra y anotar qué puedes hacer desde el primer momento. Luego localiza qué controla el personaje y qué define cada nivel. Esa separación te deja ensayar cambios de movimiento conservando la geometría de la prueba.\n\n## Para probarlo\n\nDuplica un tramo y cambia solo la distancia entre dos plataformas. Anota si cambia la dificultad porque el salto llega justo o porque la cámara oculta la caída. Son dos ajustes distintos aunque terminen en el mismo foso.",
+    "cuerpo": "## Qué explica el recurso\n\nLa plantilla de Kenney reúne un controlador de plataformas 3D y controles para rotar y acercar la cámara. Los dos sistemas se pueden observar por separado al acercarse a una plataforma desde direcciones diferentes.\n\n## Cómo comprobarlo\n\nRepite el mismo salto antes y después de rotar la cámara. Anota si cambia la trayectoria del personaje o solo la perspectiva desde la que se estima la distancia. Usa una marca en el suelo para explicar qué parte de la diferencia depende de cada sistema.\n\nEmpieza por ejecutar la escena de muestra y anotar qué puedes hacer desde el primer momento. Luego localiza qué controla el personaje y qué define cada nivel. Esa separación te deja ensayar cambios de movimiento conservando la geometría de la prueba.\n\n## Juegos mencionados\n\nEste recurso presenta una muestra técnica o una guía general sin identificar un videojuego como ejemplo.",
     "referencia": "Kenney. Starter Kit 3D Platformer. Repositorio oficial.",
     "fuente": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer",
-    "juegos": [
-      {
-        "nombre": "Starter Kit 3D Platformer",
-        "observacion": "Recorre la escena de muestra y modifica una característica del movimiento para comparar."
-      }
-    ]
+    "juegos": [],
+    "puntosClave": [
+      "La plantilla incluye controles de cámara.",
+      "El ángulo cambia cómo se estima el aterrizaje."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "unity-chop-chop",
@@ -2253,15 +2268,20 @@
     "formato": "Demo",
     "idioma": "Inglés",
     "resumen": "Una explicación interactiva que separa la generación de la ruta principal y el rellenado de las salas.",
-    "cuerpo": "## En qué fijarte\n\nPulsa para avanzar por los pasos y fíjate en qué se decide primero. Fijar una ruta entre entrada y salida permite dejar otras zonas abiertas a variación. Si mezclas ambas decisiones desde el principio, te cuesta más averiguar de dónde salió un recorrido imposible.\n\n## Para probarlo\n\nEn un prototipo, conserva visible el camino principal mientras cambias el contenido de cada sala. Comprueba luego si las rutas alternativas ofrecen una decisión o son habitaciones que el jugador nunca necesita visitar.",
+    "cuerpo": "## Qué explica el recurso\n\nLa explicación interactiva de Darius Kazemi distingue primero la ruta principal y después la elección de plantillas y detalles de las habitaciones. La lectura por etapas permite ver qué decisiones determinan conexiones y cuáles introducen variaciones locales.\n\n## Cómo comprobarlo\n\nGenera dos mapas y traza la conexión de entrada a salida antes de mirar sus objetos. Compara cómo cambia una habitación al rellenar sus celdas y comprueba si la ruta central permanece disponible en ambos casos.\n\nPulsa para avanzar por los pasos y fíjate en qué se decide primero. Fijar una ruta entre entrada y salida permite dejar otras zonas abiertas a variación. Si mezclas ambas decisiones desde el principio, te cuesta más averiguar de dónde salió un recorrido imposible.",
     "referencia": "Darius Kazemi. Spelunky Generator Lessons.",
     "fuente": "https://tinysubversions.com/spelunkyGen/",
     "juegos": [
       {
         "nombre": "Spelunky",
-        "observacion": "Sigue desde la entrada hasta la salida y apunta en qué cruces decides desviarte del recorrido directo."
+        "observacion": "Caso que presenta el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La conectividad se establece antes de decorar.",
+      "Las plantillas producen variaciones dentro de la estructura."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "demo-nicky-ciclos",
@@ -2287,15 +2307,15 @@
     "formato": "Guía",
     "idioma": "Inglés",
     "resumen": "Una selección de ajustes y decisiones de diseño que sirve para empezar a revisar barreras de acceso.",
-    "cuerpo": "## En qué fijarte\n\nEscoge un recorrido de principio a fin: abrir el juego, cambiar un ajuste, leer un aviso y completar una acción. Comprueba qué depende de distinguir un color, oír una señal o usar una combinación de botones. Cada barrera te da un caso que se puede probar por separado.\n\n## Para probarlo\n\nHaz la revisión también durante la partida. Un texto que se lee bien en la pantalla de opciones puede taparse con los efectos de combate. Apunta en qué escena y con qué combinación de ajustes aparece el problema.",
+    "cuerpo": "## Qué explica el recurso\n\nLa lista básica agrupa recomendaciones de entrada, presentación, audio y acceso a información. Entre ellas figuran reasignación, contraste, tamaño de letra, subtítulos y ajustes de volumen. Sirve para convertir barreras de una primera sesión en tareas de revisión que se puedan reproducir.\n\n## Cómo comprobarlo\n\nRecorre desde el menú inicial al primer reto con un perfil concreto de control y lectura. Anota el primer bloqueo y revisa si el ajuste que lo resuelve se puede activar antes del problema. Vuelve a ejecutar el mismo recorrido después de corregirlo.\n\nEscoge un recorrido de principio a fin: abrir el juego, cambiar un ajuste, leer un aviso y completar una acción. Comprueba qué depende de distinguir un color, oír una señal o usar una combinación de botones. Cada barrera te da un caso que se puede probar por separado.\n\n## Juegos mencionados\n\nEste recurso presenta una muestra técnica o una guía general sin identificar un videojuego como ejemplo.",
     "referencia": "Game Accessibility Guidelines. Basic guidelines.",
     "fuente": "https://gameaccessibilityguidelines.com/basic/",
-    "juegos": [
-      {
-        "nombre": "Grounded",
-        "observacion": "Compara los ajustes del menú con lo que puedes leer y distinguir dentro de una escena."
-      }
-    ]
+    "juegos": [],
+    "puntosClave": [
+      "La accesibilidad comienza antes de la primera partida.",
+      "Una lista orienta el trabajo y se verifica con tareas completas."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "guia-playtest-niveles",
@@ -2304,15 +2324,15 @@
     "formato": "Guía",
     "idioma": "Inglés",
     "resumen": "La guía propone probar el nivel en distintas fases y observar qué hace la gente antes de decidir cómo arreglarlo.",
-    "cuerpo": "## En qué fijarte\n\nLleva el nivel a la prueba con una pregunta concreta. Si quieres saber si se encuentra la salida, registra el primer desvío y el punto en que se vuelve atrás. Evita dar pistas en ese momento. Después pregunta qué esperaba hallar por la ruta que eligió.\n\n## Para probarlo\n\nConserva esa observación al cambiar un elemento del nivel. Comparar dos versiones te ayuda a saber si moviste la señal correcta. También separa los comentarios sobre lo que gustó de la evidencia sobre dónde se perdió el recorrido.",
+    "cuerpo": "## Qué explica el recurso\n\nEl capítulo de The Level Design Book sugiere probar después de distintas fases, desde la distribución hasta la pasada de arte. También distingue entre pruebas con colegas y con personas que quizá tengan dificultades para interpretar una escena de bloqueado sin acabado.\n\n## Cómo comprobarlo\n\nDefine un fragmento, un límite de tiempo y una pregunta concreta. Observa primero qué hace la persona sin instrucciones añadidas y reserva las preguntas para después. Registra si el bloqueo se repite tras cambiar una sola condición del nivel.\n\nLleva el nivel a la prueba con una pregunta concreta. Si quieres saber si se encuentra la salida, registra el primer desvío y el punto en que se vuelve atrás. Evita dar pistas en ese momento. Después pregunta qué esperaba hallar por la ruta que eligió.\n\n## Juegos mencionados\n\nEste recurso presenta una muestra técnica o una guía general sin identificar un videojuego como ejemplo.",
     "referencia": "The Level Design Book. Playtesting.",
     "fuente": "https://book.leveldesignbook.com/process/blockout/playtesting",
-    "juegos": [
-      {
-        "nombre": "Portal",
-        "observacion": "Elige una cámara temprana y comprueba qué objeto miras primero al entrar. Úsala como referencia para diseñar tu propia prueba."
-      }
-    ]
+    "juegos": [],
+    "puntosClave": [
+      "La madurez del prototipo influye en quién puede probarlo.",
+      "Una sesión necesita una pregunta y un alcance acotado."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "video-celeste-gmtk",
@@ -2466,15 +2486,28 @@
     "formato": "Guía",
     "idioma": "Inglés",
     "resumen": "La guía propone convertir las medidas que importan al jugar en referencias que puedas comprobar durante el diseño.",
-    "cuerpo": "## En qué fijarte\n\nMonta un espacio de prueba con huecos, escalones, puertas y pasillos. Registra desde qué tamaño empieza a fallar cada acción y cómo cambia al llevar carrera o girar la cámara. Usa las medidas para hablar de la misma situación con el equipo y deja margen para los casos que piden otra escala.",
+    "cuerpo": "## Qué explica el recurso\n\nEl capítulo propone registrar medidas de movimiento, construcción y combate que permitan diseñar espacios consistentes. Su utilidad depende de qué acción condicionan, desde pasar una puerta hasta cubrir una distancia con un salto. Incluye un ejemplo de Team Fortress 2 y lecturas de Doom y Quake.\n\n## Cómo comprobarlo\n\nConstruye una escena de referencia con saltos, pasillos y líneas de visión. Mide allí lo que importa y vuelve a ejecutar la prueba al cambiar de controlador. Cuando una excepción sea deliberada, documenta qué situación del nivel la necesita.\n\nMonta un espacio de prueba con huecos, escalones, puertas y pasillos. Registra desde qué tamaño empieza a fallar cada acción y cómo cambia al llevar carrera o girar la cámara. Usa las medidas para hablar de la misma situación con el equipo y deja margen para los casos que piden otra escala.",
     "referencia": "The Level Design Book. Metrics.",
     "fuente": "https://book.leveldesignbook.com/process/blockout/metrics",
     "juegos": [
       {
-        "nombre": "Super Mario 64",
-        "observacion": "Compara dos pasarelas y observa cuánto espacio necesitas para girar sin salirte."
+        "nombre": "Doom",
+        "observacion": "Caso, referencia o lectura complementaria que enlaza el capítulo."
+      },
+      {
+        "nombre": "Quake",
+        "observacion": "Caso, referencia o lectura complementaria que enlaza el capítulo."
+      },
+      {
+        "nombre": "Team Fortress 2",
+        "observacion": "Caso, referencia o lectura complementaria que enlaza el capítulo."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La medida tiene sentido en relación con una acción.",
+      "Una escena de prueba evita depender de la memoria."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "level-design-blockout",
@@ -2483,15 +2516,20 @@
     "formato": "Guía",
     "idioma": "Inglés",
     "resumen": "La guía explica cómo montar geometría provisional para recorrer, medir y cambiar un nivel pronto.",
-    "cuerpo": "## En qué fijarte\n\nHaz jugable un trayecto corto con volúmenes simples. Al probarlo, anota dónde el tamaño de una sala te ayuda a orientarte y dónde una pared oculta la salida. Conviene tocar la geometría cuando aún es barato moverla. Un acabado agradable puede disimular problemas de recorrido que seguirán ahí después.",
+    "cuerpo": "## Qué explica el recurso\n\nEl capítulo presenta el blockout como geometría provisional que se construye para poner a prueba el nivel. Mantiene bajo el coste de mover paredes, recorridos y referencias y permite tomar decisiones antes de invertir en el acabado. También enlaza a una guía de distribución para Quake.\n\n## Cómo comprobarlo\n\nMonta una ruta funcional con formas sencillas y fija una pregunta, como si la salida se reconoce desde el cruce. Mueve una barrera y compara decisiones. Conserva una versión anterior para poder atribuir la diferencia al cambio de distribución.\n\nHaz jugable un trayecto corto con volúmenes simples. Al probarlo, anota dónde el tamaño de una sala te ayuda a orientarte y dónde una pared oculta la salida. Conviene tocar la geometría cuando aún es barato moverla. Un acabado agradable puede disimular problemas de recorrido que seguirán ahí después.",
     "referencia": "The Level Design Book. Blockout.",
     "fuente": "https://book.leveldesignbook.com/process/blockout",
     "juegos": [
       {
-        "nombre": "Portal",
-        "observacion": "Imagina una cámara sin materiales y señala qué superficies tendrían que seguir siendo distinguibles para resolverla."
+        "nombre": "Quake",
+        "observacion": "Caso, referencia o lectura complementaria que enlaza el capítulo."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Una escena provisional debe admitir cambios rápidos.",
+      "El acabado puede esperar a que el recorrido funcione."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "xag-107-entrada",
@@ -2606,15 +2644,20 @@
     "formato": "Demo",
     "idioma": "Inglés",
     "resumen": "Un ensayo interactivo sobre lo que cambia al repetir decisiones de cooperación con otras estrategias.",
-    "cuerpo": "## En qué fijarte\n\nUna decisión de un solo turno no cuenta lo mismo que esa decisión repetida frente a la misma persona. Prueba cuánto cambia una estrategia si aparece un error de comunicación. Te permite observar cómo alguien puede responder a una traición que en realidad fue un fallo, y qué ocurre después.",
+    "cuerpo": "## Qué explica el recurso\n\nNicky Case presenta un modelo interactivo de cooperación a través de decisiones repetidas. El recorrido permite comparar cómo estrategias sencillas se comportan cuando cambia con quién se encuentran, cuánto dura la interacción o con qué frecuencia ocurren errores.\n\n## Cómo comprobarlo\n\nRepite un escenario cambiando una sola variable y registra qué estrategias ganan terreno. Describe el resultado con la regla de puntuación y las condiciones de la simulación, para que otra persona pueda probar si el patrón se reproduce.\n\nUna decisión de un solo turno no cuenta lo mismo que esa decisión repetida frente a la misma persona. Prueba cuánto cambia una estrategia si aparece un error de comunicación. Te permite observar cómo alguien puede responder a una traición que en realidad fue un fallo, y qué ocurre después.",
     "referencia": "Nicky Case (2017). The Evolution of Trust.",
     "fuente": "https://ncase.me/trust/",
     "juegos": [
       {
         "nombre": "The Evolution of Trust",
-        "observacion": "Aumenta el ruido de comunicación y compara qué estrategias se recuperan de un malentendido."
+        "observacion": "Caso que presenta el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La repetición cambia el valor de cooperar.",
+      "Los errores y el número de encuentros afectan a las estrategias."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "godot-demo-plataformas-2d",
@@ -2623,15 +2666,15 @@
     "formato": "Código fuente",
     "idioma": "Inglés",
     "resumen": "Una escena de ejemplo para revisar dónde se definen el movimiento y las piezas del nivel en Godot.",
-    "cuerpo": "## En qué fijarte\n\nEjecuta el ejemplo y cambia una sola medida del recorrido. Luego cambia una sola medida del personaje. Anota qué archivos intervienen en cada cambio y qué puede ajustar otra persona desde el editor sin tocar el código de movimiento.",
+    "cuerpo": "## Qué explica el recurso\n\nLa carpeta del plataformas 2D permite estudiar el controlador junto con la escena que le da sentido. El mapa y el guion cumplen tareas distintas: uno define dónde se puede ensayar una acción y el otro cómo responde el personaje.\n\n## Cómo comprobarlo\n\nDuplica una plataforma y cambia solo su separación. Haz el mismo salto siempre desde la misma referencia y registra qué huecos son posibles con y sin carrera. Así puedes distinguir un ajuste de geometría de un cambio de control.\n\nEjecuta el ejemplo y cambia una sola medida del recorrido. Luego cambia una sola medida del personaje. Anota qué archivos intervienen en cada cambio y qué puede ajustar otra persona desde el editor sin tocar el código de movimiento.\n\n## Juegos mencionados\n\nEste recurso presenta una muestra técnica o una guía general sin identificar un videojuego como ejemplo.",
     "referencia": "Godot Engine. 2D Platformer Demo. Repositorio oficial.",
     "fuente": "https://github.com/godotengine/godot-demo-projects/tree/master/2d/platformer",
-    "juegos": [
-      {
-        "nombre": "Godot 2D Platformer Demo",
-        "observacion": "Conserva el mismo foso y compara un cambio de diseño del nivel con uno de alcance del personaje."
-      }
-    ]
+    "juegos": [],
+    "puntosClave": [
+      "Escena y controlador son piezas distintas.",
+      "El alcance debe medirse con condiciones de salida repetibles."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "video-gmtk-proteger-jugadores",
@@ -2709,15 +2752,15 @@
     "formato": "Guía",
     "idioma": "Inglés",
     "resumen": "La guía usa formas grandes y proporciones para estudiar cómo se organiza el espacio antes de trabajar el acabado.",
-    "cuerpo": "## En qué fijarte\n\nHaz un recorrido con tres volúmenes principales. Cambia la altura de uno y vuelve a mirar por dónde se entra, qué se ve desde lejos y qué zona parece accesible. Los bordes y las proporciones ya pueden contar una parte importante del nivel antes de añadir texturas.",
+    "cuerpo": "## Qué explica el recurso\n\nEl capítulo llama massing al trabajo sobre la forma y la lógica de los volúmenes principales. Cambiar la altura, profundidad o separación de las masas afecta a la lectura de un espacio antes de añadir decoración. La escala ayuda a diferenciar qué domina visualmente y qué queda subordinado.\n\n## Cómo comprobarlo\n\nConstruye dos versiones con la misma planta y mueve solo el volumen que domina la escena. Observa qué se distingue desde la entrada, cuándo desaparece el hito y qué trayectoria parece más directa. Contrasta la lectura espacial con el recorrido que esperabas que siguiera la persona.\n\nHaz un recorrido con tres volúmenes principales. Cambia la altura de uno y vuelve a mirar por dónde se entra, qué se ve desde lejos y qué zona parece accesible. Los bordes y las proporciones ya pueden contar una parte importante del nivel antes de añadir texturas.\n\n## Juegos mencionados\n\nEste recurso presenta una muestra técnica o una guía general sin identificar un videojuego como ejemplo.",
     "referencia": "The Level Design Book. Massing.",
     "fuente": "https://book.leveldesignbook.com/process/blockout/massing",
-    "juegos": [
-      {
-        "nombre": "Portal",
-        "observacion": "Desde la entrada de una sala, identifica qué volumen organiza el recorrido y qué piezas solo te ayudan a leerlo."
-      }
-    ]
+    "juegos": [],
+    "puntosClave": [
+      "La forma general comunica antes que el detalle.",
+      "La lectura cambia según el punto de observación."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "godot-agentes-navegacion",
@@ -2743,15 +2786,15 @@
     "formato": "Código fuente",
     "idioma": "Inglés",
     "resumen": "La especificación del proyecto ayuda a leer cómo se organizan una línea, una opción y un salto entre nodos.",
-    "cuerpo": "## En qué fijarte\n\nEscribe una conversación corta con dos opciones que vuelvan al mismo punto. Después añade una variable que haga que el personaje recuerde una de ellas. Sigue qué parte pertenece al guion y qué parte decide la interfaz, como el orden en que aparecen las opciones.",
+    "cuerpo": "## Qué explica el recurso\n\nLa especificación de Yarn describe cómo se representan nodos, líneas e instrucciones de control. Las opciones de conversación son una parte del flujo y necesitan instrucciones adicionales para conservar información o enviar la ejecución a otra parte.\n\n## Cómo comprobarlo\n\nPrepara dos respuestas que converjan en el mismo nodo. Deja una diferencia de estado y comprueba que aparece en una intervención posterior. Recorre ambas ramas hasta el final y verifica lo mostrado en la interfaz frente al guion.\n\nEscribe una conversación corta con dos opciones que vuelvan al mismo punto. Después añade una variable que haga que el personaje recuerde una de ellas. Sigue qué parte pertenece al guion y qué parte decide la interfaz, como el orden en que aparecen las opciones.\n\n## Juegos mencionados\n\nEste recurso presenta una muestra técnica o una guía general sin identificar un videojuego como ejemplo.",
     "referencia": "Yarn Spinner Tool. Yarn Spinner, repositorio y especificación del lenguaje.",
     "fuente": "https://github.com/YarnSpinnerTool/YarnSpinner/blob/main/Documentation/Yarn-Spec.md?plain=1",
-    "juegos": [
-      {
-        "nombre": "Night in the Woods",
-        "observacion": "Fíjate en cuándo la interfaz te pide elegir y cuándo deja que dos personajes sigan hablando sin intervención."
-      }
-    ]
+    "juegos": [],
+    "puntosClave": [
+      "Los nodos delimitan unidades del guion.",
+      "El estado puede sobrevivir a la convergencia."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "ncase-redes-demo",
@@ -2838,15 +2881,24 @@
     "formato": "Guía",
     "idioma": "Inglés",
     "resumen": "El capítulo trata el encuentro como una situación de juego que combina amenazas, espacio y decisiones.",
-    "cuerpo": "## En qué fijarte\n\nAntes de colocar a los enemigos, escribe qué decisión te gustaría provocar. Luego monta el mismo encuentro en dos espacios. Si en ambos se juega igual, quizá descubrirás que la geometría aporta menos de lo que dibujaste en el plano. Aísla un cambio de acceso, cobertura o visibilidad para comparar.",
+    "cuerpo": "## Qué explica el recurso\n\nLa guía explica que conviene pensar en lo que el jugador quiere y puede hacer dentro de una situación de combate. Entre sus ejemplos, Cyberpunk 2077 necesita oportunidades para usar el hackeo y el capítulo propone restricciones de munición como forma de fomentar el uso de la pistola gravitatoria.\n\n## Cómo comprobarlo\n\nDibuja una arena con una táctica directa y una contextual. Pide resolverla dos veces sin nombrar ninguna de las dos. Registra qué objetos reconoce como utilizables la persona, qué decide probar y qué recursos la empujan hacia una opción.\n\nAntes de colocar a los enemigos, escribe qué decisión te gustaría provocar. Luego monta el mismo encuentro en dos espacios. Si en ambos se juega igual, quizá descubrirás que la geometría aporta menos de lo que dibujaste en el plano. Aísla un cambio de acceso, cobertura o visibilidad para comparar.",
     "referencia": "The Level Design Book. Encounter.",
     "fuente": "https://book.leveldesignbook.com/process/combat/encounter",
     "juegos": [
       {
-        "nombre": "Gears 5",
-        "observacion": "Observa cómo cambia tu primera reacción al entrar en una zona con dos coberturas desde las que ves cosas distintas."
+        "nombre": "Cyberpunk 2077",
+        "observacion": "Caso, referencia o lectura complementaria que enlaza el capítulo."
+      },
+      {
+        "nombre": "Half-Life 2",
+        "observacion": "Caso, referencia o lectura complementaria que enlaza el capítulo."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Las oportunidades deben sostener los estilos que ofrece el juego.",
+      "Los recursos disponibles pueden orientar la táctica."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "xag-108-dificultad",
@@ -2943,15 +2995,15 @@
     "formato": "Código fuente",
     "idioma": "Inglés",
     "resumen": "El repositorio agrupa proyectos de muestra que puedes abrir por separado para estudiar una técnica.",
-    "cuerpo": "## En qué fijarte\n\nEscoge una demo que aísle la interacción que necesitas. Ábrela con la versión adecuada y sigue qué escena arranca primero, qué evento activa el comportamiento y qué ocurre al cambiar un parámetro. Conserva una copia de referencia para comparar contra tu cambio.",
+    "cuerpo": "## Qué explica el recurso\n\nLas ramas del repositorio corresponden a versiones del motor. Seleccionar un ejemplo pequeño y su rama permite estudiar la técnica con las escenas y recursos que la acompañan, sin convertir el conjunto en un proyecto del que se dependa.\n\n## Cómo comprobarlo\n\nAbre una escena específica, localiza su nodo principal y deshabilita una pieza. Compara qué cambia al ejecutarla y anota el resultado junto con la versión utilizada, de modo que otra persona pueda reproducir el ensayo.\n\nEscoge una demo que aísle la interacción que necesitas. Ábrela con la versión adecuada y sigue qué escena arranca primero, qué evento activa el comportamiento y qué ocurre al cambiar un parámetro. Conserva una copia de referencia para comparar contra tu cambio.\n\n## Juegos mencionados\n\nEste recurso presenta una muestra técnica o una guía general sin identificar un videojuego como ejemplo.",
     "referencia": "Godot Engine. Godot Demo Projects. Repositorio oficial.",
     "fuente": "https://github.com/godotengine/godot-demo-projects",
-    "juegos": [
-      {
-        "nombre": "Godot Demo Projects",
-        "observacion": "Abre dos proyectos de muestra y observa qué piezas tienes que reutilizar y cuáles solo sirven para montar esa prueba concreta."
-      }
-    ]
+    "juegos": [],
+    "puntosClave": [
+      "Cada muestra se puede inspeccionar de forma independiente.",
+      "La rama condiciona la compatibilidad."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "unity-2d-techdemos",
@@ -2960,15 +3012,24 @@
     "formato": "Código fuente",
     "idioma": "Inglés",
     "resumen": "El repositorio reúne ejemplos pequeños de funciones 2D que puedes inspeccionar por separado.",
-    "cuerpo": "## En qué fijarte\n\nAbre la escena que aísla lo que necesitas y comprueba qué componentes modifican el resultado. Cuando cambies algo, conserva otra copia para poder distinguir lo que ya venía hecho de lo que acabas de añadir.",
+    "cuerpo": "## Qué explica el recurso\n\nEl repositorio describe escenas 2D como Brick, donde coinciden Tilemap y física, y Destructible, que muestra cambios del mapa durante la ejecución. La comparación expone dos usos distintos de la rejilla dentro del mismo proyecto.\n\n## Cómo comprobarlo\n\nAbre las escenas por separado y localiza qué componente decide un contacto y cuál modifica las celdas. Sustituye una baldosa en la segunda y comprueba tanto el aspecto como la colisión para identificar si se actualizan a la vez.\n\nAbre la escena que aísla lo que necesitas y comprueba qué componentes modifican el resultado. Cuando cambies algo, conserva otra copia para poder distinguir lo que ya venía hecho de lo que acabas de añadir.",
     "referencia": "Unity Technologies. Tech Demos for Unity 2D Features. GitHub.",
     "fuente": "https://github.com/Unity-Technologies/2d-techdemos",
     "juegos": [
       {
-        "nombre": "Tech Demos for Unity 2D Features",
-        "observacion": "Elige una de las escenas y compara el resultado al desactivar un solo componente."
+        "nombre": "Brick",
+        "observacion": "Escena jugable de muestra del repositorio."
+      },
+      {
+        "nombre": "Breakout",
+        "observacion": "Juego de referencia para describir el estilo de Brick."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Brick enlaza rejilla y contactos físicos.",
+      "Destructible se centra en cambios durante la partida."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "level-design-enemy",
@@ -2977,15 +3038,20 @@
     "formato": "Guía",
     "idioma": "Inglés",
     "resumen": "El capítulo describe funciones que puede cumplir un enemigo dentro de un encuentro.",
-    "cuerpo": "## En qué fijarte\n\nPrueba a pensar en qué decisión provoca un enemigo. Uno puede sacarte de detrás de un muro y otro cortarte una ruta. Monta ambos por separado antes de juntarlos y fíjate en si todavía puedes distinguir de dónde viene cada amenaza.",
+    "cuerpo": "## Qué explica el recurso\n\nEl capítulo describe el diseño de enemigos como un trabajo que cruza programación, comportamiento, arte, animación, sonido y diseño de niveles. Enlaza a Doom como caso de métricas. La utilidad de un enemigo se aprecia dentro de una configuración espacial y de lo que obliga a hacer.\n\n## Cómo comprobarlo\n\nColoca al mismo enemigo en campo abierto y en un pasillo. Registra cuándo se reconoce el ataque, cuánto margen hay para reaccionar y qué sucede si se combina con otra amenaza. Conserva la vida y el daño para que el cambio importante sea la colocación.\n\nPrueba a pensar en qué decisión provoca un enemigo. Uno puede sacarte de detrás de un muro y otro cortarte una ruta. Monta ambos por separado antes de juntarlos y fíjate en si todavía puedes distinguir de dónde viene cada amenaza.",
     "referencia": "The Level Design Book. Enemy design.",
     "fuente": "https://book.leveldesignbook.com/process/combat/enemy",
     "juegos": [
       {
-        "nombre": "Gears 5",
-        "observacion": "Busca un combate donde una amenaza te haga abandonar una cobertura y apunta adónde te conviene ir."
+        "nombre": "Doom",
+        "observacion": "Caso, referencia o lectura complementaria que enlaza el capítulo."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Una amenaza depende del espacio donde actúa.",
+      "La lectura del patrón combina señales visuales y sonoras."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "gdc-heavens-vault-detective",
@@ -3011,15 +3077,20 @@
     "formato": "Demo",
     "idioma": "Inglés",
     "resumen": "Una simulación jugable que muestra cómo reglas locales sencillas pueden producir un patrón colectivo.",
-    "cuerpo": "## En qué fijarte\n\nPrimero observa un único movimiento. Después deja que se repita en toda la red y compara el resultado con la impresión que te dejó el primer paso. La pieza propone un modelo deliberadamente sencillo para discutir una dinámica, con supuestos que conviene leer como parte del ejemplo.",
+    "cuerpo": "## Qué explica el recurso\n\nVi Hart y Nicky Case permiten manipular figuras y cambiar reglas locales de vecindad. Es útil contrastar una preferencia individual moderada con la distribución global que surge al repetir movimientos. El resultado se refiere a esta simulación y sus supuestos.\n\n## Cómo comprobarlo\n\nMantén el tablero inicial y cambia un umbral por vez. Compara el patrón final y anota si has cambiado el comportamiento de cada figura o las posiciones desde las cuales puede reaccionar. Explica qué aspectos de una comunidad real quedan fuera del tablero.\n\nPrimero observa un único movimiento. Después deja que se repita en toda la red y compara el resultado con la impresión que te dejó el primer paso. La pieza propone un modelo deliberadamente sencillo para discutir una dinámica, con supuestos que conviene leer como parte del ejemplo.",
     "referencia": "Vi Hart y Nicky Case. Parable of the Polygons.",
     "fuente": "https://ncase.me/polygons/",
     "juegos": [
       {
         "nombre": "Parable of the Polygons",
-        "observacion": "Cambia el umbral de preferencia en la simulación y mira si el patrón cambia enseguida o tarda en deshacerse."
+        "observacion": "Caso que presenta el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Una regla local puede producir un patrón colectivo.",
+      "El tablero permite explorar supuestos, con un alcance limitado."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "xag-117-movimiento",
@@ -3595,13 +3666,13 @@
     "formato": "Demo",
     "idioma": "Inglés",
     "resumen": "La página del autor permite consultar y jugar la versión original de este matamarcianos.",
-    "cuerpo": "## En qué fijarte\n\nCompara lo que aprendes al repetir con lo que pierdes inmediatamente al fallar. Son dos fuentes de dificultad.",
+    "cuerpo": "## Qué explica el recurso\n\nLa página describe una campaña de naves con equipamiento previo a cada misión y armas que ganan potencia durante la acción. La variedad de peligros hace que aprender por dónde pasa cada amenaza sea tan relevante como elegir qué arma llevar.\n\n## Cómo comprobarlo\n\nHaz dos intentos de la misma fase. Mantén el equipo en uno y cambia un arma en el otro. En cada intento, marca dónde pierdes espacio para maniobrar y qué peligro podrías anticipar con lo que se ve antes del primer disparo enemigo.\n\nCompara lo que aprendes al repetir con lo que pierdes inmediatamente al fallar. Son dos fuentes de dificultad.",
     "referencia": "Locomalito. Hydorah — Locomalito.",
     "fuente": "https://locomalito.com/games/hydorah",
     "juegos": [
       {
         "nombre": "Hydorah",
-        "observacion": "Prueba dos rutas y anota qué patrón reconoces al repetirlas y qué muerte te sigue sorprendiendo."
+        "observacion": "Caso que presenta el recurso."
       }
     ],
     "figuras": [
@@ -3610,7 +3681,12 @@
         "alt": "Arte o imagen editorial de Hydorah",
         "pie": "Imagen publicada junto al recurso de Locomalito."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La elección de armas precede a la misión.",
+      "El recorrido enseña cuándo usar cada herramienta."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "abbaye-des-morts-locomalito",
@@ -3619,13 +3695,25 @@
     "formato": "Demo",
     "idioma": "Inglés",
     "resumen": "La página oficial presenta un plataformas gratuito que se organiza con pantallas compactas.",
-    "cuerpo": "## En qué fijarte\n\nUna pantalla de paso se puede hacer memorable con una forma o un obstáculo que te sirva para situarte al regresar.",
+    "cuerpo": "## Qué explica el recurso\n\nLa página de Locomalito presenta la recogida de doce cruces en una abadía y cita plataformas de ZX Spectrum como referentes. La baja resolución y los colores planos concentrados en cada pantalla hacen visible la relación entre composición, peligros y aprendizaje del recorrido.\n\n## Cómo comprobarlo\n\nEntra en una pantalla por primera vez y marca el peligro que se puede anticipar antes de saltar. Repite tras un fallo y registra qué trayectoria nueva se te ocurre. Observa si la colocación de la salida o del objeto ayuda a formular esa alternativa.\n\nUna pantalla de paso se puede hacer memorable con una forma o un obstáculo que te sirva para situarte al regresar.",
     "referencia": "Locomalito. l'Abbaye des Morts — Locomalito.",
     "fuente": "https://locomalito.com/games/abbaye-des-morts",
     "juegos": [
       {
         "nombre": "l’Abbaye des Morts",
-        "observacion": "Señala qué detalle te hace volver a una sala que parecía agotada."
+        "observacion": "Caso que presenta el recurso."
+      },
+      {
+        "nombre": "Manic Miner",
+        "observacion": "Influencia que cita Locomalito en la presentación."
+      },
+      {
+        "nombre": "Jet Set Willy",
+        "observacion": "Influencia que cita Locomalito en la presentación."
+      },
+      {
+        "nombre": "Dynamite Dan",
+        "observacion": "Influencia que cita Locomalito en la presentación."
       }
     ],
     "figuras": [
@@ -3634,7 +3722,12 @@
         "alt": "Arte o imagen editorial de l’Abbaye des Morts",
         "pie": "Imagen publicada junto al recurso de Locomalito."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La recogida de cruces estructura la exploración.",
+      "Cada pantalla permite estudiar un problema acotado."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "maldita-castilla-locomalito",
@@ -3643,13 +3736,49 @@
     "formato": "Demo",
     "idioma": "Inglés",
     "resumen": "El autor presenta la versión original de su juego de acción inspirado en los recreativos.",
-    "cuerpo": "## En qué fijarte\n\nSi un ataque obliga a retroceder, comprueba si tenías sitio para hacerlo cuando el aviso se hizo legible.",
+    "cuerpo": "## Qué explica el recurso\n\nLocomalito presenta correr, saltar y arrojar armas como las acciones con las que se recorren escenarios medievales. La descripción vincula el progreso con aprender situaciones y patrones enemigos y cita recreativas como referencias, junto con arte y mitos peninsulares.\n\n## Cómo comprobarlo\n\nRepite un tramo corto después de la primera muerte. Anota si te sirve conocer el compás del ataque, la posición inicial del enemigo o el recurso que puedes usar. Compara cómo la misma pantalla introduce el patrón y dónde exige aplicarlo bajo presión.\n\nSi un ataque obliga a retroceder, comprueba si tenías sitio para hacerlo cuando el aviso se hizo legible.",
     "referencia": "Locomalito. Maldita Castilla — Locomalito.",
     "fuente": "https://locomalito.com/games/maldita-castilla",
     "juegos": [
       {
         "nombre": "Maldita Castilla",
-        "observacion": "Repite un mismo encuentro y fíjate en qué gesto del enemigo te avisa de que debes retroceder."
+        "observacion": "Caso que presenta el recurso."
+      },
+      {
+        "nombre": "Ghost ’n Goblins",
+        "observacion": "Influencia que cita Locomalito en la presentación."
+      },
+      {
+        "nombre": "Black Tiger",
+        "observacion": "Influencia que cita Locomalito en la presentación."
+      },
+      {
+        "nombre": "Tiger Road",
+        "observacion": "Influencia que cita Locomalito en la presentación."
+      },
+      {
+        "nombre": "Shinobi",
+        "observacion": "Influencia que cita Locomalito en la presentación."
+      },
+      {
+        "nombre": "Rygar",
+        "observacion": "Influencia que cita Locomalito en la presentación."
+      },
+      {
+        "nombre": "Karnov",
+        "observacion": "Influencia que cita Locomalito en la presentación."
+      },
+      {
+        "nombre": "Rastan",
+        "observacion": "Influencia que cita Locomalito en la presentación."
+      },
+      {
+        "nombre": "Trojan",
+        "observacion": "Influencia que cita Locomalito en la presentación."
+      },
+      {
+        "nombre": "Legend of Hero Tonma",
+        "observacion": "Influencia que cita Locomalito en la presentación."
       }
     ],
     "video": "https://www.youtube.com/watch?v=6Om3le8bLuo",
@@ -3659,7 +3788,12 @@
         "alt": "Arte o imagen editorial de Maldita Castilla",
         "pie": "Imagen publicada junto al recurso de Locomalito."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Las acciones básicas sirven para aprender patrones.",
+      "Las referencias históricas y arcade cumplen papeles distintos."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "viriax-presion-ascenso",
@@ -3668,15 +3802,32 @@
     "formato": "Demo",
     "idioma": "Inglés",
     "resumen": "El autor presenta un juego de acción centrado en ascender y sobrevivir dentro de un organismo.",
-    "cuerpo": "## En qué fijarte\n\nUna recompensa que obliga a detenerte cambia de valor cuando aumenta la presión por avanzar.",
+    "cuerpo": "## Qué explica el recurso\n\nLocomalito describe un ascenso donde moverse consume energía y recoger glóbulos permite continuar. También identifica el proyecto como una prueba de generación procedimental. El escenario combina riesgo presente y recursos necesarios para sostener el recorrido.\n\n## Cómo comprobarlo\n\nCompara subir directamente con desviarte hacia una reserva. Anota cuánta energía consume el rodeo y cuánta recuperas. Repite con otra disposición y apunta qué señales permiten decidir antes de haber invertido la energía.\n\nPara comparar recorridos, registra la energía al principio y al final de cada tramo. Si dos intentos terminan en el mismo punto con reservas distintas, comprueba qué decisiones de movimiento explican la diferencia.",
     "referencia": "Locomalito. Viriax — Locomalito.",
     "fuente": "https://locomalito.com/games/viriax",
     "juegos": [
       {
         "nombre": "Viriax",
-        "observacion": "Observa cuándo te conviene detenerte a recoger algo y cuándo hacerlo te pone en aprietos."
+        "observacion": "Caso que presenta el recurso."
+      },
+      {
+        "nombre": "Ice Climber",
+        "observacion": "Influencia que cita Locomalito en la presentación."
+      },
+      {
+        "nombre": "Bomb Jack",
+        "observacion": "Influencia que cita Locomalito en la presentación."
+      },
+      {
+        "nombre": "Kid Icarus",
+        "observacion": "Influencia que cita Locomalito en la presentación."
       }
-    ]
+    ],
+    "puntosClave": [
+      "El movimiento tiene un coste continuo.",
+      "La disposición de recursos modifica el valor de desviarse."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "verminest-formaciones",
@@ -3685,15 +3836,20 @@
     "formato": "Demo",
     "idioma": "Inglés",
     "resumen": "La página reúne la versión descargable y el contexto de este homenaje al arcade de naves.",
-    "cuerpo": "## En qué fijarte\n\nLos enemigos de una formación pueden compartir movimiento y dejar huecos distintos para cruzarla.",
+    "cuerpo": "## Qué explica el recurso\n\nEl autor describe formaciones de insectos y bonificaciones vinculadas a derribar enemigos de cerca y escoger cuándo atacar a los líderes. Así, la formación es una amenaza y también un conjunto de oportunidades de puntuación.\n\n## Cómo comprobarlo\n\nEn la misma oleada, compara una pasada centrada en sobrevivir con otra que persiga la bonificación. Marca cuándo dejas tu posición segura y qué indicios te permiten reconocer al líder antes de que se cierre la oportunidad de disparar.\n\nUna reproducción a velocidad reducida ayuda a separar el momento en que el líder se distingue del instante en que resulta seguro acercarse. Contrasta esas dos observaciones antes de atribuir un fallo a la puntería.",
     "referencia": "Locomalito. They came from Verminest — Locomalito.",
     "fuente": "https://locomalito.com/games/they-came-from-verminest",
     "juegos": [
       {
         "nombre": "They Came From Verminest",
-        "observacion": "Sigue una formación antes de disparar y fíjate en qué parte de su movimiento te da tiempo para colocarte."
+        "observacion": "Caso que presenta el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La proximidad cambia la recompensa.",
+      "El orden de ataque puede transformar la oleada."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "gaurodon-trayectoria",
@@ -3702,15 +3858,20 @@
     "formato": "Demo",
     "idioma": "Inglés",
     "resumen": "La ficha del autor presenta un juego de acción protagonizado por una criatura voladora.",
-    "cuerpo": "## En qué fijarte\n\nPara una criatura aérea, el giro puede importar tanto como la velocidad al llegar a un blanco.",
+    "cuerpo": "## Qué explica el recurso\n\nLocomalito describe una criatura que avanza de forma constante mientras el jugador orienta su ataque para alcanzar blancos aéreos o terrestres. La dirección elegida antes de aproximarse importa porque reorientar la trayectoria consume espacio mientras todo sigue moviéndose.\n\n## Cómo comprobarlo\n\nHaz dos pasadas sobre la misma amenaza atacando desde alturas distintas. Marca dónde decides apuntar y dónde podrías corregir si fallas. Después observa si el escenario muestra el siguiente objetivo con antelación suficiente para combinar trayectoria y ataque.\n\nLa repetición también permite señalar cuándo una amenaza aparece demasiado cerca. Si las dos trayectorias dejan poco margen, prueba una referencia visual más temprana sin cambiar los controles ni la velocidad de vuelo.",
     "referencia": "Locomalito. Gaurodan — Locomalito.",
     "fuente": "https://locomalito.com/games/gaurodan",
     "juegos": [
       {
         "nombre": "Gaurodan",
-        "observacion": "Observa cuándo tienes que preparar la trayectoria antes de llegar al objetivo."
+        "observacion": "Caso que presenta el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "El avance continuo restringe el tiempo de decisión.",
+      "La dirección de ataque cambia qué blancos encajan en una pasada."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "8bit-killer-lectura",
@@ -3719,15 +3880,20 @@
     "formato": "Demo",
     "idioma": "Inglés",
     "resumen": "La página presenta un juego de acción en primera persona con una estética de baja resolución.",
-    "cuerpo": "## En qué fijarte\n\nPrueba una amenaza contra dos fondos del mapa. La misma silueta puede leerse bien en uno e integrarse en el otro.",
+    "cuerpo": "## Qué explica el recurso\n\nLocomalito describe fases lineales y de exploración, armas que se encuentran durante el recorrido y proyectiles enemigos visibles. Estos rasgos permiten observar cómo un juego en primera persona de escasa resolución comunica peligro y orientación mediante formas y movimiento.\n\n## Cómo comprobarlo\n\nJuega un tramo desde la entrada y anota qué amenaza reconoces antes de disparar. Repite desde un ángulo diferente y comprueba si el proyectil, la silueta o la composición del escenario anuncian el instante en que conviene apartarse.\n\nUn plano sencillo del espacio ayuda a separar el laberinto de los obstáculos de lectura. Marca desde dónde aparece cada señal y comprueba si se reconoce también al volver por el mismo camino.",
     "referencia": "Locomalito. 8Bit Killer — Locomalito.",
     "fuente": "https://locomalito.com/games/8bit-killer",
     "juegos": [
       {
         "nombre": "8Bit Killer",
-        "observacion": "Localiza qué contraste, silueta o movimiento te permite reconocer una amenaza antes de verle los detalles."
+        "observacion": "Caso que presenta el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Los proyectiles visibles ofrecen una señal para esquivar.",
+      "Las fases alternan avance lineal y exploración."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "efmb-locomalito-ensayo",
@@ -3736,13 +3902,13 @@
     "formato": "Demo",
     "idioma": "Inglés",
     "resumen": "La página del autor sirve como punto de entrada a una pieza breve de su catálogo jugable.",
-    "cuerpo": "## En qué fijarte\n\nJuega un primer intento sin consultar controles y apunta qué acción descubres por una reacción clara del juego.",
+    "cuerpo": "## Qué explica el recurso\n\nLa página describe pantallas en las que Moebius y Pucky recogen criaturas mientras evitan peligros. El autor presenta el proyecto como su primera pieza diseñada para más de un jugador y destaca que las mecánicas cambian expectativas habituales.\n\n## Cómo comprobarlo\n\nEscoge una pantalla y registra cuál parece ser la regla después del primer intento. Pide a quien juega que la explique antes de volver a entrar y comprueba si puede aplicarla. En pareja, observa qué parte del descubrimiento se transmite mediante el movimiento de la otra persona.\n\nJuega un primer intento sin consultar controles y apunta qué acción descubres por una reacción clara del juego.",
     "referencia": "Locomalito. EFMB — Locomalito.",
     "fuente": "https://locomalito.com/games/efmb",
     "juegos": [
       {
         "nombre": "EFMB",
-        "observacion": "En la primera pantalla, apunta qué se entiende por la reacción del juego y qué habría necesitado una instrucción."
+        "observacion": "Caso que presenta el recurso."
       }
     ],
     "figuras": [
@@ -3751,7 +3917,12 @@
         "alt": "Arte o imagen editorial de EFMB",
         "pie": "Imagen publicada junto al recurso de Locomalito."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Recoger todos los objetivos estructura la pantalla.",
+      "El segundo intento permite comprobar qué regla se entendió."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "super-hydorah-rutas",
@@ -4203,15 +4374,25 @@
     "formato": "Demo",
     "idioma": "en",
     "resumen": "Mira las capas del mapa como piezas con funciones distintas.",
-    "cuerpo": "## Qué observar\n\nMira las capas del mapa como piezas con funciones distintas. En un prototipo de puzles con puentes, separa el suelo del puente y prueba si su cambio se entiende desde los dos lados del obstáculo.\n\n## Una prueba para tu juego\n\nRepite la misma situación cambiando solo el ajuste que quieres evaluar. Anota qué esperaba que ocurriera quien juega y en qué momento apareció la primera duda.",
+    "cuerpo": "## Qué explica el recurso\n\nEl proyecto documenta cómo desactivar la colisión de una capa para construir un muro falso. El README distingue la actualización de datos de una baldosa en TileMap y la opción que ofrece TileMapLayer a partir de Godot 4.3.\n\n## Cómo comprobarlo\n\nCruza dos muros visualmente iguales, uno sólido y otro atravesable. Usa el depurador de colisiones para observar qué forma recibe el cuerpo y apágalo luego para probar qué pista diegética le permitiría reconocer la diferencia a otra persona.\n\nMira las capas del mapa como piezas con funciones distintas. En un prototipo de puzles con puentes, separa el suelo del puente y prueba si su cambio se entiende desde los dos lados del obstáculo.\n\n## Juegos mencionados\n\nEste recurso presenta una muestra técnica o una guía general sin identificar un videojuego como ejemplo.",
     "referencia": "Godot Engine. Proyecto oficial de demostración, versión web.",
     "fuente": "https://godotengine.github.io/godot-demo-projects/2d/dynamic_tilemap_layers/",
     "materiales": [
       {
         "nombre": "Abrir demo oficial",
         "url": "https://godotengine.github.io/godot-demo-projects/2d/dynamic_tilemap_layers/"
+      },
+      {
+        "nombre": "Descripción técnica y código de la muestra en Godot Demo Projects",
+        "url": "https://github.com/godotengine/godot-demo-projects/blob/master/2d/dynamic_tilemap_layers/README.md"
       }
-    ]
+    ],
+    "puntosClave": [
+      "El aspecto visual puede quedar intacto al cambiar colisión.",
+      "La implementación depende de la versión de Godot."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "godot-demo-finite-state-machine",
@@ -4220,15 +4401,25 @@
     "formato": "Demo",
     "idioma": "en",
     "resumen": "Piensa en qué reglas comparten todos los estados aéreos y cuáles solo aplican al salto.",
-    "cuerpo": "## Qué observar\n\nPiensa en qué reglas comparten todos los estados aéreos y cuáles solo aplican al salto. En un prototipo de plataformas, comprueba qué ocurre si recibes daño justo al pasar de subir a caer.\n\n## Una prueba para tu juego\n\nRepite la misma situación cambiando solo el ajuste que quieres evaluar. Anota qué esperaba que ocurriera quien juega y en qué momento apareció la primera duda.",
+    "cuerpo": "## Qué explica el recurso\n\nEl proyecto muestra una máquina de estados jerárquica en GDScript y una estructura con pila. La jerarquía permite que varios estados compartan comportamiento y la pila permite volver al estado que estaba activo antes de una interrupción.\n\n## Cómo comprobarlo\n\nTraza una transición de suelo a aire y otra que interrumpa el comportamiento actual. Anota dónde se comprueba la condición y qué estado se retoma después. Busca reglas duplicadas antes de trasladar el patrón a tu propio controlador.\n\nPiensa en qué reglas comparten todos los estados aéreos y cuáles solo aplican al salto. En un prototipo de plataformas, comprueba qué ocurre si recibes daño justo al pasar de subir a caer.\n\n## Juegos mencionados\n\nEste recurso presenta una muestra técnica o una guía general sin identificar un videojuego como ejemplo.",
     "referencia": "Godot Engine. Proyecto oficial de demostración, versión web.",
     "fuente": "https://godotengine.github.io/godot-demo-projects/2d/finite_state_machine/",
     "materiales": [
       {
         "nombre": "Abrir demo oficial",
         "url": "https://godotengine.github.io/godot-demo-projects/2d/finite_state_machine/"
+      },
+      {
+        "nombre": "Descripción técnica y código de la muestra en Godot Demo Projects",
+        "url": "https://github.com/godotengine/godot-demo-projects/blob/master/2d/finite_state_machine/README.md"
       }
-    ]
+    ],
+    "puntosClave": [
+      "Una jerarquía comparte reglas entre estados.",
+      "La pila conserva un estado que se puede retomar."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "godot-demo-isometric",
@@ -4237,15 +4428,25 @@
     "formato": "Demo",
     "idioma": "en",
     "resumen": "Sigue un camino corto y fíjate en dónde dos objetos parecen tocarse aunque estén a distinta profundidad.",
-    "cuerpo": "## Qué observar\n\nSigue un camino corto y fíjate en dónde dos objetos parecen tocarse aunque estén a distinta profundidad. En un prototipo de exploración, prueba si marcar las bases de los objetos aclara por dónde se puede pasar.\n\n## Una prueba para tu juego\n\nRepite la misma situación cambiando solo el ajuste que quieres evaluar. Anota qué esperaba que ocurriera quien juega y en qué momento apareció la primera duda.",
+    "cuerpo": "## Qué explica el recurso\n\nLa demo propone una vista isométrica con orden de profundidad. Un personaje se mueve alrededor de columnas y paredes que pueden ocultarlo. El README distingue los elementos visuales del mapa y los cuerpos que impiden atravesar obstáculos.\n\n## Cómo comprobarlo\n\nRodea una columna por dos lados. Registra el punto donde cambia quién queda delante y el punto donde empieza el contacto, porque son dos cálculos distintos. Repite con una pieza de silueta más ancha para detectar si el dibujo induce una interpretación equivocada.\n\nSigue un camino corto y fíjate en dónde dos objetos parecen tocarse aunque estén a distinta profundidad. En un prototipo de exploración, prueba si marcar las bases de los objetos aclara por dónde se puede pasar.\n\n## Juegos mencionados\n\nEste recurso presenta una muestra técnica o una guía general sin identificar un videojuego como ejemplo.",
     "referencia": "Godot Engine. Proyecto oficial de demostración, versión web.",
     "fuente": "https://godotengine.github.io/godot-demo-projects/2d/isometric/",
     "materiales": [
       {
         "nombre": "Abrir demo oficial",
         "url": "https://godotengine.github.io/godot-demo-projects/2d/isometric/"
+      },
+      {
+        "nombre": "Descripción técnica y código de la muestra en Godot Demo Projects",
+        "url": "https://github.com/godotengine/godot-demo-projects/blob/master/2d/isometric/README.md"
       }
-    ]
+    ],
+    "puntosClave": [
+      "La oclusión ordena lo que se dibuja.",
+      "Los cuerpos físicos determinan el contacto."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "godot-demo-navigation-astar",
@@ -4254,15 +4455,25 @@
     "formato": "Demo",
     "idioma": "en",
     "resumen": "Observa cómo cambia el recorrido al interponer un obstáculo.",
-    "cuerpo": "## Qué observar\n\nObserva cómo cambia el recorrido al interponer un obstáculo. En un prototipo de tácticas, compara el camino que la interfaz anticipa con el que recorre la unidad y revisa especialmente las esquinas.\n\n## Una prueba para tu juego\n\nRepite la misma situación cambiando solo el ajuste que quieres evaluar. Anota qué esperaba que ocurriera quien juega y en qué momento apareció la primera duda.",
+    "cuerpo": "## Qué explica el recurso\n\nEl ejemplo calcula caminos sobre una rejilla con AStarGrid2D y utiliza un comportamiento de guiado para suavizar la trayectoria. Esto permite examinar la diferencia entre el itinerario discreto por celdas y el recorrido que finalmente dibuja el cuerpo.\n\n## Cómo comprobarlo\n\nColoca el destino detrás de un obstáculo, registra las celdas de la ruta y observa el giro real al rodearlo. Repite con un pasillo estrecho para detectar si el suavizado mejora el aspecto o acerca demasiado al cuerpo a la pared.\n\nObserva cómo cambia el recorrido al interponer un obstáculo. En un prototipo de tácticas, compara el camino que la interfaz anticipa con el que recorre la unidad y revisa especialmente las esquinas.\n\n## Juegos mencionados\n\nEste recurso presenta una muestra técnica o una guía general sin identificar un videojuego como ejemplo.",
     "referencia": "Godot Engine. Proyecto oficial de demostración, versión web.",
     "fuente": "https://godotengine.github.io/godot-demo-projects/2d/navigation_astar/",
     "materiales": [
       {
         "nombre": "Abrir demo oficial",
         "url": "https://godotengine.github.io/godot-demo-projects/2d/navigation_astar/"
+      },
+      {
+        "nombre": "Descripción técnica y código de la muestra en Godot Demo Projects",
+        "url": "https://github.com/godotengine/godot-demo-projects/blob/master/2d/navigation_astar/README.md"
       }
-    ]
+    ],
+    "puntosClave": [
+      "La rejilla calcula una ruta discreta.",
+      "El guiado decide cómo seguirla en movimiento."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "godot-demo-physics-platformer",
@@ -4271,15 +4482,25 @@
     "formato": "Demo",
     "idioma": "en",
     "resumen": "Repite la misma aproximación desde parado y con carrera.",
-    "cuerpo": "## Qué observar\n\nRepite la misma aproximación desde parado y con carrera. En un prototipo de plataformas, fíjate en cuánto cambia el punto donde puedes frenar y si el jugador puede anticipar la distancia antes de saltar.\n\n## Una prueba para tu juego\n\nRepite la misma situación cambiando solo el ajuste que quieres evaluar. Anota qué esperaba que ocurriera quien juega y en qué momento apareció la primera duda.",
+    "cuerpo": "## Qué explica el recurso\n\nLa demo utiliza RigidBody2D en el personaje y los enemigos. Su README describe el ajuste de velocidad desde el controlador y permite comparar esta solución con un personaje que dirige su movimiento mediante otra clase del motor.\n\n## Cómo comprobarlo\n\nRepite una aproximación con y sin carrera y anota cuándo la interacción con otro cuerpo cambia la velocidad. En una segunda prueba, deja fijos los parámetros del salto y cambia solo la superficie sobre la que aterrizas para distinguir el impulso del contacto.\n\nRepite la misma aproximación desde parado y con carrera. En un prototipo de plataformas, fíjate en cuánto cambia el punto donde puedes frenar y si el jugador puede anticipar la distancia antes de saltar.\n\n## Juegos mencionados\n\nEste recurso presenta una muestra técnica o una guía general sin identificar un videojuego como ejemplo.",
     "referencia": "Godot Engine. Proyecto oficial de demostración, versión web.",
     "fuente": "https://godotengine.github.io/godot-demo-projects/2d/physics_platformer/",
     "materiales": [
       {
         "nombre": "Abrir demo oficial",
         "url": "https://godotengine.github.io/godot-demo-projects/2d/physics_platformer/"
+      },
+      {
+        "nombre": "Descripción técnica y código de la muestra en Godot Demo Projects",
+        "url": "https://github.com/godotengine/godot-demo-projects/blob/master/2d/physics_platformer/README.md"
       }
-    ]
+    ],
+    "puntosClave": [
+      "El controlador opera sobre un cuerpo simulado.",
+      "Una colisión puede alterar la trayectoria después del impulso."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "godot-demo-rhythm-game",
@@ -4288,15 +4509,25 @@
     "formato": "Demo",
     "idioma": "en",
     "resumen": "Observa la relación entre lo que oyes y lo que ves antes de pulsar.",
-    "cuerpo": "## Qué observar\n\nObserva la relación entre lo que oyes y lo que ves antes de pulsar. En un prototipo musical, compara una señal visual que anticipa el golpe con otra que aparece justo al sonar.\n\n## Una prueba para tu juego\n\nRepite la misma situación cambiando solo el ajuste que quieres evaluar. Anota qué esperaba que ocurriera quien juega y en qué momento apareció la primera duda.",
+    "cuerpo": "## Qué explica el recurso\n\nEl README del juego de ritmo explica cómo sincroniza la simulación con el audio y cómo suaviza variaciones de la posición de reproducción con un filtro. El motivo es que un indicador visual anclado al audio puede oscilar aunque el pulso sonoro parezca regular.\n\n## Cómo comprobarlo\n\nRepite un tramo y compara el movimiento de una nota con los golpes del metrónomo. Separa el desfase constante del pequeño temblor entre fotogramas. Si estudias también la ventana de acierto, anota su valor antes de cambiar la velocidad de la animación.\n\nObserva la relación entre lo que oyes y lo que ves antes de pulsar. En un prototipo musical, compara una señal visual que anticipa el golpe con otra que aparece justo al sonar.\n\n## Juegos mencionados\n\nEste recurso presenta una muestra técnica o una guía general sin identificar un videojuego como ejemplo.",
     "referencia": "Godot Engine. Proyecto oficial de demostración, versión web.",
     "fuente": "https://godotengine.github.io/godot-demo-projects/audio/rhythm_game/",
     "materiales": [
       {
         "nombre": "Abrir demo oficial",
         "url": "https://godotengine.github.io/godot-demo-projects/audio/rhythm_game/"
+      },
+      {
+        "nombre": "Descripción técnica y código de la muestra en Godot Demo Projects",
+        "url": "https://github.com/godotengine/godot-demo-projects/blob/master/audio/rhythm_game/README.md"
       }
-    ]
+    ],
+    "puntosClave": [
+      "La posición de audio guía la sincronización.",
+      "Suavizado y ventana de acierto resuelven problemas distintos."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "godot-demo-input-mapping",
@@ -4305,15 +4536,25 @@
     "formato": "Demo",
     "idioma": "en",
     "resumen": "Prueba a pensar en acciones como saltar o esquivar en vez de en botones fijos.",
-    "cuerpo": "## Qué observar\n\nPrueba a pensar en acciones como saltar o esquivar en vez de en botones fijos. En un prototipo de acción, cambia el botón de salto y revisa si las instrucciones dentro del juego también reflejan el cambio.\n\n## Una prueba para tu juego\n\nRepite la misma situación cambiando solo el ajuste que quieres evaluar. Anota qué esperaba que ocurriera quien juega y en qué momento apareció la primera duda.",
+    "cuerpo": "## Qué explica el recurso\n\nLa muestra abre un menú donde cada botón permite modificar la tecla asociada a una acción. El proyecto guarda la asignación en disco, por lo que también permite estudiar lo que pasa al cerrar y volver a abrir la aplicación.\n\n## Cómo comprobarlo\n\nReasigna una tecla, prueba la acción y reinicia. Comprueba si coinciden lo que dice la etiqueta y lo que responde en la escena. Repite con dos acciones que compitan por una tecla para identificar qué política de conflicto necesita la interfaz.\n\nPrueba a pensar en acciones como saltar o esquivar en vez de en botones fijos. En un prototipo de acción, cambia el botón de salto y revisa si las instrucciones dentro del juego también reflejan el cambio.\n\n## Juegos mencionados\n\nEste recurso presenta una muestra técnica o una guía general sin identificar un videojuego como ejemplo.",
     "referencia": "Godot Engine. Proyecto oficial de demostración, versión web.",
     "fuente": "https://godotengine.github.io/godot-demo-projects/gui/input_mapping/",
     "materiales": [
       {
         "nombre": "Abrir demo oficial",
         "url": "https://godotengine.github.io/godot-demo-projects/gui/input_mapping/"
+      },
+      {
+        "nombre": "Descripción técnica y código de la muestra en Godot Demo Projects",
+        "url": "https://github.com/godotengine/godot-demo-projects/blob/master/gui/input_mapping/README.md"
       }
-    ]
+    ],
+    "puntosClave": [
+      "La acción conserva su identidad al cambiar de tecla.",
+      "El reinicio comprueba que se guardó la asignación."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "godot-demo-pseudolocalization",
@@ -4322,15 +4563,25 @@
     "formato": "Demo",
     "idioma": "en",
     "resumen": "La pseudolocalización ayuda a anticipar qué pasa cuando cambia la longitud del texto.",
-    "cuerpo": "## Qué observar\n\nLa pseudolocalización ayuda a anticipar qué pasa cuando cambia la longitud del texto. En un prototipo con inventario, comprueba si una descripción alargada tapa el precio o deja fuera la acción de compra.\n\n## Una prueba para tu juego\n\nRepite la misma situación cambiando solo el ajuste que quieres evaluar. Anota qué esperaba que ocurriera quien juega y en qué momento apareció la primera duda.",
+    "cuerpo": "## Qué explica el recurso\n\nLa pseudolocalización genera una versión de prueba de las cadenas para sacar a la luz problemas de espacio y texto sin traducir. El proyecto de Godot permite observar el efecto en una interfaz antes de enviar el contenido a traducción.\n\n## Cómo comprobarlo\n\nAbre el mismo menú con las cadenas de prueba y las originales. Recorre botones y avisos con el mando y anota si el foco sigue visible, qué texto queda cortado y si hay contenido que nunca cambia al activar la prueba.\n\nLa pseudolocalización ayuda a anticipar qué pasa cuando cambia la longitud del texto. En un prototipo con inventario, comprueba si una descripción alargada tapa el precio o deja fuera la acción de compra.\n\n## Juegos mencionados\n\nEste recurso presenta una muestra técnica o una guía general sin identificar un videojuego como ejemplo.",
     "referencia": "Godot Engine. Proyecto oficial de demostración, versión web.",
     "fuente": "https://godotengine.github.io/godot-demo-projects/gui/pseudolocalization/",
     "materiales": [
       {
         "nombre": "Abrir demo oficial",
         "url": "https://godotengine.github.io/godot-demo-projects/gui/pseudolocalization/"
+      },
+      {
+        "nombre": "Descripción técnica y código de la muestra en Godot Demo Projects",
+        "url": "https://github.com/godotengine/godot-demo-projects/blob/master/gui/pseudolocalization/README.md"
       }
-    ]
+    ],
+    "puntosClave": [
+      "La expansión revela problemas de espacio.",
+      "Las cadenas sin transformación merecen revisión."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "godot-demo-ui-mirroring",
@@ -4339,15 +4590,25 @@
     "formato": "Demo",
     "idioma": "en",
     "resumen": "Compara cómo se reorganizan los elementos de interfaz al invertir el sentido de lectura.",
-    "cuerpo": "## Qué observar\n\nCompara cómo se reorganizan los elementos de interfaz al invertir el sentido de lectura. En un prototipo con menú lateral, verifica por separado el orden de las opciones y el sentido de las flechas que representan movimiento.\n\n## Una prueba para tu juego\n\nRepite la misma situación cambiando solo el ajuste que quieres evaluar. Anota qué esperaba que ocurriera quien juega y en qué momento apareció la primera duda.",
+    "cuerpo": "## Qué explica el recurso\n\nGodot muestra la misma interfaz con direcciones de lectura distintas. Sus capturas permiten contrastar una disposición inglesa con una árabe y observar qué elementos cambian de lado. El ejemplo sirve para revisar el orden visual antes de traducir todo el juego.\n\n## Cómo comprobarlo\n\nAlterna las direcciones y comprueba qué ocurre con iconos de avance, texto y foco inicial. Decide cuáles deben seguir el sentido de lectura y cuáles conservan su orientación. Recorre los mismos botones con teclado para comprobar que el orden de foco también tenga sentido.\n\nCompara cómo se reorganizan los elementos de interfaz al invertir el sentido de lectura. En un prototipo con menú lateral, verifica por separado el orden de las opciones y el sentido de las flechas que representan movimiento.\n\n## Juegos mencionados\n\nEste recurso presenta una muestra técnica o una guía general sin identificar un videojuego como ejemplo.",
     "referencia": "Godot Engine. Proyecto oficial de demostración, versión web.",
     "fuente": "https://godotengine.github.io/godot-demo-projects/gui/ui_mirroring/",
     "materiales": [
       {
         "nombre": "Abrir demo oficial",
         "url": "https://godotengine.github.io/godot-demo-projects/gui/ui_mirroring/"
+      },
+      {
+        "nombre": "Descripción técnica y código de la muestra en Godot Demo Projects",
+        "url": "https://github.com/godotengine/godot-demo-projects/blob/master/gui/ui_mirroring/README.md"
       }
-    ]
+    ],
+    "puntosClave": [
+      "La dirección afecta a la disposición.",
+      "Los iconos requieren una decisión sobre si se invierten."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "godot-demo-dynamic-split-screen",
@@ -4356,15 +4617,25 @@
     "formato": "Demo",
     "idioma": "en",
     "resumen": "Fíjate en qué información pierde cada jugador cuando las cámaras se separan.",
-    "cuerpo": "## Qué observar\n\nFíjate en qué información pierde cada jugador cuando las cámaras se separan. En un prototipo cooperativo, prueba una entrada estrecha para ver si al separarse y juntarse deprisa cuesta seguir al personaje.\n\n## Una prueba para tu juego\n\nRepite la misma situación cambiando solo el ajuste que quieres evaluar. Anota qué esperaba que ocurriera quien juega y en qué momento apareció la primera duda.",
+    "cuerpo": "## Qué explica el recurso\n\nEl ejemplo de Godot usa una sola vista al acercarse los jugadores y pasa a una división dinámica al alejarse. La separación puede adoptar distintos ángulos según sus posiciones. El cambio afecta a la cantidad de información común disponible.\n\n## Cómo comprobarlo\n\nLleva a ambos personajes hacia esquinas diferentes, cambia sus posiciones relativas y vuelve a juntarlos. Anota cuándo se pierde de vista a la pareja y si la línea cruza elementos que siguen siendo necesarios para coordinarse durante el reto.\n\nFíjate en qué información pierde cada jugador cuando las cámaras se separan. En un prototipo cooperativo, prueba una entrada estrecha para ver si al separarse y juntarse deprisa cuesta seguir al personaje.\n\n## Juegos mencionados\n\nEste recurso presenta una muestra técnica o una guía general sin identificar un videojuego como ejemplo.",
     "referencia": "Godot Engine. Proyecto oficial de demostración, versión web.",
     "fuente": "https://godotengine.github.io/godot-demo-projects/viewport/dynamic_split_screen/",
     "materiales": [
       {
         "nombre": "Abrir demo oficial",
         "url": "https://godotengine.github.io/godot-demo-projects/viewport/dynamic_split_screen/"
+      },
+      {
+        "nombre": "Descripción técnica y código de la muestra en Godot Demo Projects",
+        "url": "https://github.com/godotengine/godot-demo-projects/blob/master/viewport/dynamic_split_screen/README.md"
       }
-    ]
+    ],
+    "puntosClave": [
+      "La distancia condiciona el paso a dos vistas.",
+      "La línea de división sigue la posición relativa."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "accesibilidad-include-an-option-to-adjust-the-game-speed",
@@ -4373,9 +4644,32 @@
     "formato": "Guía",
     "idioma": "en",
     "resumen": "Ajustar la velocidad de juego desde el diseño de accesibilidad.",
-    "cuerpo": "## Una prueba para tu juego\n\nCompara el mismo combate a dos velocidades y mira si los avisos siguen dejando tiempo para reaccionar.",
+    "cuerpo": "## Qué explica el recurso\n\nGame Accessibility Guidelines propone ralentizar el juego para ampliar el tiempo disponible al interpretar la acción y ejecutar una respuesta. La medida puede ayudar tanto cuando cuesta acertar un instante preciso como cuando hay muchos estímulos a la vez. Los ejemplos incluyen opciones de velocidad y modos de asistencia.\n\n## Cómo comprobarlo\n\nEn una secuencia con señales breves, compara dos velocidades desde la misma posición. Anota cuándo se reconoce el aviso, cuánto tiempo queda para responder y si la acción conserva el objetivo previsto. Después verifica que audio, temporizadores y animaciones siguen siendo comprensibles al aplicar la opción.\n\nCompara el mismo combate a dos velocidades y mira si los avisos siguen dejando tiempo para reaccionar.",
     "referencia": "Game Accessibility Guidelines. Recomendación de accesibilidad para videojuegos.",
-    "fuente": "https://gameaccessibilityguidelines.com/include-an-option-to-adjust-the-game-speed/"
+    "fuente": "https://gameaccessibilityguidelines.com/include-an-option-to-adjust-the-game-speed/",
+    "puntosClave": [
+      "El ajuste afecta al tiempo de reacción disponible.",
+      "Conviene verificar temporizadores y señales con cada velocidad."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Celeste",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "SYNSO:CE",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "Tropico 5",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "Shoot 1UP",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      }
+    ]
   },
   {
     "id": "accesibilidad-allow-controls-to-be-remapped-reconfigured",
@@ -4384,9 +4678,32 @@
     "formato": "Guía",
     "idioma": "en",
     "resumen": "Reasignar los controles desde el diseño de accesibilidad.",
-    "cuerpo": "## Una prueba para tu juego\n\nCambia el botón de esquiva y revisa si los iconos del tutorial reflejan la nueva asignación.",
+    "cuerpo": "## Qué explica el recurso\n\nLa guía diferencia perfiles predefinidos y reasignación libre. Los perfiles reducen los pasos de configuración pero una necesidad motora o un teclado distinto pueden exigir otra distribución. El menú interno también puede actualizar los avisos del juego con el control elegido.\n\n## Cómo comprobarlo\n\nReasigna dos acciones desde el propio juego y revisa el tutorial, las confirmaciones y la navegación de menús. Después restaura el perfil y comprueba que regresen los avisos correctos. Incluye en la prueba una tecla duplicada para evaluar qué explica la interfaz antes de aceptar.\n\nCambia el botón de esquiva y revisa si los iconos del tutorial reflejan la nueva asignación.",
     "referencia": "Game Accessibility Guidelines. Recomendación de accesibilidad para videojuegos.",
-    "fuente": "https://gameaccessibilityguidelines.com/allow-controls-to-be-remapped-reconfigured/"
+    "fuente": "https://gameaccessibilityguidelines.com/allow-controls-to-be-remapped-reconfigured/",
+    "puntosClave": [
+      "Los perfiles y la reasignación cubren necesidades diferentes.",
+      "Los avisos deben reflejar la asignación activa."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Borderlands 2",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "Counter-Strike: Global Offensive",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "Overwatch",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "Street Fighter IV",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      }
+    ]
   },
   {
     "id": "accesibilidad-provide-gameplay-thumbnails-with-game-saves",
@@ -4395,9 +4712,20 @@
     "formato": "Guía",
     "idioma": "en",
     "resumen": "Miniaturas en las partidas guardadas desde el diseño de accesibilidad.",
-    "cuerpo": "## Una prueba para tu juego\n\nCompara una lista de fechas con otra que incluya capturas. Mira si ayudan a reconocer el lugar al que querías volver.",
+    "cuerpo": "## Qué explica el recurso\n\nLa guía propone añadir una imagen de la partida a los datos de guardado para ayudar a reconocer dónde se dejó el progreso. La miniatura puede funcionar como recordatorio de una escena cuando varias entradas comparten un nombre de zona o quedan cerca en el tiempo.\n\n## Cómo comprobarlo\n\nPrepara tres guardados contiguos y pide encontrar uno tras una breve interrupción. Compara el resultado con y sin captura. Mantén nombres y fechas como información complementaria para decidir qué entrada cargar cuando la imagen sea parecida a otra o resulte difícil de interpretar.\n\nCompara una lista de fechas con otra que incluya capturas. Mira si ayudan a reconocer el lugar al que querías volver.",
     "referencia": "Game Accessibility Guidelines. Recomendación de accesibilidad para videojuegos.",
-    "fuente": "https://gameaccessibilityguidelines.com/provide-gameplay-thumbnails-with-game-saves/"
+    "fuente": "https://gameaccessibilityguidelines.com/provide-gameplay-thumbnails-with-game-saves/",
+    "puntosClave": [
+      "La miniatura aporta contexto visual a la lista.",
+      "Los metadatos siguen siendo útiles cuando las capturas se parecen."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "The Elder Scrolls V: Skyrim",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      }
+    ]
   },
   {
     "id": "accesibilidad-provide-separate-volume-controls-or-mutes-for-effects-speech-and-background-music",
@@ -4406,9 +4734,28 @@
     "formato": "Guía",
     "idioma": "en",
     "resumen": "Separar voces, música y efectos desde el diseño de accesibilidad.",
-    "cuerpo": "## Una prueba para tu juego\n\nEn una escena con combate, baja los efectos y comprueba si entiendes el diálogo y conservas las pistas esenciales.",
+    "cuerpo": "## Qué explica el recurso\n\nLa guía propone controlar por separado voces, efectos y música para que el jugador pueda despejar una señal enmascarada o priorizar la información que usa. Incluye ejemplos de mezclas con controles independientes y menciona que alguna categoría específica, como un HUD sonoro, puede merecer su propio ajuste.\n\n## Cómo comprobarlo\n\nCrea una escena con voz, música y una alerta superpuestas. Prueba silenciar cada capa y verifica que su control no afecte a las demás. Registra qué señal se pierde y si existe una forma alternativa de reconocer el evento del que avisa.\n\nEn una escena con combate, baja los efectos y comprueba si entiendes el diálogo y conservas las pistas esenciales.",
     "referencia": "Game Accessibility Guidelines. Recomendación de accesibilidad para videojuegos.",
-    "fuente": "https://gameaccessibilityguidelines.com/provide-separate-volume-controls-or-mutes-for-effects-speech-and-background-music/"
+    "fuente": "https://gameaccessibilityguidelines.com/provide-separate-volume-controls-or-mutes-for-effects-speech-and-background-music/",
+    "puntosClave": [
+      "Los controles independientes permiten priorizar una señal.",
+      "Una categoría adicional tiene sentido si aporta información propia."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Diablo III",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "Killer Instinct",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "StarCraft II",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      }
+    ]
   },
   {
     "id": "accesibilidad-provide-high-contrast-between-text-ui-and-background",
@@ -4417,9 +4764,28 @@
     "formato": "Guía",
     "idioma": "en",
     "resumen": "Contraste sobre fondos cambiantes desde el diseño de accesibilidad.",
-    "cuerpo": "## Una prueba para tu juego\n\nPrueba el mismo texto sobre nieve y sobre un bosque oscuro. Comprueba si se lee mientras la cámara se mueve.",
+    "cuerpo": "## Qué explica el recurso\n\nLa guía propone distinguir texto e interfaz frente al fondo mediante zonas de contraste estable, contornos o sombras destacadas. Una interfaz colocada sobre el escenario puede perder contraste cuando cambia la imagen detrás. Los ejemplos cubren subtítulos, instrucciones y otros elementos superpuestos.\n\n## Cómo comprobarlo\n\nToma capturas de un mismo mensaje sobre el fondo más claro y el más oscuro que permita la escena. Mide el contraste y comprueba en movimiento si se puede leer a tiempo. Cambia la base o contorno y repite con el mismo texto, tamaño y duración para aislar el efecto.\n\nPrueba el mismo texto sobre nieve y sobre un bosque oscuro. Comprueba si se lee mientras la cámara se mueve.",
     "referencia": "Game Accessibility Guidelines. Recomendación de accesibilidad para videojuegos.",
-    "fuente": "https://gameaccessibilityguidelines.com/provide-high-contrast-between-text-ui-and-background/"
+    "fuente": "https://gameaccessibilityguidelines.com/provide-high-contrast-between-text-ui-and-background/",
+    "puntosClave": [
+      "El fondo real importa más que una maqueta fija.",
+      "Una base estable puede proteger el contraste durante la acción."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Bertram Fiddle",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "For Honor",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "Happy Wars",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      }
+    ]
   },
   {
     "id": "accesibilidad-ensure-no-essential-information-is-conveyed-by-a-fixed-colour-alone",
@@ -4428,9 +4794,44 @@
     "formato": "Guía",
     "idioma": "en",
     "resumen": "Señales que se entienden sin el color desde el diseño de accesibilidad.",
-    "cuerpo": "## Una prueba para tu juego\n\nDistingue aliados y enemigos con siluetas además del color. Quita la saturación y comprueba a quién puedes atacar.",
+    "cuerpo": "## Qué explica el recurso\n\nLa guía propone reforzar el significado del color con texto, patrón, forma o icono. Cuando se necesita distinguir muy rápido un elemento, la posibilidad de ajustar colores concretos puede ayudar. Un filtro general puede afectar a zonas del arte que no participan en la señal.\n\n## Cómo comprobarlo\n\nMuestra estados opuestos con el color retirado o difícil de distinguir. Anota qué significado sigue siendo recuperable y cuándo se pierde durante la acción. Introduce una forma adicional, repite con el ritmo habitual y revisa si la persona distingue el estado sin detenerse.\n\nDistingue aliados y enemigos con siluetas además del color. Quita la saturación y comprueba a quién puedes atacar.",
     "referencia": "Game Accessibility Guidelines. Recomendación de accesibilidad para videojuegos.",
-    "fuente": "https://gameaccessibilityguidelines.com/ensure-no-essential-information-is-conveyed-by-a-fixed-colour-alone/"
+    "fuente": "https://gameaccessibilityguidelines.com/ensure-no-essential-information-is-conveyed-by-a-fixed-colour-alone/",
+    "puntosClave": [
+      "Una información esencial necesita otra pista además del color.",
+      "Los ajustes por elemento preservan señales y arte con mayor control."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Auralux",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "Destiny",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "FTL: Faster Than Light",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "For Honor",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "Grand Theft Auto IV",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "Hue",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "Madden",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      }
+    ]
   },
   {
     "id": "accesibilidad-provide-subtitles-for-all-important-speech",
@@ -4439,9 +4840,36 @@
     "formato": "Guía",
     "idioma": "en",
     "resumen": "Subtitular el diálogo importante desde el diseño de accesibilidad.",
-    "cuerpo": "## Una prueba para tu juego\n\nHaz una misión sin sonido y apunta qué órdenes habladas durante el combate te faltan para completarla.",
+    "cuerpo": "## Qué explica el recurso\n\nLa guía define el habla importante según lo que aporta para jugar o seguir la historia. Cita instrucciones que pueden perderse y señala el problema de situar los subtítulos en realidad virtual, donde la fuente de voz puede estar fuera del campo de visión.\n\n## Cómo comprobarlo\n\nCompleta un tramo con el sonido desactivado. Anota qué diálogo es necesario para orientarse, comprender una decisión o recibir instrucciones y comprueba que aparece completo a tiempo. En realidad virtual, repite mirando fuera de la fuente y revisa dónde se presenta el texto.\n\nHaz una misión sin sonido y apunta qué órdenes habladas durante el combate te faltan para completarla.",
     "referencia": "Game Accessibility Guidelines. Recomendación de accesibilidad para videojuegos.",
-    "fuente": "https://gameaccessibilityguidelines.com/provide-subtitles-for-all-important-speech/"
+    "fuente": "https://gameaccessibilityguidelines.com/provide-subtitles-for-all-important-speech/",
+    "puntosClave": [
+      "Subtitular implica identificar cuál diálogo sostiene una acción.",
+      "En realidad virtual hay que prever la dirección de mirada."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Bertram Fiddle",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "Dead to Rights",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "Diablo III",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "Tomb Raider",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "Robot Repair",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      }
+    ]
   },
   {
     "id": "accesibilidad-allow-subtitle-caption-presentation-to-be-customised",
@@ -4450,9 +4878,36 @@
     "formato": "Guía",
     "idioma": "en",
     "resumen": "Subtítulos ajustables desde el diseño de accesibilidad.",
-    "cuerpo": "## Una prueba para tu juego\n\nAumenta el tamaño del texto y la opacidad de su fondo. Revisa que el subtítulo entero quepa sin tapar la acción.",
+    "cuerpo": "## Qué explica el recurso\n\nLa guía trata casos en los que una persona lee todos los subtítulos y otros en los que mira el texto de forma ocasional. Propone opciones de presentación como fuente, tamaño o fondo para que ambos usos sean posibles sin confiar en un único ajuste visual.\n\n## Cómo comprobarlo\n\nPrueba la frase más larga con el tamaño máximo sobre situaciones de contraste distinto. Comprueba que no se corta, que el nombre del hablante sigue visible cuando se activa y que el recuadro no cubre una señal necesaria durante la partida.\n\nAumenta el tamaño del texto y la opacidad de su fondo. Revisa que el subtítulo entero quepa sin tapar la acción.",
     "referencia": "Game Accessibility Guidelines. Recomendación de accesibilidad para videojuegos.",
-    "fuente": "https://gameaccessibilityguidelines.com/allow-subtitle-caption-presentation-to-be-customised/"
+    "fuente": "https://gameaccessibilityguidelines.com/allow-subtitle-caption-presentation-to-be-customised/",
+    "puntosClave": [
+      "Un buen valor inicial puede convivir con preferencias ajustables.",
+      "El tamaño mayor también se prueba en escenas activas."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Dragon Age: Inquisition",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "Hitman",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "Life Is Strange",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "Rise of the Tomb Raider",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "Silence",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      }
+    ]
   },
   {
     "id": "accesibilidad-provide-a-manual-save-feature",
@@ -4461,9 +4916,24 @@
     "formato": "Guía",
     "idioma": "en",
     "resumen": "Guardado manual desde el diseño de accesibilidad.",
-    "cuerpo": "## Una prueba para tu juego\n\nGuarda antes de una bifurcación y carga después. Revisa qué decisiones e inventario recuperas al volver.",
+    "cuerpo": "## Qué explica el recurso\n\nLa guía explica por qué guardar en un punto elegido ayuda cuando se dispone de poco tiempo o una acción necesita varios intentos. Recomienda combinar guardado manual y automático. Cita un ejemplo de uso del guardado rápido para practicar tramos cortos y otro de gestión de partidas guardadas.\n\n## Cómo comprobarlo\n\nHaz una pausa imprevista a mitad de una tarea, guarda y cierra. Al volver, comprueba desde dónde se reanuda y qué parte del progreso anterior sigue ahí. Repite con guardado automático y explica qué necesidad cubre cada opción.\n\nGuarda antes de una bifurcación y carga después. Revisa qué decisiones e inventario recuperas al volver.",
     "referencia": "Game Accessibility Guidelines. Recomendación de accesibilidad para videojuegos.",
-    "fuente": "https://gameaccessibilityguidelines.com/provide-a-manual-save-feature/"
+    "fuente": "https://gameaccessibilityguidelines.com/provide-a-manual-save-feature/",
+    "puntosClave": [
+      "Guardar manualmente permite elegir el punto de interrupción.",
+      "El guardado automático cubre olvidos o cierres."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "The Elder Scrolls V: Skyrim",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "Oddworld: Abe’s Oddysee",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      }
+    ]
   },
   {
     "id": "accesibilidad-allow-difficulty-level-to-be-altered-during-gameplay-either-through-settings-or-adaptive-difficulty",
@@ -4472,9 +4942,24 @@
     "formato": "Guía",
     "idioma": "en",
     "resumen": "Cambiar la dificultad durante la partida desde el diseño de accesibilidad.",
-    "cuerpo": "## Una prueba para tu juego\n\nBaja la dificultad tras perder un encuentro y comprueba cuándo se aplica el cambio y qué conserva la partida.",
+    "cuerpo": "## Qué explica el recurso\n\nLa guía parte de que algunas personas solo descubren qué dificultad les conviene tras empezar. Propone permitir un cambio desde los ajustes o tras una derrota para evitar perder el progreso. También menciona el ajuste dinámico basado en el rendimiento como otra estrategia.\n\n## Cómo comprobarlo\n\nComprueba qué puede modificar la persona tras fallar varias veces y qué sabe del cambio antes de aceptarlo. Registra si conserva el progreso y si puede deshacer el ajuste. Si se adapta de forma automática, observa qué conductas disparan el cambio y en qué casos una mala lectura produciría una intervención inesperada.\n\nBaja la dificultad tras perder un encuentro y comprueba cuándo se aplica el cambio y qué conserva la partida.",
     "referencia": "Game Accessibility Guidelines. Recomendación de accesibilidad para videojuegos.",
-    "fuente": "https://gameaccessibilityguidelines.com/allow-difficulty-level-to-be-altered-during-gameplay-either-through-settings-or-adaptive-difficulty/"
+    "fuente": "https://gameaccessibilityguidelines.com/allow-difficulty-level-to-be-altered-during-gameplay-either-through-settings-or-adaptive-difficulty/",
+    "puntosClave": [
+      "El momento de elegir afecta a la accesibilidad.",
+      "El cambio debería conservar el progreso alcanzado."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Braveland",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      },
+      {
+        "nombre": "XCOM",
+        "observacion": "Ejemplo o referencia mencionada en Game Accessibility Guidelines."
+      }
+    ]
   },
   {
     "id": "unity-6-manual-animator",

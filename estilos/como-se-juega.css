@@ -472,8 +472,10 @@ footer { border-top: 1px solid var(--linea); }
   z-index: 3;
   inset-block-start: 0;
   inset-inline-start: calc(100% + 7px);
-  width: 11rem;
-  max-width: calc(100vw - 24px);
+  display: flex;
+  gap: 4px;
+  inline-size: max-content;
+  overflow-x: auto;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -481,11 +483,12 @@ footer { border-top: 1px solid var(--linea); }
 .creativos-sin-espacio-lateral ul {
   inset-block-start: 100%;
   inset-inline: auto 0;
-  max-width: 100%;
 }
+.coleccion-creativos li { flex: 0 0 9rem; inline-size: 9rem; }
 .creativos-sin-espacio-lateral:not([open]) summary span::after { content: ' ▾'; }
 #catalogo .coleccion-creativos a {
   display: block;
+  height: 100%;
   padding: .65rem .5rem;
   color: #fff4dc;
   background: #40362c;

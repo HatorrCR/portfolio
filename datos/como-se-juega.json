@@ -558,15 +558,15 @@
     "idioma": "Inglés",
     "formato": "Documentación",
     "resumen": "Da impulso hacia arriba sin borrar la carrera que ya llevaba el personaje.",
-    "cuerpo": "## Qué aporta\n\nlinearVelocity representa la velocidad del cuerpo en unidades por segundo. Puedes leer el vector y sustituir solo su componente vertical al saltar. La gravedad, la amortiguación y las colisiones también pueden modificarlo.\n\n## Cómo llevarlo a la práctica\n\nAplica el despegue durante el paso de física y compara un salto quieto con uno en carrera. Verifica que ambos salen con la misma velocidad vertical.\n\n## Qué conservar al despegar\n\nSi tu controlador ya lleva una velocidad horizontal, conserva esa componente al dar el impulso vertical. Prueba también qué ocurre cuando otra rutina escribe la velocidad después del salto en el mismo paso de física. Si el personaje se queda clavado o pierde el impulso, registra ambos valores antes y después de cada escritura.",
+    "cuerpo": "## Qué documenta la fuente\n\nlinearVelocity expresa las componentes de velocidad del Rigidbody2D en unidades de mundo por segundo. Al cambiar solo el componente vertical se conserva la velocidad horizontal previa. Otras fuerzas y el contacto pueden modificar el resultado de los pasos siguientes.\n\n## Cómo comprobarlo\n\nMide altura y alcance por separado con el mismo impulso vertical. Repite saliendo desde reposo y al final de una carrera.\n\nSi tu controlador ya lleva una velocidad horizontal, conserva esa componente al dar el impulso vertical. Prueba también qué ocurre cuando otra rutina escribe la velocidad después del salto en el mismo paso de física. Si el personaje se queda clavado o pierde el impulso, registra ambos valores antes y después de cada escritura.\n\n## Juegos mencionados\n\nLa referencia utiliza ejemplos técnicos y no identifica un videojuego como caso de estudio.",
     "referencia": "Unity. Scripting API, Rigidbody2D.linearVelocity.",
     "fuente": "https://docs.unity.com/en-us/engine/6000.7/script-reference/unityengine/rigidbody2d/linearvelocity",
-    "juegos": [
-      {
-        "nombre": "Hollow Knight",
-        "observacion": "Salta quieto y luego en carrera. Compara la trayectoria horizontal y la vertical como dos cosas separadas."
-      }
-    ]
+    "juegos": [],
+    "puntosClave": [
+      "La velocidad tiene componentes horizontal y vertical.",
+      "Se puede modificar una componente conservando la otra."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "salto-2d-unity-gravedad",
@@ -576,15 +576,15 @@
     "idioma": "Inglés",
     "formato": "Documentación",
     "resumen": "Configura cuánto tira la gravedad al subir y cuánto al caer.",
-    "cuerpo": "## Qué aporta\n\ngravityScale multiplica la gravedad global para ese cuerpo. Con gravedad global vertical, puedes fijar una escala durante el ascenso y otra cuando la velocidad vertical pasa a ser descendente.\n\n## Cómo llevarlo a la práctica\n\nSi integras tu propia gravedad, pon gravityScale a cero. Si delegas la integración a Unity, calcula la escala a partir de la gravedad global y mide el resultado.\n\n## Subir y caer a ritmos distintos\n\nUna escala mayor al caer puede recortar el tiempo de vuelta al suelo sin cambiar cuánto tarda el personaje en llegar arriba. Compara el tiempo de subida y el de caída por separado. Si al soltar el botón también recortas el impulso, pruébalo aparte para saber cuánto aporta cada ajuste.",
+    "cuerpo": "## Qué documenta la fuente\n\ngravityScale multiplica la gravedad aplicada al Rigidbody2D respecto de la gravedad global. En un salto diseñado por fases puede cambiarse el multiplicador al soltar el botón o al comenzar a descender; la transición es una decisión del controlador.\n\n## Cómo comprobarlo\n\nCompara altura y tiempo de vuelo entre pulsación corta y larga. Conserva el impulso inicial para aislar qué cambia al ajustar la gravedad.\n\nUna escala mayor al caer puede recortar el tiempo de vuelta al suelo sin cambiar cuánto tarda el personaje en llegar arriba. Compara el tiempo de subida y el de caída por separado. Si al soltar el botón también recortas el impulso, pruébalo aparte para saber cuánto aporta cada ajuste.\n\n## Juegos mencionados\n\nLa referencia utiliza ejemplos técnicos y no identifica un videojuego como caso de estudio.",
     "referencia": "Unity. Scripting API, Rigidbody2D.gravityScale.",
     "fuente": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Rigidbody2D-gravityScale.html",
-    "juegos": [
-      {
-        "nombre": "Super Meat Boy",
-        "observacion": "Compara cuánto dura la subida y cuánto la caída. Puedes intentar reproducir esa diferencia en Unity sin asumir cómo está hecho su código."
-      }
-    ]
+    "juegos": [],
+    "puntosClave": [
+      "gravityScale multiplica la gravedad de referencia.",
+      "Cambiarlo por fases puede alterar el vuelo sin tocar el impulso."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "dinamicas-reglas",
@@ -748,15 +748,10 @@
     "idioma": "Inglés",
     "formato": "Documentación",
     "resumen": "Dile a Move cuánto quieres mover el personaje en ese paso. La gravedad la tienes que aplicar tú.",
-    "cuerpo": "## Qué aporta\n\nMove recibe un desplazamiento, no una velocidad, y no aplica gravedad automáticamente. El resultado incluye indicadores de colisión por arriba, abajo o de lado. Úsalos para impedir que el personaje siga subiendo cuando se ha pegado con un techo.\n\n## Velocidad, desplazamiento y gravedad\n\nSi llevas una velocidad en metros por segundo, multiplícala por la duración del paso antes de pasarla a Move. Mantén por separado la velocidad vertical que actualizas con tu propia gravedad. Prueba primero un segundo de movimiento en llano y luego un salto con otra tasa de cuadros para comprobar que no has aplicado el tiempo dos veces.",
+    "cuerpo": "## Qué documenta la fuente\n\nCharacterController.Move recibe el desplazamiento que se quiere aplicar en este paso y la colisión puede limitarlo. La función no aplica gravedad por sí misma. El ejemplo integra salto y gravedad antes de convertir la velocidad en desplazamiento.\n\n## Cómo comprobarlo\n\nPrueba el salto bajo un techo bajo y al caminar fuera de un borde. Comprueba qué parte de la respuesta proviene del movimiento solicitado y cuál de la corrección de la colisión.\n\nMove recibe un desplazamiento, no una velocidad, y no aplica gravedad automáticamente. El resultado incluye indicadores de colisión por arriba, abajo o de lado. Úsalos para impedir que el personaje siga subiendo cuando se ha pegado con un techo.\n\n## Juegos mencionados\n\nLa referencia utiliza ejemplos técnicos y no identifica un videojuego como caso de estudio.",
     "referencia": "Unity 6. Scripting API, CharacterController.Move.",
     "fuente": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/CharacterController.Move.html",
-    "juegos": [
-      {
-        "nombre": "Super Mario 64",
-        "observacion": "Usa sus rampas y bordes como referencia para un prototipo de CharacterController. El manual de Unity describe la herramienta, no el motor del juego."
-      }
-    ],
+    "juegos": [],
     "esquemaBiblioteca": {
       "flujo": [
         "Velocidad × tiempo del paso",
@@ -764,7 +759,12 @@
         "Move"
       ],
       "pie": "Esquema propio de las magnitudes que se pasan al controlador."
-    }
+    },
+    "puntosClave": [
+      "Move recibe un desplazamiento por llamada.",
+      "La gravedad pertenece a la lógica del controlador."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "salto-3d-guia",
@@ -989,13 +989,18 @@
     "referencia": "Crytek. Hunt: Showdown Player Guides.",
     "fuente": "https://www.huntshowdown.com/player-guide/en_US",
     "resumen": "Llevar el botín encima es solo la mitad del trabajo. Crytek explica cómo asegurarlo al salir.",
-    "cuerpo": "Crytek describe la diferencia entre portar una recompensa y convertirla en dinero y experiencia. La extracción tiene sus propias condiciones, incluido un temporizador que un rival puede bloquear. Úsalo para identificar dónde acaba el bucle de riesgo.\n\n## Cuándo has ganado de verdad\n\nConviene distinguir entre encontrar una recompensa, llevarla encima y haber salido con ella. Mientras solo la llevas, avanzar un poco más puede poner en juego todo lo que ya conseguiste. Dibuja ese recorrido y marca el punto en que debe guardarse el progreso. Si una prueba acaba al recoger el botín, te estás perdiendo la decisión de si conviene salir ya.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa guía de Crytek reúne reglas de caza, extracción y herramientas de percepción como Dark Sight. La secuencia de localizar el objetivo, conseguir la recompensa y abandonar el mapa expone al jugador a decisiones distintas. El valor de lo conseguido depende todavía de completar la salida.\n\n## Cómo comprobarlo\n\nDibuja qué sabe cada equipo al recoger la recompensa y qué caminos puede tomar hasta la salida. En una prueba, registra cuándo la gente cambia su ruta por una señal, por el terreno o por la presencia atribuida a un rival. Distingue decisiones informadas de desvíos por desorientación.\n\nCrytek describe la diferencia entre portar una recompensa y convertirla en dinero y experiencia. La extracción tiene sus propias condiciones, incluido un temporizador que un rival puede bloquear. Úsalo para identificar dónde acaba el bucle de riesgo.",
     "juegos": [
       {
-        "nombre": "Hunt: Showdown",
-        "observacion": "Llega a un punto de salida y fíjate en cuándo el botín pasa de estar en juego a quedar asegurado."
+        "nombre": "Hunt: Showdown 1896",
+        "observacion": "Juego al que se dedica el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Recoger y extraer son decisiones distintas.",
+      "Dark Sight aporta información que puede cambiar una ruta."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "nintendo-morph-ball",
@@ -1023,13 +1028,18 @@
     "referencia": "Blizzard Entertainment. Diablo IV Patch Notes (1.3–1.5).",
     "fuente": "https://news.blizzard.com/en-gb/article/24140806/diablo-iv-patch-notes-1-3-1-5",
     "resumen": "Consulta qué ha cambiado con las actualizaciones al gastar o convertir materiales de mejora.",
-    "cuerpo": "Este historial de versiones registra ajustes a la economía de mejoras, incluida la transmutación directa de materiales de Masterworking. Úsalo para identificar qué recurso entra, cuál sale y para qué versión se describe cada regla.\n\n## Qué cambia cuando mueves el precio\n\nUn coste de oro y otro de materiales pueden frenar a jugadores distintos. Antes de comparar dos versiones, anota qué pide cada paso y de dónde sale cada recurso. Si al cambiar el coste la gente mejora más objetos pero deja de hacer otra actividad para conseguir el material, también has cambiado el recorrido del jugador.",
+    "cuerpo": "## Qué documenta la fuente\n\nLas notas de Diablo IV reúnen cambios de varias versiones, de modo que los costes y disponibilidades deben leerse dentro de su parche. Entre los cambios documentados aparecen cachés de conversión de materiales de Masterworking y reglas de reparto al completar The Pit en grupo. La página permite rastrear qué fricción se modificó y para quién.\n\n## Cómo comprobarlo\n\nRegistra versión, coste y procedencia del material antes y después del cambio. Compara el esfuerzo de quien abre la actividad con el de quienes se incorporan. La nota de parche documenta la intervención; para estimar su efecto sobre el tiempo de progreso se necesitan datos de partidas.",
     "juegos": [
       {
         "nombre": "Diablo IV",
-        "observacion": "Compara los materiales y el oro que pide una mejora con los de la versión que describen las notas."
+        "observacion": "Juego al que se dedica el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Un coste de mejora depende del parche.",
+      "La recompensa de The Pit puede depender de quién lo abrió."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "subset-into-the-breach",
@@ -1057,13 +1067,13 @@
     "referencia": "Unity Technologies. Scripting API: MonoBehaviour, Unity 6.",
     "fuente": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/MonoBehaviour.html",
     "resumen": "La documentación recoge la clase base para comportamientos que se añaden a objetos de una escena.",
-    "cuerpo": "La documentación recoge la clase base para comportamientos que se añaden a objetos de una escena. Los prototipos de sistemas usan estos componentes para guardar el estado y exponer acciones a la interfaz.\n\n## Define quién cambia el estado\n\nPrueba con un coleccionable. Un componente puede detectar el contacto y otro registrar la recompensa. Decide cuál de los dos marca que el objeto ya se recogió y qué pasa si recibe dos avisos en el mismo momento. Te será más fácil comprobar el flujo si hay un único sitio donde se da por hecha la recogida.",
-    "juegos": [
-      {
-        "nombre": "Celeste",
-        "observacion": "Usa las acciones de un objeto sencillo, como un coleccionable, para plantear tu propio componente en Unity."
-      }
-    ]
+    "cuerpo": "## Qué documenta la fuente\n\nMonoBehaviour es la base de comportamientos que se acoplan como componentes a objetos de Unity. La referencia lista mensajes que el motor invoca, entre ellos los asociados a habilitación, actualización y desactivación. Su ciclo de vida determina cuándo conviene suscribirse a eventos y cuándo liberar esa suscripción.\n\n## Cómo comprobarlo\n\nDesactiva y reactiva el mismo objeto durante una prueba y observa si ejecuta la respuesta una vez por evento. Extrae la regla de juego a una función comprobable y deja al componente conectar esa regla con la entrada, la escena y la presentación.\n\nLa documentación recoge la clase base para comportamientos que se añaden a objetos de una escena. Los prototipos de sistemas usan estos componentes para guardar el estado y exponer acciones a la interfaz.\n\n## Juegos mencionados\n\nLa referencia utiliza ejemplos técnicos y no identifica un videojuego como caso de estudio.",
+    "juegos": [],
+    "puntosClave": [
+      "El motor invoca los mensajes de ciclo de vida.",
+      "Habilitar y deshabilitar es un buen caso de prueba para las suscripciones."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "bungie-alcance-armas",
@@ -1126,13 +1136,13 @@
     "fuente": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Rigidbody2D.Cast.html",
     "idioma": "Inglés",
     "resumen": "Comprueba si el cuerpo tiene espacio para avanzar antes de lanzarlo hacia una pared.",
-    "cuerpo": "Lanza las formas de un Rigidbody2D a lo largo de una dirección. El ejemplo usa el contacto bloqueante más cercano para acortar la distancia del paso sin atravesar la pared. Los disparadores pueden excluirse con ContactFilter2D.\n\n## Comprueba todo el trayecto\n\nMirar solo la posición de llegada puede pasar por alto una pared estrecha entre el origen y el destino. El barrido comprueba el espacio que ocuparía la forma del cuerpo durante el avance. Prueba un dash frontal, otro que roce una esquina y otro que empiece pegado a un obstáculo. Cada caso te ayuda a decidir cuándo recortar, detener o continuar el movimiento.",
-    "juegos": [
-      {
-        "nombre": "Celeste",
-        "observacion": "Haz un dash cerca de una pared. Úsalo como referencia de comportamiento para probar el barrido del collider en Unity."
-      }
-    ]
+    "cuerpo": "## Qué documenta la fuente\n\nRigidbody2D.Cast proyecta en una dirección las formas Collider2D asociadas al cuerpo. El resultado contiene contactos potenciales y se puede limitar mediante un filtro. La consulta describe el espacio disponible para esas formas; corresponde al controlador decidir cuánto avanza y qué ocurre al tocar la pared.\n\n## Cómo comprobarlo\n\nPrueba el mismo desplazamiento contra una pared plana, una esquina y un objeto que debe quedar fuera del filtro. Visualiza la forma proyectada y compara la distancia solicitada con la permitida; repite el ensayo cuando el personaje empiece ya pegado a una superficie.\n\nLanza las formas de un Rigidbody2D a lo largo de una dirección. El ejemplo usa el contacto bloqueante más cercano para acortar la distancia del paso sin atravesar la pared. Los disparadores pueden excluirse con ContactFilter2D.\n\n## Juegos mencionados\n\nLa referencia utiliza ejemplos técnicos y no identifica un videojuego como caso de estudio.",
+    "juegos": [],
+    "puntosClave": [
+      "El barrido usa las formas del cuerpo.",
+      "El filtro determina qué contactos devuelve."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "dash-2d-unity-velocidad",
@@ -1144,13 +1154,13 @@
     "fuente": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Rigidbody2D-linearVelocity.html",
     "idioma": "Inglés",
     "resumen": "La velocidad se expresa en unidades de mundo por segundo.",
-    "cuerpo": "La velocidad se expresa en unidades de mundo por segundo. El prototipo la fija en el paso de física mientras el dash controla el cuerpo y restaura la gravedad al terminar.\n\n## Decide qué queda al salir del dash\n\nRegistra la velocidad justo antes, durante y después del impulso. Si el personaje sigue deslizándose cuando ya volviste a controlar la marcha, anota quién escribe la velocidad en ese momento. Compara recuperar el movimiento normal de golpe y devolverlo de forma progresiva con el mismo impulso inicial.",
-    "juegos": [
-      {
-        "nombre": "Celeste",
-        "observacion": "Compara la velocidad antes, durante y después del dash. En Unity puedes registrar esas fases en tu prototipo."
-      }
-    ]
+    "cuerpo": "## Qué documenta la fuente\n\nlinearVelocity representa una velocidad, así que un impulso sostenido durante varios pasos no equivale a una distancia ordenada. Gravedad, fuerzas y colisiones pueden afectar al recorrido efectivo. La API aporta el medio para cambiar la velocidad; duración, dirección y recuperación pertenecen a la mecánica.\n\n## Cómo comprobarlo\n\nMide distancia recorrida en suelo, aire y contra pared con el mismo ajuste inicial. Registra la velocidad al comienzo y al final para identificar qué componente del controlador está alterando el desplazamiento.\n\nLa velocidad se expresa en unidades de mundo por segundo. El prototipo la fija en el paso de física mientras el dash controla el cuerpo y restaura la gravedad al terminar.\n\n## Juegos mencionados\n\nLa referencia utiliza ejemplos técnicos y no identifica un videojuego como caso de estudio.",
+    "juegos": [],
+    "puntosClave": [
+      "Una velocidad no fija por sí sola el alcance.",
+      "El fin del impulso debe contemplar aire, suelo y pared."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "dash-3d-returnal",
@@ -1199,13 +1209,13 @@
     "fuente": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/CollisionFlags.html",
     "idioma": "Inglés",
     "resumen": "CharacterController.Move devuelve una máscara con choques laterales, superiores o inferiores.",
-    "cuerpo": "CharacterController.Move devuelve una máscara con choques laterales, superiores o inferiores. Separarlos permite cancelar un dash contra un obstáculo y conservar el movimiento al tocar el suelo.\n\n## Distingue suelo, techo y pared\n\nUna colisión lateral durante un dash puede cortar el impulso. Tocar suelo durante la misma actualización quizá solo deba cambiar el estado de caída. Registra ambas cosas por separado y prueba el dash cerca de una rampa o cuando aterrizas junto a una pared, donde pueden coincidir.",
-    "juegos": [
-      {
-        "nombre": "DOOM Eternal",
-        "observacion": "Como referencia de comportamiento, compara encarar una pared y rozarla de lado al hacer dash. Replica el caso en Unity con sus indicadores de colisión."
-      }
-    ]
+    "cuerpo": "## Qué documenta la fuente\n\nLa enumeración CollisionFlags clasifica contactos por dirección y se obtiene al mover un CharacterController. Como máscara, admite varios contactos simultáneos. Un resultado de pared y suelo en el mismo paso requiere comprobar cada bandera por separado.\n\n## Cómo comprobarlo\n\nPrepara una esquina que permita tocar pared y suelo a la vez. Observa qué respuesta da el controlador al terminar el impulso y qué regla decide si se restablece un salto.\n\nUna colisión lateral durante un dash puede cortar el impulso. Tocar suelo durante la misma actualización quizá solo deba cambiar el estado de caída. Registra ambas cosas por separado y prueba el dash cerca de una rampa o cuando aterrizas junto a una pared, donde pueden coincidir.\n\n## Juegos mencionados\n\nLa referencia utiliza ejemplos técnicos y no identifica un videojuego como caso de estudio.",
+    "juegos": [],
+    "puntosClave": [
+      "Una máscara admite contactos simultáneos.",
+      "Una colisión lateral puede coincidir con contacto de suelo."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "dash-2d-guia",
@@ -1406,18 +1416,23 @@
     "id": "sekiro-postura",
     "titulo": "Vitalidad y postura en Sekiro",
     "tema": "Dificultad y equilibrio",
-    "referencia": "FromSoftware. Sekiro: Shadows Die Twice Web Manual, Mechanics.",
-    "fuente": "https://www.fromsoftware.jp/manual/sekiroshadowsdietwice/stadia/mechanics.html",
-    "cuerpo": "El manual explica cómo los ataques y los desvíos presionan la postura. También relaciona la vitalidad con la velocidad a la que se recupera. La combinación permite estudiar la iniciativa y el progreso de un duelo.\n\n## Presionar sin esperar a vaciar la vida\n\nMira la barra de postura después de atacar, desviar y dejar descansar al rival. Si en una prueba la presión se desvanece demasiado deprisa, cambiar el ritmo de recuperación puede alterar la iniciativa aunque ningún golpe haga más daño. Para comparar, mantén los ataques fijos y mide cuánto tiempo puedes retirarte sin perder lo que habías ganado.",
+    "referencia": "FromSoftware. Sekiro: Shadows Die Twice Web Manual, Mechanics. Fuente enlazada: manual oficial, sección de combate.",
+    "fuente": "https://www.fromsoftware.jp/manual/sekiroshadowsdietwice/stadia/action1.html",
+    "cuerpo": "## Qué documenta la fuente\n\nEl manual describe la postura como un recurso que se compromete al recibir presión. Atacar y desviar permiten presionar la postura del contrario. Un desvío también puede abrir una réplica, mientras que quedarse sin postura propia deja al personaje expuesto.\n\n## Cómo comprobarlo\n\nObserva cómo alterna una persona golpes, desvíos y retirada. Anota cuándo reconoce que el siguiente impacto puede romper una postura y si la animación y los indicadores le permiten decidir quién lleva la iniciativa.\n\nEl manual explica cómo los ataques y los desvíos presionan la postura. También relaciona la vitalidad con la velocidad a la que se recupera. La combinación permite estudiar la iniciativa y el progreso de un duelo.",
     "resumen": "El manual explica qué le ocurre a la postura cuando atacas y desvías golpes.",
     "idioma": "Inglés",
     "formato": "Documentación",
     "juegos": [
       {
         "nombre": "Sekiro: Shadows Die Twice",
-        "observacion": "Prueba un desvío y un golpe normal y mira cuál de las barras cambia. Observa también cuándo recupera postura el rival."
+        "observacion": "Juego al que se dedica el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Golpear y desviar pueden presionar la postura enemiga.",
+      "La ruptura de la postura propia abre una ventana de vulnerabilidad."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "ea-it-takes-two",
@@ -1425,16 +1440,21 @@
     "tema": "Dinámicas",
     "referencia": "Electronic Arts y Hazelight. It Takes Two Features.",
     "fuente": "https://www.ea.com/games/it-takes-two/it-takes-two/features",
-    "cuerpo": "La presentación oficial describe desafíos que se resuelven en pareja y habilidades que cambian con los niveles. Sirve de referencia para estudiar qué decisiones puede repartir un puzle cooperativo.\n\n## Qué necesita saber cada persona\n\nDa a cada jugador una acción distinta y observa en qué momento necesitan hablar. Si los dos botones se resuelven sin mirar al otro, quizá haya poca cooperación en esa parte. Prueba a que uno vea cuándo actuar y el otro tenga la herramienta para hacerlo, y compara qué tipo de coordinación aparece.",
+    "cuerpo": "## Qué documenta la fuente\n\nEA presenta desafíos pensados para dos personas y un repertorio de capacidades que cambia con los niveles. En un encuentro, importa tanto lo que cada jugador puede hacer como observar cuándo la acción de su pareja abre el siguiente paso.\n\n## Cómo comprobarlo\n\nDibuja la cadena de dependencias entre los dos mandos. En la prueba, anota cuándo cada persona descubre la función ajena y si puede comunicar lo que necesita usando pistas que ambas ven.\n\nLa presentación oficial describe desafíos que se resuelven en pareja y habilidades que cambian con los niveles. Sirve de referencia para estudiar qué decisiones puede repartir un puzle cooperativo.",
     "resumen": "La presentación oficial describe desafíos que se resuelven en pareja y habilidades que cambian con los niveles.",
     "idioma": "Inglés",
     "formato": "Documentación",
     "juegos": [
       {
         "nombre": "It Takes Two",
-        "observacion": "Busca un tramo donde cada personaje tiene una herramienta distinta y fíjate en qué necesita comunicarle al otro."
+        "observacion": "Juego al que se dedica el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Las habilidades cambian entre niveles.",
+      "La acción de un jugador puede habilitar la del otro."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "gow-ragnarok-accesibilidad",
@@ -1442,14 +1462,14 @@
     "tema": "Jugabilidad y bucles",
     "referencia": "PlayStation y Santa Monica Studio. God of War Ragnarök Accessibility.",
     "fuente": "https://www.playstation.com/en-us/games/god-of-war-ragnarok/accessibility/",
-    "cuerpo": "La guía recoge los puntos de control de minijefes como ayuda en dificultades compatibles. Conservan parte del progreso del combate después de una derrota.\n\n## Qué conservas al volver\n\nSepara el lugar donde reapareces del progreso que recuperas. Volver a la misma arena puede tener costes muy distintos si el minijefe empieza de cero o si retomas una fase. Prueba cuánto tarda el segundo intento en llegar al momento en que fallaste. Así puedes ajustar lo que se repite sin tocar el combate.",
+    "cuerpo": "## Qué documenta la fuente\n\nPlayStation documenta ajustes agrupados por necesidades y opciones específicas de control, asistencia y combate. Entre ellas están los puntos de control para ciertos combates de minijefes en las dificultades compatibles. Su efecto se entiende mejor como cambio del coste de repetir tras fallar.\n\n## Cómo comprobarlo\n\nEn una prueba con un combate por fases, registra desde dónde vuelve cada persona tras una derrota y qué parte tiene ocasión de practicar de nuevo. Mantén la misma dificultad para aislar el efecto del punto de control.\n\nLa guía recoge los puntos de control de minijefes como ayuda en dificultades compatibles. Conservan parte del progreso del combate después de una derrota.",
     "resumen": "La guía recoge los puntos de control de minijefes como ayuda en dificultades compatibles.",
     "idioma": "Inglés",
     "formato": "Documentación",
     "juegos": [
       {
         "nombre": "God of War Ragnarök",
-        "observacion": "En una dificultad compatible, observa en qué momento te devuelve al combate la ayuda de puntos de control de minijefe."
+        "observacion": "Juego al que se dedica el recurso."
       }
     ],
     "figuras": [
@@ -1458,7 +1478,12 @@
         "alt": "Kratos y Atreus en la página oficial de accesibilidad de God of War Ragnarök.",
         "pie": "Kratos y Atreus en la página oficial de accesibilidad de God of War Ragnarök."
       }
-    ]
+    ],
+    "puntosClave": [
+      "El punto de control cambia qué fase se repite.",
+      "Su disponibilidad depende de la dificultad compatible."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "capcom-revertir-mejora",
@@ -1466,16 +1491,21 @@
     "tema": "Sistemas y economías",
     "referencia": "Capcom. Monster Hunter Rise: Sunbreak Official Web Manual, Weapons & Armor.",
     "fuente": "https://game.capcom.com/manual/Multi-Platform/en/xone/page/9/1",
-    "cuerpo": "Capcom explica cómo identificar las mejoras que admiten volver atrás. El juego devuelve materiales y, en algunos casos, parte vuelve en forma de restos.\n\n## Haz visible lo que se recupera\n\nSi una persona quiere probar otra arma, le interesa saber qué materiales vuelven y qué pasos tendrá que repetir. Pon esa información en la confirmación, antes de gastar nada. Compara cuántas veces se prueba otra opción con devolución parcial y con devolución completa para ver cuánto pesa el coste de cambiar.",
+    "cuerpo": "## Qué documenta la fuente\n\nEl manual distingue fabricar un arma desde cero y mejorar una existente. En el árbol de armas, una flecha amarilla identifica las mejoras que admiten reversión. El proceso devuelve materiales, algunos como restos según el tipo de mejora, y excluye las armas obtenidas directamente por forja.\n\n## Cómo comprobarlo\n\nMuestra al jugador qué recurso recuperará antes de confirmar el cambio. Pídele que explique la diferencia entre revertir una mejora y deshacer la fabricación de un arma.\n\nSi una persona quiere probar otra arma, le interesa saber qué materiales vuelven y qué pasos tendrá que repetir. Pon esa información en la confirmación, antes de gastar nada. Compara cuántas veces se prueba otra opción con devolución parcial y con devolución completa para ver cuánto pesa el coste de cambiar.",
     "resumen": "Capcom explica qué mejoras puedes deshacer y qué materiales recuperas al hacerlo.",
     "idioma": "Inglés",
     "formato": "Documentación",
     "juegos": [
       {
         "nombre": "Monster Hunter Rise: Sunbreak",
-        "observacion": "Busca una mejora que puedas revertir y comprueba qué materiales aparecen en la devolución antes de confirmar."
+        "observacion": "Juego al que se dedica el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La flecha amarilla marca mejoras reversibles.",
+      "El reembolso puede incluir restos en lugar de parte del material original."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "supergiant-hades-faq",
@@ -1483,16 +1513,33 @@
     "tema": "Dificultad y equilibrio",
     "referencia": "Supergiant Games. Hades FAQ.",
     "fuente": "https://www.supergiantgames.com/blog/hades-faq/",
-    "cuerpo": "La FAQ presenta el modo dios como una opción que aumenta la resistencia al daño y agrega protección después de las derrotas. Permite discutir cuándo se ofrece un ajuste y cómo se aplica.\n\n## Qué ayuda cambia entre intentos\n\nMira la resistencia al daño antes y después de una derrota con el modo activado. Después intenta la misma sala. Registra cuánto puedes aguantar y si esa ayuda te da tiempo para aprender a leer los ataques. Esas dos preguntas te dejan distinguir progreso en el combate de margen para practicar.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa FAQ describe God Mode como una opción que aumenta la resistencia al daño y la refuerza tras las derrotas. También distingue Hell Mode y el sistema de retos Pact of Punishment. Cada función modifica una parte diferente de cómo se afrontan las incursiones.\n\n## Cómo comprobarlo\n\nRegistra qué error sigue ocurriendo con la ayuda activada y cuántas oportunidades adicionales obtiene la persona para aprender el patrón. Si la consulta es sobre cifras, comprueba la versión del juego y su interfaz.\n\nLa FAQ presenta el modo dios como una opción que aumenta la resistencia al daño y agrega protección después de las derrotas. Permite discutir cuándo se ofrece un ajuste y cómo se aplica.",
     "resumen": "La FAQ presenta el modo dios como una opción que aumenta la resistencia al daño y agrega protección después de las derrotas.",
     "idioma": "Inglés",
     "formato": "Documentación",
     "juegos": [
       {
         "nombre": "Hades",
-        "observacion": "Activa el modo dios y mira cómo cambia la resistencia al daño a medida que repites intentos."
+        "observacion": "Juego al que se dedica el recurso."
+      },
+      {
+        "nombre": "Bastion",
+        "observacion": "Obra anterior que Supergiant menciona al presentar Hades."
+      },
+      {
+        "nombre": "Transistor",
+        "observacion": "Obra anterior que Supergiant menciona al presentar Hades."
+      },
+      {
+        "nombre": "Pyre",
+        "observacion": "Obra anterior que Supergiant menciona al presentar Hades."
       }
-    ]
+    ],
+    "puntosClave": [
+      "God Mode aumenta la resistencia y se refuerza al morir.",
+      "Hell Mode y Pact of Punishment cumplen funciones diferentes."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "hitos-orientacion",
@@ -1813,15 +1860,15 @@
     "formato": "Documentación",
     "referencia": "inkle. Writing with ink.",
     "fuente": "https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md",
-    "cuerpo": "Ink puede recordar algo que pasó antes y usarlo para decidir qué opciones enseñar o qué réplica mostrar. El detalle interesante es que una elección puede cambiar una frase más adelante sin obligarte a escribir dos rutas completas. Mira cómo volver a reunir las ramas manteniendo ese pequeño efecto.\n\n## Recuerda algo pequeño\n\nGuarda si se devolvió un objeto y úsalo más tarde para cambiar una sola respuesta. Puedes dejar que ambas versiones lleguen al mismo punto de la historia. Para probarlo, visita la conversación en los dos estados y comprueba qué frase cambia antes de añadir otro recuerdo que pueda cruzarse con el primero.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa documentación de ink muestra cómo escribir elecciones, redirigir el flujo y reutilizar puntos de encuentro entre ramas. Los estados y condiciones permiten que una conversación recuerde decisiones anteriores. Los ejemplos del manual son fragmentos escritos para explicar la sintaxis.\n\n## Cómo comprobarlo\n\nCrea una escena con dos recorridos que convergen y conserva una diferencia visible después del reencuentro. Recorre ambos para detectar contradicciones y prueba qué sucede al volver sobre la misma elección.\n\nInk puede recordar algo que pasó antes y usarlo para decidir qué opciones enseñar o qué réplica mostrar. El detalle interesante es que una elección puede cambiar una frase más adelante sin obligarte a escribir dos rutas completas. Mira cómo volver a reunir las ramas manteniendo ese pequeño efecto.\n\n## Juegos mencionados\n\nLa referencia utiliza ejemplos técnicos y no identifica un videojuego como caso de estudio.",
     "idioma": "Inglés",
     "resumen": "Haz que una conversación cambie según lo que eliges y lo que ya hiciste.",
-    "juegos": [
-      {
-        "nombre": "80 Days",
-        "observacion": "Fíjate en cómo cambian las conversaciones y opciones a medida que avanzas en el viaje. Es una referencia para estudiar el uso de elecciones y estado en la obra de inkle."
-      }
-    ]
+    "juegos": [],
+    "puntosClave": [
+      "Una elección puede alterar el estado tras la convergencia.",
+      "Las condiciones permiten recuperar decisiones anteriores."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "narrativa-jenkins-espacio",
@@ -1987,16 +2034,32 @@
     "referencia": "Microsoft. Xbox Accessibility Guideline 101: Text display.",
     "fuente": "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/101",
     "resumen": "Qué revisar para que los mensajes del juego se sigan leyendo bien al aumentar el tamaño de la letra.",
-    "cuerpo": "Aumentar el tamaño puede facilitar la lectura y alargar cada bloque de texto. Prueba el aviso más largo con el tamaño más grande y comprueba si siguen a mano los botones que cierran o confirman. Revisa además el contraste en escenas donde el texto se coloca sobre el fondo del juego.\n\n## Comprueba la escena más difícil de leer\n\nSube el tamaño del texto y prueba un aviso largo, con movimiento detrás o con varios elementos en pantalla. Mira si el texto se sigue leyendo entero y si los botones quedan a mano. En subtítulos, prueba un fondo claro y otro oscuro. La muestra de un menú quieto te dice poco sobre lo que sucede en mitad de una partida.",
+    "cuerpo": "## Qué documenta la fuente\n\nMicrosoft examina la legibilidad del texto en menús, interacción, chat, subtítulos y pantallas de carga. Incluye una forma de medir sobre capturas la altura efectiva de los caracteres y ejemplos de texto sobre fondos variados. Los iconos con caracteres dentro también forman parte de la lectura.\n\n## Cómo comprobarlo\n\nAumenta el texto y repite la prueba con un idioma cuyas etiquetas ocupen más. Revisa el salto de línea, el foco del menú y la persistencia de la instrucción mientras se realiza la acción.\n\nAumentar el tamaño puede facilitar la lectura y alargar cada bloque de texto. Prueba el aviso más largo con el tamaño más grande y comprueba si siguen a mano los botones que cierran o confirman. Revisa además el contraste en escenas donde el texto se coloca sobre el fondo del juego.",
     "idioma": "Inglés",
     "juegos": [
       {
         "nombre": "Grounded",
-        "observacion": "Abre las opciones de accesibilidad y fíjate en el tamaño del texto y cómo contrasta con el fondo del menú."
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Immortals Fenyx Rising",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
       },
       {
         "nombre": "Gears 5",
-        "observacion": "Compara el tamaño de los subtítulos y el fondo semitransparente con una escena donde el fondo del juego cambia."
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Halo Wars 2",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Sea of Thieves",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Minecraft Dungeons",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
       }
     ],
     "figuras": [
@@ -2005,7 +2068,12 @@
         "alt": "Menú de accesibilidad de Grounded con texto amarillo claro sobre fondo oscuro.",
         "pie": "Microsoft usa el menú de Grounded como ejemplo de presentación de texto. Fuente: Xbox Accessibility Guideline 101."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La tipografía importa en menús y durante la partida.",
+      "Los iconos con texto también deben poder leerse."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "sicart-defining-mechanics",
@@ -2117,15 +2185,15 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La API permite escuchar la pulsación que el jugador elige para reasignar una acción.",
-    "cuerpo": "## En qué fijarte\n\nPiensa en tres estados de interfaz: esperando una pulsación, cambio aplicado y operación cancelada. Si quieres conservar el cambio al reiniciar, guarda la asignación y vuelve a cargarla. El menú debe mostrar el control que está activo en ese momento.\n\n## Para probarlo\n\nPrueba asignar un botón que ya usa otra acción y verifica qué decisión permite el menú. Después intenta volver a los valores de fábrica usando únicamente el mando.",
+    "cuerpo": "## Qué documenta la fuente\n\nLas extensiones del Input System 1.4 incluyen PerformInteractiveRebinding. Permiten escoger un binding, iniciar la escucha y consultar el control elegido al completarse la operación. La vida de esa escucha y su cancelación forman parte del comportamiento del menú.\n\n## Cómo comprobarlo\n\nPrueba confirmar, cancelar y reasignar un control ya usado. Abre dos veces el menú y comprueba que no queda una operación anterior escuchando. Separa el guardado de preferencias de la captura inicial.\n\nPiensa en tres estados de interfaz: esperando una pulsación, cambio aplicado y operación cancelada. Si quieres conservar el cambio al reiniciar, guarda la asignación y vuelve a cargarla. El menú debe mostrar el control que está activo en ese momento.\n\n## Juegos mencionados\n\nLa referencia utiliza ejemplos técnicos y no identifica un videojuego como caso de estudio.",
     "referencia": "Unity Technologies. Input System 1.4.3, InputActionRebindingExtensions.",
     "fuente": "https://docs.unity3d.com/ja/Packages/com.unity.inputsystem%401.4/api/UnityEngine.InputSystem.InputActionRebindingExtensions.html",
-    "juegos": [
-      {
-        "nombre": "Celeste",
-        "observacion": "Abre la configuración y compara qué información se muestra al seleccionar una acción y al cambiar su control."
-      }
-    ]
+    "juegos": [],
+    "puntosClave": [
+      "El rebind actúa sobre un binding concreto.",
+      "Cancelar y liberar la operación forma parte de la implementación."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "unity-navmesh-destino",
@@ -2134,15 +2202,15 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La documentación explica cómo solicitar una ruta y qué indica que el cálculo sigue pendiente.",
-    "cuerpo": "## En qué fijarte\n\nQue la solicitud se acepte y que el agente ya tenga un camino son estados diferentes. Mientras se calcula, puedes consultar pathPending. Después comprueba el resultado de la ruta antes de dar por hecho que el personaje llegará al destino.\n\n## Para probarlo\n\nHaz dos pruebas con el mismo destino, una con el acceso libre y otra con una puerta cerrada entre medias. Decide qué debe hacer el personaje si no consigue una ruta utilizable y qué ve el jugador mientras espera.",
+    "cuerpo": "## Qué documenta la fuente\n\nSetDestination solicita que un NavMeshAgent calcule un trayecto. El valor devuelto indica si la solicitud se ha aceptado y pathPending indica que aún se está procesando. La lógica del personaje debe tratar como estados distintos esperar al cálculo, recorrer la ruta y gestionar un destino al que no puede llegar.\n\n## Cómo comprobarlo\n\nPrueba destinos cercanos, bloqueados y fuera de la superficie navegable. Registra qué feedback ve quien da la orden antes de que el personaje empiece a responder.\n\nQue la solicitud se acepte y que el agente ya tenga un camino son estados diferentes. Mientras se calcula, puedes consultar pathPending. Después comprueba el resultado de la ruta antes de dar por hecho que el personaje llegará al destino.\n\n## Juegos mencionados\n\nLa referencia utiliza ejemplos técnicos y no identifica un videojuego como caso de estudio.",
     "referencia": "Unity Technologies. Unity 6, NavMeshAgent.SetDestination.",
     "fuente": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/AI.NavMeshAgent.SetDestination.html",
-    "juegos": [
-      {
-        "nombre": "The Sims 4",
-        "observacion": "Como referencia de comportamiento, pon un objeto detrás de un paso cerrado y observa cómo se comunica que el personaje no puede llegar."
-      }
-    ]
+    "juegos": [],
+    "puntosClave": [
+      "Aceptar una petición no implica disponer de la ruta.",
+      "pathPending indica un cálculo pendiente."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "kenney-plataformas-3d",
@@ -2432,13 +2500,49 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La guía reúne barreras de entrada relacionadas con la precisión, las pulsaciones y los dispositivos que se pueden usar.",
-    "cuerpo": "## En qué fijarte\n\nHaz el recorrido completo desde el menú hasta la partida con una configuración distinta a la habitual. Revisa por separado las combinaciones simultáneas, las pulsaciones repetidas y las acciones que exigen mantener un botón. Un cambio de asignación puede resolver una dificultad y dejar intactas las otras.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa directriz separa el dispositivo, la forma de activar una acción y la exigencia temporal. Cambiar una acción de botón resuelve un problema de alcance, pero quien no puede pulsar repetidamente necesita otra forma de activarla. Los ejemplos incluyen sustituir pulsaciones rápidas por una pulsación sostenida y ajustar la disposición de los controles táctiles.\n\n## Cómo comprobarlo\n\nRecorre el menú y el primer nivel con un único método de entrada. Marca los puntos donde se exige mantener, repetir o combinar controles. Prueba cada alternativa con la misma tarea y observa si permite avanzar de principio a fin.\n\nHaz el recorrido completo desde el menú hasta la partida con una configuración distinta a la habitual. Revisa por separado las combinaciones simultáneas, las pulsaciones repetidas y las acciones que exigen mantener un botón. Un cambio de asignación puede resolver una dificultad y dejar intactas las otras.",
     "referencia": "Microsoft. Xbox Accessibility Guideline 107: Input.",
     "fuente": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/107",
     "juegos": [
       {
-        "nombre": "Celeste",
-        "observacion": "Entra en los ajustes con mando y comprueba si puedes cambiar una acción y luego usarla en juego."
+        "nombre": "Gears 5",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "The Long Dark",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Wasteland 2",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Kinect Adventures",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Call of Duty: Mobile",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Fortnite",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Need for Speed Most Wanted",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Diablo Immortal",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Microsoft Wordament",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Asphalt 9: Legends",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
       }
     ],
     "figuras": [
@@ -2447,7 +2551,12 @@
         "alt": "Menú de reasignación de controles de Grounded en la guía de Microsoft.",
         "pie": "Menú de reasignación de controles de Grounded en la guía de Microsoft."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Reasignar resuelve el acceso físico a un control.",
+      "La alternativa a una pulsación repetida aborda una exigencia temporal diferente."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "xag-104-subtitulos",
@@ -2456,13 +2565,25 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La guía trata cómo mostrar diálogo y señales de audio que se necesitan para seguir lo que ocurre.",
-    "cuerpo": "## En qué fijarte\n\nPrueba a jugar sin sonido. Anota en qué momento te falta saber quién habla, desde dónde llega una alerta o qué ruido anuncia un cambio. Luego añade el aviso y repite en una escena cargada. La prueba es si recuperas información a tiempo sin que el texto oculte lo que estás intentando leer.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa directriz distingue la transcripción del diálogo de la representación de sonidos relevantes, como una amenaza o una señal de estado. Los ejemplos muestran el nombre de quien habla, indicadores de procedencia y opciones de presentación. Una indicación direccional puede aportar información que el texto del sonido por sí solo deja fuera.\n\n## Cómo comprobarlo\n\nJuega un tramo con el audio silenciado y comprueba si se identifican el emisor, la dirección y el momento de reaccionar. Repite en una escena visualmente cargada para comprobar legibilidad y solapamientos.\n\nPrueba a jugar sin sonido. Anota en qué momento te falta saber quién habla, desde dónde llega una alerta o qué ruido anuncia un cambio. Luego añade el aviso y repite en una escena cargada. La prueba es si recuperas información a tiempo sin que el texto oculte lo que estás intentando leer.",
     "referencia": "Microsoft. Xbox Accessibility Guideline 104: Subtitles and captions.",
     "fuente": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/104",
     "juegos": [
       {
-        "nombre": "The Last of Us Part II",
-        "observacion": "Revisa sus opciones de subtítulos y fíjate en cuánto cambia identificar quién habla durante una escena con varias voces."
+        "nombre": "Gears 5",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Minecraft",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Far Cry New Dawn",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "The Outer Worlds",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
       }
     ],
     "figuras": [
@@ -2471,7 +2592,12 @@
         "alt": "Ejemplo de subtítulos de Gears 5 en la guía de Microsoft.",
         "pie": "Ejemplo de subtítulos de Gears 5 en la guía de Microsoft."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Las señales sonoras pueden necesitar descripción y dirección.",
+      "Un ajuste de subtítulos también debe probarse durante la acción."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "demo-evolution-trust",
@@ -2600,15 +2726,15 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La documentación explica cómo obtener el siguiente punto de una ruta y usarlo en el movimiento del personaje.",
-    "cuerpo": "## En qué fijarte\n\nEl cálculo del camino y el movimiento efectivo del personaje son tareas separadas. Prueba una ruta rodeando un obstáculo y registra si el avance se queda parado porque no hay camino o porque tu controlador no se mueve hacia el siguiente punto. Esas dos situaciones piden arreglos distintos.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa guía de Godot separa el cálculo de la ruta del movimiento real. El código pide la siguiente posición de la ruta con get_next_path_position durante el procesamiento de física y dirige el cuerpo hacia ella. Los ejemplos también comprueban que el mapa de navegación se haya sincronizado antes de consultarlo.\n\n## Cómo comprobarlo\n\nColoca un destino válido antes de la primera sincronización y repite con el mapa ya disponible. Después cambia el objetivo mientras el personaje se mueve. Observa si sigue la ruta nueva, si se queda bloqueado cerca del último punto y cómo lo comunica a quien juega.\n\nEl cálculo del camino y el movimiento efectivo del personaje son tareas separadas. Prueba una ruta rodeando un obstáculo y registra si el avance se queda parado porque no hay camino o porque tu controlador no se mueve hacia el siguiente punto. Esas dos situaciones piden arreglos distintos.\n\n## Juegos mencionados\n\nLa referencia utiliza ejemplos técnicos y no identifica un videojuego como caso de estudio.",
     "referencia": "Godot Engine. Using NavigationAgents.",
     "fuente": "https://docs.godotengine.org/en/latest/tutorials/navigation/navigation_using_navigationagents.html",
-    "juegos": [
-      {
-        "nombre": "The Sims 4",
-        "observacion": "Como comparación de comportamiento, fíjate en cómo un personaje cambia de rumbo cuando un acceso está ocupado."
-      }
-    ]
+    "juegos": [],
+    "puntosClave": [
+      "El agente devuelve un punto de ruta y el cuerpo ejecuta el movimiento.",
+      "El mapa debe estar sincronizado para consultar la navegación."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "yarn-spinner-codigo",
@@ -2651,13 +2777,21 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La guía sirve para comprobar si textos y señales se distinguen al cambiar el fondo y las condiciones de lectura.",
-    "cuerpo": "## En qué fijarte\n\nPasa un aviso por escenas claras y oscuras con el mismo tamaño de letra. Añade un fondo estable o un borde y comprueba qué parte recupera legibilidad. Repite con movimiento detrás del aviso. Un menú quieto deja fuera una parte importante de esa prueba.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa directriz analiza cómo distinguir texto, señales y estados sin depender únicamente del color. Sus ejemplos incluyen simulaciones de alteraciones en la percepción del color, además de interfaces que refuerzan un estado con otras señales. Las simulaciones ilustran una situación visual y no sustituyen una evaluación con personas.\n\n## Cómo comprobarlo\n\nPresenta el mismo estado con fondos claros, oscuros y con movimiento. Pide identificar la información antes de actuar y ensaya una codificación redundante con forma, etiqueta o posición cuando el color sea insuficiente.\n\nPasa un aviso por escenas claras y oscuras con el mismo tamaño de letra. Añade un fondo estable o un borde y comprueba qué parte recupera legibilidad. Repite con movimiento detrás del aviso. Un menú quieto deja fuera una parte importante de esa prueba.",
     "referencia": "Microsoft. Xbox Accessibility Guideline 103: Contrast.",
     "fuente": "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/103",
     "juegos": [
       {
+        "nombre": "Forza Horizon 4",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
         "nombre": "Grounded",
-        "observacion": "Compara el texto de un menú con los avisos que se dibujan directamente sobre la escena."
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Call of Duty: Black Ops",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
       }
     ],
     "figuras": [
@@ -2666,7 +2800,12 @@
         "alt": "Menú de fabricación de Grounded, usado como ejemplo de contraste.",
         "pie": "Menú de fabricación de Grounded, usado como ejemplo de contraste."
       }
-    ]
+    ],
+    "puntosClave": [
+      "El color puede reforzarse con forma o texto.",
+      "Una simulación sirve para localizar problemas que requieren una prueba real."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "tlou2-accesibilidad-naughty-dog",
@@ -2716,13 +2855,21 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La guía reúne formas de adaptar la dificultad y de explicar qué cambia al elegir cada opción.",
-    "cuerpo": "## En qué fijarte\n\nLas barreras pueden estar en leer la amenaza, en ejecutar la respuesta a tiempo o en repetir un tramo largo tras fallar. Prueba ajustes separados y describe qué modifica cada uno. Así el jugador puede decidir qué parte quiere conservar y cuál necesita adaptar.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa directriz de Xbox trata la dificultad como una combinación de barreras que se pueden ajustar. Ilustra cómo nombrar niveles y explicar su efecto con el menú de Ori; Minecraft y Grounded muestran formas de variar las condiciones del mundo. La guía permite revisar por separado el reto, las opciones y la manera de descubrirlas.\n\n## Cómo comprobarlo\n\nPide que dos personas escojan un ajuste antes de jugar y expliquen qué esperan que cambie. Después comprueba si la descripción anticipa los efectos que notaron. El objetivo de la prueba es detectar etiquetas ambiguas antes de interpretar las preferencias.\n\nLas barreras pueden estar en leer la amenaza, en ejecutar la respuesta a tiempo o en repetir un tramo largo tras fallar. Prueba ajustes separados y describe qué modifica cada uno. Así el jugador puede decidir qué parte quiere conservar y cuál necesita adaptar.",
     "referencia": "Microsoft. Xbox Accessibility Guideline 108: Game difficulty.",
     "fuente": "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/108",
     "juegos": [
       {
-        "nombre": "Hades",
-        "observacion": "Compara el efecto del Modo Dios sobre el daño recibido con lo que todavía tienes que aprender de los ataques."
+        "nombre": "Ori and the Blind Forest: Definitive Edition",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Minecraft",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Grounded",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
       }
     ],
     "figuras": [
@@ -2731,7 +2878,12 @@
         "alt": "Menú de dificultad de Ori and the Blind Forest, incluido en la guía de Microsoft.",
         "pie": "Menú de dificultad de Ori and the Blind Forest, incluido en la guía de Microsoft."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La etiqueta de dificultad necesita explicar el efecto.",
+      "Los modos y ajustes pueden modificar componentes distintos del reto."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "video-gmtk-accesibilidad-cognitiva",
@@ -2876,13 +3028,33 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La guía trata ajustes de movimiento que pueden afectar a la comodidad y la lectura.",
-    "cuerpo": "## En qué fijarte\n\nPrueba por separado un temblor de cámara, una animación de transición y un fondo móvil. Si desactivas un efecto que también servía de aviso, revisa qué otra señal puede comunicar la misma información durante la acción.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa guía de Xbox reúne opciones para reducir efectos que influyen en el confort y la lectura, como desenfoque, cabeceo, movimiento adicional de cámara y cambios del campo de visión. Las capturas muestran ajustes separados, de modo que se puede conservar una característica y reducir otra.\n\n## Cómo comprobarlo\n\nRecorre el mismo espacio con un único parámetro modificado. Registra qué cambia al girar, detenerse y enfocar un detalle. Comprueba que el ajuste esté disponible antes de una escena exigente y que se conserve al volver a cargar la partida.\n\nPrueba por separado un temblor de cámara, una animación de transición y un fondo móvil. Si desactivas un efecto que también servía de aviso, revisa qué otra señal puede comunicar la misma información durante la acción.",
     "referencia": "Microsoft. Xbox Accessibility Guideline 117: Motion settings.",
     "fuente": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/117",
     "juegos": [
       {
-        "nombre": "Celeste",
-        "observacion": "Compara una escena con cambios bruscos de cámara y otra en la que puedas seguir el movimiento con más calma."
+        "nombre": "Sea of Thieves",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Halo Infinite",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Cyberpunk 2077",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "The Elder Scrolls Online",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Assassin’s Creed Valhalla",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
+      },
+      {
+        "nombre": "Minecraft",
+        "observacion": "Ejemplo incluido por Microsoft en esta directriz de accesibilidad."
       }
     ],
     "figuras": [
@@ -2891,7 +3063,12 @@
         "alt": "Menú de accesibilidad de HyperDot en la guía de Microsoft.",
         "pie": "Menú de accesibilidad de HyperDot en la guía de Microsoft."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Campo de visión y movimiento de cámara se ajustan por separado.",
+      "El ajuste debe estar accesible antes de una escena exigente."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "video-gmtk-diez-lecciones",
@@ -2964,15 +3141,20 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La ficha oficial reúne aclaraciones sobre las armas y la estructura del juego.",
-    "cuerpo": "## En qué fijarte\n\nIntroduce un obstáculo que permita practicar la función de un arma en un lugar con margen para equivocarse.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa FAQ de Team17 sitúa las armas junto a las habilidades personalizables y la exploración de un mundo abierto a distintos recorridos. También presenta combinaciones y ejecuciones de combate. Su alcance es introductorio: permite identificar qué sistemas promete la edición, pero deja los movimientos y condiciones de cada arma para el juego.\n\n## Cómo comprobarlo\n\nEscoge una sala que se pueda afrontar con dos armas. Registra qué alcance, ritmo o función obliga a cambiar la estrategia, y si el entorno anuncia esa diferencia antes de elegir. Esto convierte una descripción general de variedad en una pregunta comprobable sobre el diseño.\n\nIntroduce un obstáculo que permita practicar la función de un arma en un lugar con margen para equivocarse.",
     "referencia": "Team17. Blasphemous 2: FAQs | Team17 Support.",
     "fuente": "https://support.team17.com/en/articles/316873-blasphemous-2-faqs",
     "juegos": [
       {
         "nombre": "Blasphemous II",
-        "observacion": "Observa qué puertas o recorridos se abren cuando cambia la herramienta que tienes a mano."
+        "observacion": "Juego al que se dedica el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Las armas amplían el repertorio de combate.",
+      "La FAQ presenta su papel general en el juego."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "gris-autoempatia",
@@ -3016,13 +3198,13 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La ficha del editor presenta situaciones en las que la supervivencia depende de decisiones difíciles.",
-    "cuerpo": "## En qué fijarte\n\nClasifica las decisiones según pongan en riesgo a una persona, al grupo o a un recurso que tardará en recuperarse.",
-    "referencia": "Devolver Digital. Gods Will Be Watching.",
-    "fuente": "https://www.devolverdigital.com/games/gods-will-be-watching",
+    "cuerpo": "## Qué documenta la fuente\n\nLa presentación en Steam describe seis escenarios de tensión protagonizados por el sargento Burden y su equipo. Los dilemas ocurren dentro de una aventura de apuntar y pulsar; entre sus ejemplos están mantener el control de unos rehenes y sobrevivir en un entorno hostil. Las decisiones ponen en juego el equipo y la misión.\n\n## Cómo comprobarlo\n\nDocumenta una decisión desde la información disponible antes de actuar hasta la información revelada después. Pregunta si el jugador entendió qué arriesgaba y si podría explicar por qué eligió una acción. Esto ayuda a localizar qué incertidumbre sostiene la tensión y cuál impide interpretar las consecuencias.",
+    "referencia": "Devolver Digital. Gods Will Be Watching. Fuente enlazada: página del juego en Steam.",
+    "fuente": "https://store.steampowered.com/app/274290/Gods_Will_Be_Watching/",
     "juegos": [
       {
         "nombre": "Gods Will Be Watching",
-        "observacion": "Anota quién asume el coste de cada decisión cuando el grupo tiene poco tiempo o pocos recursos."
+        "observacion": "Juego al que se dedica el recurso."
       }
     ],
     "figuras": [
@@ -3031,7 +3213,12 @@
         "alt": "Arte o imagen editorial de Gods Will Be Watching",
         "pie": "Imagen publicada junto al recurso de Devolver Digital."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Cada escenario presenta un dilema bajo presión.",
+      "La información previa y posterior afecta a cómo se entiende una consecuencia."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "cosmic-wheel-tarot-creacion",
@@ -3261,15 +3448,20 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La página de edificios permite consultar qué estructuras sostienen producción y defensa.",
-    "cuerpo": "## En qué fijarte\n\nUn edificio puede importar por lo que desbloquea además de por lo que produce en ese turno.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa wiki de Hooded Horse organiza edificios, costes, requisitos y funciones. Algunas estructuras generan recursos y otras modifican edificios cercanos. Por ejemplo, la ficha del condensador de niebla permite identificar su requisito de prosperidad y sus insumos. Una tabla de edificios sirve para rastrear dependencias que el jugador puede necesitar entender antes de planificar.\n\n## Cómo comprobarlo\n\nDibuja una cadena desde el requisito de desbloqueo hasta el recurso producido y marca las bonificaciones de posición. Luego comprueba en una partida si la interfaz deja anticipar esas dependencias antes de consumir materiales. Contrasta cifras con la versión del juego utilizada para la prueba.\n\nUn edificio puede importar por lo que desbloquea además de por lo que produce en ese turno.",
     "referencia": "Hooded Horse, wiki de Cataclismo. Buildings - Cataclismo Official Wiki.",
     "fuente": "https://wiki.hoodedhorse.com/Cataclismo/Buildings",
     "juegos": [
       {
         "nombre": "Cataclismo",
-        "observacion": "Antes de una oleada, anota qué edificio protegerías si perderlo interrumpiera tu capacidad de reconstruir después."
+        "observacion": "Juego al que se dedica el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Los edificios tienen dependencias de coste y desbloqueo.",
+      "Algunos suplementos otorgan bonificaciones por proximidad."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "mageseeker-aprender-magia",
@@ -3278,15 +3470,28 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La ficha oficial reúne información sobre el juego de acción centrado en Sylas.",
-    "cuerpo": "## En qué fijarte\n\nSi la habilidad prestada cambia el alcance o el tipo de enemigo al que puedes responder, también cambia qué rivales te interesa buscar.",
-    "referencia": "Riot Forge y Digital Sun. The Mageseeker FAQ.",
-    "fuente": "https://www.riotforgegames.com/en-gb/news/the-mageseeker-faq/",
+    "cuerpo": "## Qué documenta la fuente\n\nLa web oficial presenta un juego de acción en el que Sylas combina golpes de corta distancia con robo de hechizos. Los enemigos pasan a ser una oportunidad de adquirir una acción además de representar una amenaza. La página sitúa el juego en el mundo de League of Legends y menciona Moonlighter como obra anterior del estudio.\n\n## Cómo comprobarlo\n\nDiseña un encuentro que ofrezca dos hechizos enemigos con usos diferentes. Comprueba si las señales permiten entender de quién se puede obtener cada efecto y si adaptar el plan aporta una ventaja que se pueda anticipar.\n\nSi la habilidad prestada cambia el alcance o el tipo de enemigo al que puedes responder, también cambia qué rivales te interesa buscar.",
+    "referencia": "Riot Forge y Digital Sun. The Mageseeker FAQ. Fuente enlazada: web oficial del juego.",
+    "fuente": "https://www.themageseeker.com/en-gb/",
     "juegos": [
       {
-        "nombre": "The Mageseeker",
-        "observacion": "Prueba un encuentro en el que tomar un poder al rival cambia a quién te interesa atacar primero."
+        "nombre": "The Mageseeker: A League of Legends Story",
+        "observacion": "Juego al que se dedica el recurso."
+      },
+      {
+        "nombre": "League of Legends",
+        "observacion": "Universo en el que se ambienta la aventura."
+      },
+      {
+        "nombre": "Moonlighter",
+        "observacion": "Obra anterior del estudio mencionada en la presentación."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Un enemigo puede ser una fuente de hechizos.",
+      "El diseño del encuentro condiciona el uso de lo robado."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "call-of-the-sea-pistas",
@@ -3312,15 +3517,20 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "El informe reúne información para entender cómo moverse y qué esperar al entrar en la aventura.",
-    "cuerpo": "## En qué fijarte\n\nAntes de explicar un mapa entero, comprueba qué dato necesita el jugador para su siguiente paso.",
+    "cuerpo": "## Qué documenta la fuente\n\nEl décimo informe de Nintendo recoge decisiones del equipo en diseño, imagen, programación y sonido. Explica que la progresión se definió a partir de una visión común y que jugabilidad y diseño de niveles se ajustaron mutuamente durante la producción. El equipo identifica esa iteración como parte de cómo construyó un mundo interconectado sin perder el foco del recorrido.\n\n## Cómo comprobarlo\n\nDibuja una ruta antes y después de desbloquear una capacidad. Marca dónde una sala conocida ofrece una lectura nueva y qué elementos ayudan a reconocerla. El informe recoge el testimonio del equipo; la prueba con jugadores sirve para comprobar cómo se interpreta ese recorrido.",
     "referencia": "Nintendo y MercurySteam. Metroid™ Dread for the Nintendo Switch™ home gaming system | Metroid Dread Report vol. 10: To those departing for ZDR.",
     "fuente": "https://metroid.nintendo.com/dread/news/metroid-dread-report-vol-10/",
     "juegos": [
       {
         "nombre": "Metroid Dread",
-        "observacion": "Compara qué puedes deducir al ver un paso bloqueado con lo que confirmas al conseguir una nueva herramienta."
+        "observacion": "Juego al que se dedica el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Progresión y diseño de niveles se revisaron de forma iterativa.",
+      "Una habilidad puede cambiar cómo se lee una sala conocida."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "castlevania-mercurysteam-entrevista",
@@ -3363,15 +3573,20 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La página oficial presenta una aventura episódica de terror con gráficos deliberadamente austeros.",
-    "cuerpo": "## En qué fijarte\n\nEl umbral de una puerta o un sonido que queda fuera de campo te dejan imaginar algo antes de entrar.",
+    "cuerpo": "## Qué documenta la fuente\n\nThe Game Kitchen describe una aventura de terror episódica que presenta escenas y puzles con gráficos de baja resolución. La página recoge el cambio de protagonista a Dr. Wakefield en la continuación. Para estudiar su lenguaje visual conviene observar qué detalles puede leer la persona y qué parte de la escena reconstruye a partir de contexto y sonido.\n\n## Cómo comprobarlo\n\nEscoge una habitación con un objeto interactivo y registra qué se reconoce al entrar, antes de acercarse. Cambia solo el contraste de una silueta en un prototipo equivalente y comprueba si aumenta la detección sin adelantar lo que va a ocurrir.\n\nEl umbral de una puerta o un sonido que queda fuera de campo te dejan imaginar algo antes de entrar.",
     "referencia": "The Game Kitchen. The Last Door Home – The Game Kitchen.",
     "fuente": "https://thegamekitchen.com/thelastdoor/",
     "juegos": [
       {
         "nombre": "The Last Door",
-        "observacion": "Entra en una habitación y apunta qué te hace imaginar algo fuera de plano antes de verlo."
+        "observacion": "Juego al que se dedica el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La presentación visual reduce el detalle disponible.",
+      "La continuación conserva la estructura episódica e introduce otro protagonista."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "hydorah-locomalito",
@@ -3545,15 +3760,68 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La presentación reúne información del juego y de su estructura de recorrido.",
-    "cuerpo": "## En qué fijarte\n\nVolver por una ruta conocida permite concentrarse en el ritmo de los ataques. Una ruta nueva cambia la gestión del riesgo.",
+    "cuerpo": "## Qué documenta la fuente\n\nLocomalito presenta Super Hydorah como un juego de disparos horizontal con desarrollo no lineal. La ramificación da al piloto decisiones de recorrido entre fases con amenazas distintas. La página identifica también su relación con Hydorah. El interés para diseño está en cómo el mapa organiza la campaña además de lo que ocurre dentro de cada pantalla.\n\n## Cómo comprobarlo\n\nDibuja un cruce con dos destinos y marca qué puede deducir quien juega antes de decidir. Prueba qué pasa si las diferencias se comunican con nombre, icono o silueta. Al terminar pregunta si el desenlace parecía una consecuencia de elegir esa ruta.\n\nVolver por una ruta conocida permite concentrarse en el ritmo de los ataques. Una ruta nueva cambia la gestión del riesgo.",
     "referencia": "Locomalito. Super Hydorah — Locomalito.",
     "fuente": "https://locomalito.com/games/super-hydorah",
     "juegos": [
       {
         "nombre": "Super Hydorah",
-        "observacion": "Compara una ruta conocida con una nueva y distingue qué depende de tu memoria y qué exige reaccionar en el momento."
+        "observacion": "Juego al que se dedica el recurso."
+      },
+      {
+        "nombre": "Hydorah",
+        "observacion": "Juego anterior del que parte Super Hydorah."
+      },
+      {
+        "nombre": "Gradius",
+        "observacion": "Referencia citada por Locomalito entre sus influencias."
+      },
+      {
+        "nombre": "R-Type",
+        "observacion": "Referencia citada por Locomalito entre sus influencias."
+      },
+      {
+        "nombre": "Darius",
+        "observacion": "Referencia citada por Locomalito entre sus influencias."
+      },
+      {
+        "nombre": "Turrican",
+        "observacion": "Referencia citada por Locomalito entre sus influencias."
+      },
+      {
+        "nombre": "Enforcer",
+        "observacion": "Referencia citada por Locomalito entre sus influencias."
+      },
+      {
+        "nombre": "Hellfire",
+        "observacion": "Referencia citada por Locomalito entre sus influencias."
+      },
+      {
+        "nombre": "X-Multiply",
+        "observacion": "Referencia citada por Locomalito entre sus influencias."
+      },
+      {
+        "nombre": "Guardian",
+        "observacion": "Referencia citada por Locomalito entre sus influencias."
+      },
+      {
+        "nombre": "Hydefos",
+        "observacion": "Referencia citada por Locomalito entre sus influencias."
+      },
+      {
+        "nombre": "Armalyte",
+        "observacion": "Referencia citada por Locomalito entre sus influencias."
+      },
+      {
+        "nombre": "Space Manbow",
+        "observacion": "Referencia citada por Locomalito entre sus influencias."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Los cruces permiten alterar el recorrido de la campaña.",
+      "La dificultad de un tramo también depende de cómo se llega a él."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "metroid-dread-emmi",
@@ -3579,15 +3847,20 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La ficha oficial presenta una aventura en la que las habilidades abren formas de recorrer el mundo.",
-    "cuerpo": "## En qué fijarte\n\nRegistra cuándo cambia el espacio visible y cuándo el movimiento permite hacer algo que antes no podías.",
-    "referencia": "Devolver Digital y Nomada Studio. GRIS.",
-    "fuente": "https://www.devolverdigital.com/games/gris",
+    "cuerpo": "## Qué documenta la fuente\n\nLa página de Nomada Studio y Devolver en Steam vincula el viaje de Gris con un vestido que le concede habilidades para recorrer su mundo. La ficha describe puzles ligeros, plataformas y retos opcionales, además de una presentación apoyada en arte y animación. La descripción vincula el avance narrativo y las nuevas posibilidades de movimiento.\n\n## Cómo comprobarlo\n\nObserva una transición en la que se adquiere una habilidad y anota qué cambio visible permite reconocer dónde usarla. Si estás estudiando el color, contrasta una captura anterior y otra posterior y registra si la geometría o la animación aportan la misma información.\n\nRegistra cuándo cambia el espacio visible y cuándo el movimiento permite hacer algo que antes no podías.",
+    "referencia": "Devolver Digital y Nomada Studio. GRIS. Fuente enlazada: página del juego en Steam.",
+    "fuente": "https://store.steampowered.com/app/683320/GRIS/",
     "juegos": [
       {
         "nombre": "GRIS",
-        "observacion": "Compara qué acciones puedes hacer al principio y qué sensaciones cambian cuando una zona recupera el color."
+        "observacion": "Juego al que se dedica el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Las capacidades del vestido permiten recorrer nuevas partes del mundo.",
+      "La relación exacta entre color y movimiento se puede observar en partida."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "cosmic-wheel-devolver-cartas",
@@ -3596,15 +3869,24 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La ficha oficial explica que la protagonista puede diseñar su propia baraja y usarla en la historia.",
-    "cuerpo": "## En qué fijarte\n\nUna elección hecha al diseñar la baraja puede volver mucho después, cuando ya no puedes cambiar el resultado de esa decisión.",
-    "referencia": "Devolver Digital y Deconstructeam. Cosmic Wheel Sisterhood.",
-    "fuente": "https://www.devolverdigital.com/games/cosmic-wheel-sisterhood",
+    "cuerpo": "## Qué documenta la fuente\n\nLa presentación sitúa a Fortuna, una adivina exiliada, ante la posibilidad de construir una baraja propia. El juego integra la creación de cartas con lecturas y conversaciones que afectan a su relación con una sociedad de brujas. La baraja tiene un papel en la historia que va más allá de coleccionar ilustraciones.\n\n## Cómo comprobarlo\n\nDurante una lectura, registra qué parte de la decisión procede de la carta obtenida y qué parte de la interpretación que puede escoger la persona. Dibuja un ejemplo desde la creación de una carta hasta una situación en la que usarla permita expresar una intención.\n\nUna elección hecha al diseñar la baraja puede volver mucho después, cuando ya no puedes cambiar el resultado de esa decisión.",
+    "referencia": "Devolver Digital y Deconstructeam. Cosmic Wheel Sisterhood. Fuente enlazada: página del juego en Steam.",
+    "fuente": "https://store.steampowered.com/app/1340480/The_Cosmic_Wheel_Sisterhood/",
     "juegos": [
       {
         "nombre": "The Cosmic Wheel Sisterhood",
-        "observacion": "Separa qué eliges al construir la carta y qué tienes que decidir cuando aparece en una lectura."
+        "observacion": "Juego al que se dedica el recurso."
+      },
+      {
+        "nombre": "The Red Strings Club",
+        "observacion": "Obra anterior del estudio mencionada en la presentación."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La jugadora crea su propia baraja.",
+      "La lectura conecta cartas y decisiones narrativas."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "cataclismo-fortaleza-editor",
@@ -3613,15 +3895,20 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "El editor presenta un juego de fortificaciones construidas pieza a pieza, con gestión de recursos y defensa.",
-    "cuerpo": "## En qué fijarte\n\nUna defensa ocupa sitio además de costar recursos. Comprueba si su posición puede entorpecer el recorrido que te da una salida.",
+    "cuerpo": "## Qué documenta la fuente\n\nHooded Horse presenta fortificaciones construidas con piezas que se pueden combinar y defender cuando llegan oleadas de enemigos. El editor de niveles amplía el uso del mismo vocabulario de construcción: permite plantear otros terrenos y retos. El acceso a recursos y las rutas de ataque condicionan el valor de una fortaleza.\n\n## Cómo comprobarlo\n\nPrepara dos escenarios con los mismos materiales y cambia la anchura del acceso. Revisa qué parte del muro se refuerza primero y cómo cambia la defensa al perder una sección. Observa si el terreno comunica por dónde merece la pena empezar a construir.\n\nUna defensa ocupa sitio además de costar recursos. Comprueba si su posición puede entorpecer el recorrido que te da una salida.",
     "referencia": "Hooded Horse y Digital Sun. Cataclismo | Hooded Horse.",
     "fuente": "https://hoodedhorse.com/games/cataclismo",
     "juegos": [
       {
         "nombre": "Cataclismo",
-        "observacion": "Compara una defensa alta con una ancha y apunta qué rutas protege cada una."
+        "observacion": "Juego al que se dedica el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La fortificación se monta con piezas combinables.",
+      "El terreno y las oleadas delimitan el problema defensivo."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "mail-mole-movimiento",
@@ -3630,15 +3917,20 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La ficha oficial presenta un plataformas 3D con un topo capaz de moverse bajo tierra.",
-    "cuerpo": "## En qué fijarte\n\nPrueba qué señal indica dónde saldrá el topo cuando el tramo desde arriba no es visible.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa presentación identifica a Molty como un topo cartero que atraviesa Carrotland para resolver una avería. Enterrarse forma parte de su movimiento y los recorridos incluyen obstáculos de plataformas. Peaceful Plaza funciona como zona central. La página ofrece una descripción general y deja a la partida explicar los tiempos y límites de cada acción.\n\n## Cómo comprobarlo\n\nTraza un salto desde el punto en que se lee el destino hasta el lugar donde se aterriza. Observa si el movimiento bajo tierra cambia qué señales permiten orientarse. En una variante, adelanta la indicación de salida y compara cuántos intentos hacen falta para entender el recorrido.",
     "referencia": "Talpa Games, Undercoders y Steam. Mail Mole + 'Xpress Deliveries on Steam.",
     "fuente": "https://store.steampowered.com/app/1273540/Mail_Mole",
     "juegos": [
       {
         "nombre": "Mail Mole",
-        "observacion": "Compara un tramo lineal con uno que pida corregir la dirección después de tomar impulso."
+        "observacion": "Juego al que se dedica el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "El movimiento bajo tierra forma parte del plataformas.",
+      "Peaceful Plaza funciona como centro del recorrido."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "endling-supervivencia-familia",
@@ -3647,15 +3939,20 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La ficha describe una aventura de supervivencia desde el punto de vista de una madre zorro.",
-    "cuerpo": "## En qué fijarte\n\nAnota qué consume más margen, si el tiempo para explorar, la distancia hasta el refugio o la falta de alimento.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa ficha presenta a una madre zorro que busca alimentar y proteger a sus crías en un entorno degradado. La búsqueda de comida y los peligros del recorrido afectan al grupo. Conforme avanza la aventura, la supervivencia adquiere un componente de planificación: importa dónde buscar y cómo regresar con las crías.\n\n## Cómo comprobarlo\n\nDibuja un itinerario corto y uno largo con cantidades distintas de alimento disponible. Registra si quien juega evalúa distancia, seguridad y estado de las crías antes de salir. La página fundamenta la premisa y las actividades generales; el balance entre esas alternativas se observa en partidas.\n\nAnota qué consume más margen, si el tiempo para explorar, la distancia hasta el refugio o la falta de alimento.",
     "referencia": "Herobeat Studios y HandyGames. Endling - Extinction is Forever on Steam.",
     "fuente": "https://store.steampowered.com/app/898890/Endling_Extinction_is_Forever/",
     "juegos": [
       {
         "nombre": "Endling: Extinction is Forever",
-        "observacion": "Anota qué cambia en tu ruta cuando vuelve a faltar comida y tienes que regresar a un lugar seguro."
+        "observacion": "Juego al que se dedica el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "El alimento interesa por su efecto sobre las crías.",
+      "Distancia y peligro compiten con la búsqueda de recursos."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "souldiers-clases",
@@ -3664,15 +3961,20 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La ficha oficial presenta clases con formas distintas de afrontar el combate y los recorridos.",
-    "cuerpo": "## En qué fijarte\n\nUsa una misma sala para observar qué herramientas ganan valor cerca del enemigo y cuáles abren opciones antes de acercarte.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa descripción del juego presenta al explorador, al arquero y al hechicero como clases jugables. Su elección cambia cómo se afrontan los encuentros, dentro de una aventura que también propone puzles, saltos y un repertorio de movimiento que crece durante el viaje. La página comercial identifica estas piezas pero ofrece poco detalle sobre el equilibrio de cada clase.\n\n## Cómo comprobarlo\n\nCompara cómo resuelve cada clase el mismo grupo de enemigos. Anota cuándo entra en su radio de ataque, cuánto espacio necesita y qué errores puede corregir. Después prueba si el escenario ofrece distancias y rutas que permitan usar esas diferencias de forma comprensible.",
     "referencia": "Retro Forge y Dear Villagers. Souldiers on Steam.",
     "fuente": "https://store.steampowered.com/app/1419160",
     "juegos": [
       {
         "nombre": "Souldiers",
-        "observacion": "Prueba cómo abordarías un mismo encuentro con dos clases y qué recurso protegerías en cada caso."
+        "observacion": "Juego al que se dedica el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Explorador, arquero y hechicero ofrecen opciones distintas.",
+      "El repertorio de movimiento se amplía durante el recorrido."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "american-arcadia-perspectivas",
@@ -3681,15 +3983,24 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La ficha describe dos personajes con perspectivas y formas de interacción diferentes.",
-    "cuerpo": "## En qué fijarte\n\nAl cambiar de protagonista, comprueba si la nueva perspectiva responde a una pregunta que seguía abierta.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa descripción de Steam presenta a Trevor atravesando Arcadia en secciones de plataformas de perspectiva lateral y a Angela actuando en primera persona. La combinación permite que una parte de la huida ocurra físicamente en el escenario y otra dependa de lo que la persona que intenta ayudar puede hacer desde fuera. La página también menciona la obra anterior del estudio.\n\n## Cómo comprobarlo\n\nAl estudiar la transición, anota qué sabía el jugador con Trevor y qué información nueva aporta Angela. Comprueba si el cambio de personaje aclara quién puede actuar sobre el obstáculo siguiente y si los controles cambian en un momento que permite asimilarlos.",
     "referencia": "Out of the Blue y Raw Fury. American Arcadia on Steam.",
     "fuente": "https://store.steampowered.com/app/1249040/American_Arcadia/",
     "juegos": [
       {
         "nombre": "American Arcadia",
-        "observacion": "Observa qué información recibes siguiendo a Trevor y cuál solo puedes conseguir desde el otro lado."
+        "observacion": "Juego al que se dedica el recurso."
+      },
+      {
+        "nombre": "Call of the Sea",
+        "observacion": "Obra anterior del estudio mencionada en la presentación."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Cada protagonista cambia la perspectiva y la interacción.",
+      "La alternancia organiza dos partes de una misma huida."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "stone-of-madness-personajes",
@@ -3698,15 +4009,20 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La página presenta un juego de sigilo táctico con personajes que aportan habilidades y tienen vulnerabilidades.",
-    "cuerpo": "## En qué fijarte\n\nUna limitación resulta legible cuando se nota al planear la ruta, antes de que deje a un personaje sin salida.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa descripción oficial presenta cinco personajes jugables que escapan de un monasterio. Cada uno aporta capacidades y arrastra traumas o fobias que condicionan cómo puede atravesar el recinto. Elegir a quién enviar convierte el recorrido en una decisión sobre las herramientas necesarias y el coste que puede tener exponerse a ciertos estímulos.\n\n## Cómo comprobarlo\n\nDibuja una sala con un obstáculo resoluble por dos personajes y señala qué vulnerabilidad complica cada ruta. En la prueba, pregunta qué vio la persona antes de decidir y qué señal le permitió anticipar el riesgo. La página describe el sistema; su legibilidad exige observar partidas.\n\nUna limitación resulta legible cuando se nota al planear la ruta, antes de que deje a un personaje sin salida.",
     "referencia": "The Game Kitchen y Tripwire Presents. The Stone of Madness on Steam.",
     "fuente": "https://store.steampowered.com/app/1309710/The_Stone_of_Madness",
     "juegos": [
       {
         "nombre": "The Stone of Madness",
-        "observacion": "Antes de intentar una ruta, decide a quién llevarías y qué problema podría dejarlo fuera de juego."
+        "observacion": "Juego al que se dedica el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Una capacidad permite abrir opciones de ruta.",
+      "Los traumas pueden convertir esa opción en un riesgo."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "candle-luz-puzles",
@@ -3715,15 +4031,20 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La ficha del juego presenta un recurso de luz ligado al protagonista dentro de una aventura de puzles.",
-    "cuerpo": "## En qué fijarte\n\nPrueba si el jugador puede descubrir cuándo la luz revela una pista y cuándo permite actuar sobre ella.",
-    "referencia": "Teku Studios y Daedalic Entertainment. Candle on Steam.",
-    "fuente": "https://store.steampowered.com/app/420060?l=norwegian",
+    "cuerpo": "## Qué documenta la fuente\n\nLa ficha de Teku Studios describe una aventura de puzles en la que Teku debe rescatar al chamán de su tribu. Su mano funciona como una vela y la luz sirve para orientarse, descubrir pistas y afrontar obstáculos. La acción que cambia lo que se ve está así incorporada al personaje y al recorrido.\n\n## Cómo comprobarlo\n\nEn un puzle basado en iluminación, separa la tarea de encontrar dónde usar la luz de la de entender qué revela. Comprueba si la primera señal llama la atención sin resolver el enigma y si lo descubierto sigue siendo reconocible cuando se abandona el punto de observación.",
+    "referencia": "Teku Studios y Daedalic Entertainment. Candle on Steam. Fuente enlazada: página del juego en Steam.",
+    "fuente": "https://store.steampowered.com/app/420060/Candle/?l=english",
     "juegos": [
       {
         "nombre": "Candle",
-        "observacion": "Fíjate en cuándo iluminar un objeto confirma una pista y cuándo cambia lo que puedes hacer con él."
+        "observacion": "Juego al que se dedica el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La luz funciona como herramienta para resolver puzles.",
+      "Una pista visible y la interpretación de esa pista son problemas distintos."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "song-of-nunu-cooperar",
@@ -3732,15 +4053,24 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La página oficial describe una aventura que gira alrededor del viaje de Nunu y Willump.",
-    "cuerpo": "## En qué fijarte\n\nSi dos personajes colaboran, procura que el paso dé una pista sobre qué puede aportar cada uno.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa página presenta una aventura de un jugador en la que Nunu y Willump recorren el Fréljord. El viaje recurre a puzles y a acciones como escalar y deslizarse por el entorno. También sitúa su reparto en el mundo de League of Legends. El vínculo entre ambos personajes enmarca cómo se presentan los obstáculos.\n\n## Cómo comprobarlo\n\nAnota quién realiza cada acción y qué señales indican que hace falta la intervención del otro. En un prototipo, introduce una colaboración en un lugar tranquilo y pídela de nuevo durante un reto. Comprueba si la relación se reconoce en las acciones disponibles y en sus resultados.",
     "referencia": "Tequila Works y Riot Forge. Song of Nunu: A League of Legends Story on Steam.",
     "fuente": "https://store.steampowered.com/app/1333200/Song_of_Nunu_Truyn_Thuyt_Lin_Minh_Huyn_Thoi/",
     "juegos": [
       {
-        "nombre": "Song of Nunu",
-        "observacion": "Observa qué obstáculos necesitan la acción de ambos y cómo se enseña quién puede resolver cada parte."
+        "nombre": "Song of Nunu: A League of Legends Story",
+        "observacion": "Juego al que se dedica el recurso."
+      },
+      {
+        "nombre": "League of Legends",
+        "observacion": "Universo en el que se ambienta la aventura."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Es una aventura de un jugador con dos protagonistas.",
+      "La relación se comunica también mediante obstáculos compartidos."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "moonlighter-tienda-mazmorra",
@@ -3749,13 +4079,13 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La ficha presenta un ciclo en el que lo que recoges en la mazmorra puede acabar a la venta en el pueblo.",
-    "cuerpo": "## En qué fijarte\n\nCompara la decisión de recoger con la decisión de poner precio. Las dos miran el mismo objeto con información distinta.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa ficha oficial describe las dos ocupaciones de Will: atender la tienda y explorar mazmorras. El jugador pone precio a los objetos, gestiona reservas y también puede usar recursos para fabricar equipo. La decisión sobre el botín tiene efectos en ambas partes del ciclo. Rynoka reúne otras formas de invertir las ganancias.\n\n## Cómo comprobarlo\n\nObserva qué piezas conserva quien juega al llegar al pueblo y pregunta para qué cree que las necesitará. Compara cuándo aprende un precio razonable y cuándo entiende qué objetos conviene reservar para mejorar el equipo. Son dos aprendizajes que pueden apoyarse en señales diferentes.\n\nCompara la decisión de recoger con la decisión de poner precio. Las dos miran el mismo objeto con información distinta.",
     "referencia": "Digital Sun y 11 bit studios. Moonlighter on Steam.",
     "fuente": "https://store.steampowered.com/app/606150/Moonlighter/",
     "juegos": [
       {
         "nombre": "Moonlighter",
-        "observacion": "Sigue un objeto desde la recogida hasta el escaparate y anota cuándo cambia el valor que le das."
+        "observacion": "Juego al que se dedica el recurso."
       }
     ],
     "figuras": [
@@ -3764,7 +4094,12 @@
         "alt": "Arte o imagen editorial de Moonlighter",
         "pie": "Imagen publicada junto al recurso de Digital Sun y 11 bit studios."
       }
-    ]
+    ],
+    "puntosClave": [
+      "El botín puede venderse o reservarse para fabricar.",
+      "La tienda y las mazmorras comparten la economía."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "moonlighter-2-botin-precio",
@@ -3773,13 +4108,13 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La tienda oficial presenta la secuela y su combinación de aventura, inventario y negocio.",
-    "cuerpo": "## En qué fijarte\n\nEl hueco de inventario pesa más cuando aún tienes que salir con lo que llevas. Anota cuándo cambia esa valoración.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa ficha de Steam combina expediciones y gestión de tienda. El botín recuperado en las incursiones pasa a una segunda fase en la que se expone y vende. De ese modo una pieza ocupa espacio y también representa ingresos posibles. La página comercial presenta el ciclo general, así que los precios y reglas concretas requieren observar la versión elegida.\n\n## Cómo comprobarlo\n\nCompara dos inventarios con objetos de tamaños y valores distintos. Marca la decisión de qué llevar y registra qué información de la tienda habría cambiado esa elección. Prueba si la respuesta de los clientes ayuda a corregir una estimación para la próxima expedición.",
     "referencia": "Digital Sun y 11 bit studios. Moonlighter 2: The Endless Vault on Steam.",
     "fuente": "https://store.steampowered.com/app/2350790/Moonlighter_2_The_Endless_Vault/",
     "juegos": [
       {
         "nombre": "Moonlighter 2: The Endless Vault",
-        "observacion": "Compara dos piezas de botín que compitan por espacio y explica qué información necesitas para escoger."
+        "observacion": "Juego al que se dedica el recurso."
       }
     ],
     "figuras": [
@@ -3788,7 +4123,12 @@
         "alt": "Arte o imagen editorial de Moonlighter 2: The Endless Vault",
         "pie": "Imagen publicada junto al recurso de Digital Sun y 11 bit studios."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La expedición alimenta la tienda.",
+      "Lo que merece espacio en el inventario depende también de la venta posterior."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "blades-of-fire-forja",
@@ -3797,15 +4137,20 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La ficha oficial presenta la forja de armas como parte de las decisiones de combate.",
-    "cuerpo": "## En qué fijarte\n\nUn atributo de forja cobra sentido cuando puedes relacionarlo con un cambio que se note al usar el arma.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa ficha presenta la forja como una elección que determina el comportamiento del arma. Propone pensar la herramienta en relación con los enemigos y con el combate, incluida la parte del cuerpo a la que se dirige el ataque. Esto sitúa una parte del aprendizaje antes del encuentro, cuando el jugador todavía está imaginando qué necesitará.\n\n## Cómo comprobarlo\n\nForja dos armas con respuestas distintas para la misma amenaza y observa si la descripción de sus propiedades permite anticipar qué ataques funcionan. Al acabar, pregunta qué decisión tomada en el yunque cambiaría quien juega y en qué indicio del combate se apoya.\n\nUn atributo de forja cobra sentido cuando puedes relacionarlo con un cambio que se note al usar el arma.",
     "referencia": "MercurySteam y 505 Games. Blades of Fire on Steam.",
     "fuente": "https://store.steampowered.com/app/2091020/Blades_of_Fire/",
     "juegos": [
       {
         "nombre": "Blades of Fire",
-        "observacion": "Antes de cambiar de arma, anota qué esperas ganar frente a un enemigo específico."
+        "observacion": "Juego al que se dedica el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La forja configura el comportamiento del arma.",
+      "La elección se puede evaluar frente a una amenaza concreta."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "temtem-combate-y-recursos",
@@ -3814,15 +4159,20 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La ficha presenta un juego de captura y combates por turnos con equipos de criaturas.",
-    "cuerpo": "## En qué fijarte\n\nCompara una acción que ahorra margen para el siguiente turno con la que resuelve mejor el problema inmediato.",
+    "cuerpo": "## Qué documenta la fuente\n\nSteam presenta una campaña por seis islas con captura de criaturas y combate por turnos. Los equipos que se llevan a los encuentros condicionan las opciones disponibles. La página también distingue la aventura cooperativa y el juego competitivo. Son contextos en los que puede cambiar qué decisiones de preparación y qué información hacen falta.\n\n## Cómo comprobarlo\n\nCompara una primera partida de campaña y un duelo para ver qué información se consulta antes de confirmar el turno. Anota si la persona intenta repartir funciones entre criaturas y si entiende las consecuencias de sustituir una. Usa la ficha como descripción y confirma las reglas concretas en juego.",
     "referencia": "Crema y Humble Games. Temtem on Steam.",
     "fuente": "https://store.steampowered.com/app/745920/Temtem",
     "juegos": [
       {
         "nombre": "Temtem",
-        "observacion": "Fíjate en qué haces cuando la opción más fuerte ahora puede dejarte sin margen en el turno siguiente."
+        "observacion": "Juego al que se dedica el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La composición del equipo condiciona las opciones del turno.",
+      "Campaña y competición son contextos distintos."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "unmetal-informacion-sigilo",
@@ -3831,15 +4181,20 @@
     "formato": "Documentación",
     "idioma": "Inglés",
     "resumen": "La presentación sitúa el juego entre el sigilo, la aventura y la comedia.",
-    "cuerpo": "## En qué fijarte\n\nUn chiste puede funcionar durante un encuentro si puedes leer la información que necesitas para esquivar al guardia antes de que termine.",
+    "cuerpo": "## Qué documenta la fuente\n\nLa página describe una aventura de sigilo en dos dimensiones que mezcla infiltración y humor. Jesse Fox escapa de una base militar y la presentación lo sitúa buscando equipo, evitando a los enemigos y resolviendo obstáculos. También menciona que puede utilizar la información del entorno a su favor.\n\n## Cómo comprobarlo\n\nObserva un tramo con una patrulla y lista qué sabe Jesse antes de cruzar y qué información obtiene al acercarse. Comprueba qué cambios de sonido, posición o animación permiten reconstruir el motivo de una detección. La página sitúa el sistema; el detalle de las reglas se observa jugando.\n\nUn chiste puede funcionar durante un encuentro si puedes leer la información que necesitas para esquivar al guardia antes de que termine.",
     "referencia": "UnEpic Fran y Versus Evil. UnMetal on Steam.",
     "fuente": "https://store.steampowered.com/app/1203710/UnMetal/",
     "juegos": [
       {
         "nombre": "UnMetal",
-        "observacion": "En una sala con guardias, separa qué información usas para moverte de qué elementos construyen el chiste."
+        "observacion": "Juego al que se dedica el recurso."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La infiltración se combina con puzles y comedia.",
+      "Identificar la causa de una detección permite ajustar el siguiente intento."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "godot-demo-dynamic-tilemap-layers",
@@ -4128,9 +4483,15 @@
     "formato": "Documentación",
     "idioma": "en",
     "resumen": "Separa los estados visuales del personaje con Unity 6.",
-    "cuerpo": "## Qué puedes probar\n\nEn un plataformas, prueba a pasar de caída a aterrizaje y de ahí a salto otra vez. Comprueba si las transiciones representan el estado real del personaje cuando pulsas deprisa.",
+    "cuerpo": "## Qué documenta la fuente\n\nEl componente Animator de Unity 6 aplica animaciones a un objeto mediante un controlador y, cuando corresponde, un Avatar. Sus opciones incluyen movimiento de raíz, forma de actualizar la animación y comportamiento fuera de cámara. Estas decisiones afectan a cómo se sincronizan la representación y el desplazamiento del personaje.\n\n## Cómo comprobarlo\n\nPrueba un ataque con movimiento de raíz activado y desactivado y registra el desplazamiento y el momento del contacto. Repite cuando el personaje vuelve a entrar en cámara y verifica si la postura visible sigue coherente con lo que ha ocurrido en la simulación.\n\nEn un plataformas, prueba a pasar de caída a aterrizaje y de ahí a salto otra vez. Comprueba si las transiciones representan el estado real del personaje cuando pulsas deprisa.\n\n## Juegos mencionados\n\nLa referencia utiliza ejemplos técnicos y no identifica un videojuego como caso de estudio.",
     "referencia": "Unity Technologies. Manual de Unity 6.0, Animator.",
-    "fuente": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-Animator.html"
+    "fuente": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-Animator.html",
+    "puntosClave": [
+      "Animator aplica un controlador y puede usar un Avatar.",
+      "El movimiento de raíz afecta a la relación entre animación y desplazamiento."
+    ],
+    "juegos": [],
+    "juegosAnalizados": true
   },
   {
     "id": "unity-6-manual-audiomixer",
@@ -4139,9 +4500,15 @@
     "formato": "Documentación",
     "idioma": "en",
     "resumen": "Agrupa sonidos por función con Unity 6.",
-    "cuerpo": "## Qué puedes probar\n\nEn una escena de combate, separa voces, música y efectos en grupos. Baja los efectos y comprueba si aún oyes las señales que necesitas para esquivar.",
+    "cuerpo": "## Qué documenta la fuente\n\nEl Audio Mixer de Unity 6 organiza las señales en grupos y permite mezclar, procesar y encaminar cada grupo. Los controles de solo, silencio y bypass sirven para aislar una parte de la mezcla durante el diagnóstico. El manual también describe los snapshots, que conservan valores de la mezcla para recuperarlos en otro momento.\n\n## Cómo comprobarlo\n\nAgrupa efectos por función y comprueba el recorrido de una señal antes de añadir procesamiento. Guarda un estado normal y otro para una pausa. Reproduce un aviso breve mientras cambias de estado y comprueba que las voces y confirmaciones siguen siendo inteligibles con el volumen elegido.\n\n## Juegos mencionados\n\nLa referencia utiliza ejemplos técnicos y no identifica un videojuego como caso de estudio.",
     "referencia": "Unity Technologies. Manual de Unity 6.0, AudioMixer.",
-    "fuente": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-AudioMixer.html"
+    "fuente": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-AudioMixer.html",
+    "puntosClave": [
+      "Los grupos permiten aislar capas de sonido.",
+      "Un snapshot conserva un estado de la mezcla."
+    ],
+    "juegos": [],
+    "juegosAnalizados": true
   },
   {
     "id": "unity-6-manual-tilemap",
@@ -4150,9 +4517,15 @@
     "formato": "Documentación",
     "idioma": "en",
     "resumen": "Organiza un nivel 2D por capas con Unity 6.",
-    "cuerpo": "## Qué puedes probar\n\nEn un prototipo de exploración, separa decoración y suelo transitable. Cambia el aspecto de una sala y revisa que sus colisiones y recorridos sigan intactos.",
+    "cuerpo": "## Qué documenta la fuente\n\nTilemap almacena baldosas localizadas en una rejilla y ofrece datos a componentes que las muestran o generan colisiones. La documentación de Unity 6 permite entender la separación entre las celdas editadas y la representación del escenario. Un nivel puede usar mapas distintos para decoración, recorrido y paredes.\n\n## Cómo comprobarlo\n\nCrea una celda visible sin colisión y otra con colisión en una capa separada. Prueba el contacto en los bordes y cambia una pieza sin repintar el fondo. La prueba ayuda a detectar cuándo un error de aspecto procede de la capa visual y cuándo la geometría jugable es la que falla.\n\nEn un prototipo de exploración, separa decoración y suelo transitable. Cambia el aspecto de una sala y revisa que sus colisiones y recorridos sigan intactos.\n\n## Juegos mencionados\n\nLa referencia utiliza ejemplos técnicos y no identifica un videojuego como caso de estudio.",
     "referencia": "Unity Technologies. Manual de Unity 6.0, Tilemap.",
-    "fuente": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-Tilemap.html"
+    "fuente": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-Tilemap.html",
+    "puntosClave": [
+      "La rejilla almacena posiciones de baldosas.",
+      "La representación visual y la colisión pueden gestionarse por capas."
+    ],
+    "juegos": [],
+    "juegosAnalizados": true
   },
   {
     "id": "unity-6-manual-lodgroup",
@@ -4161,9 +4534,15 @@
     "formato": "Documentación",
     "idioma": "en",
     "resumen": "Conserva las siluetas importantes al cambiar de detalle con Unity 6.",
-    "cuerpo": "## Qué puedes probar\n\nEn un nivel 3D, recorre una ruta desde la que se ve la salida a distancia. Comprueba si el cambio de modelo mantiene reconocible la silueta de esa referencia.",
+    "cuerpo": "## Qué documenta la fuente\n\nLOD Group asocia un conjunto de renderizadores a cada nivel de detalle y selecciona el nivel según el tamaño relativo en pantalla. El manual de Unity 6 explica cómo configurar umbrales y vincular el objeto que aporta cada malla. El cambio visual puede modificar la silueta de elementos que también orientan al jugador.\n\n## Cómo comprobarlo\n\nPrueba los umbrales con la cámara real y desde los caminos previstos. Marca el punto en que una torre o una entrada deja de distinguirse. Compara los fotogramas alrededor de la transición y reserva una silueta reconocible para los hitos que cumplan una función de navegación.\n\nEn un nivel 3D, recorre una ruta desde la que se ve la salida a distancia. Comprueba si el cambio de modelo mantiene reconocible la silueta de esa referencia.\n\n## Juegos mencionados\n\nLa referencia utiliza ejemplos técnicos y no identifica un videojuego como caso de estudio.",
     "referencia": "Unity Technologies. Manual de Unity 6.0, LODGroup.",
-    "fuente": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-LODGroup.html"
+    "fuente": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-LODGroup.html",
+    "puntosClave": [
+      "El nivel de detalle depende del tamaño en pantalla.",
+      "Una silueta puede ser también una señal de orientación."
+    ],
+    "juegos": [],
+    "juegosAnalizados": true
   },
   {
     "id": "blasphemous-doblaje-stir-of-dawn",

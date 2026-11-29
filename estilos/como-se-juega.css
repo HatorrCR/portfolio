@@ -1102,3 +1102,12 @@ body { padding-bottom: 60px; }
 [data-tema="oscuro"] .ruta-inicio[data-area-diseno="dificultad"] { --tema-fondo: #3d2b40; --tema-acento: #edc2e2; --tema-linea: #775977; }
 @media (max-width: 840px) { .rutas-inicio { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 540px) { .rutas-inicio { grid-template-columns: minmax(0, 1fr); } }
+
+.leyenda-conceptos { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 0 0 1rem; }
+.leyenda-conceptos li { padding: .2rem .65rem; border: 1px solid var(--tema-linea); border-inline-start: 4px solid var(--tema-acento); background: var(--tema-fondo); }
+.grupo-conceptos { padding-block: .9rem; border-block-start: 2px solid var(--tema-linea); }
+.grupo-conceptos > h3 { color: var(--tema-acento); font-size: clamp(1.25rem, 3vw, 1.8rem); }
+.grupo-conceptos > h4 { margin: 1rem 0 .45rem; }
+.grupo-conceptos > .archivo-guias { margin-block: .55rem .9rem; }
+[data-area-diseno="aprendizaje"] { --tema-fondo: #f3ead3; --tema-panel: #fbf4df; --tema-acento: #72520c; --tema-linea: #b6a076; }
+[data-tema="oscuro"] [data-area-diseno="aprendizaje"] { --tema-fondo: #3d3523; --tema-panel: #332c1c; --tema-acento: #eed098; --tema-linea: #7c6a4a; }

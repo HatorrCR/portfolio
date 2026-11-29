@@ -3340,7 +3340,7 @@ async function loadCatalog() {
   if (sectionKey === 'creativos') {
     document.querySelector('.portada').hidden = true;
     document.querySelector('#novedades').hidden = true;
-    document.querySelector('#titulo-catalogo').textContent = 'Creativos de la industria';
+    document.querySelector('#titulo-catalogo').textContent = 'Desarrolladores';
     search.form.hidden = true;
     status.hidden = true;
     const sections = document.querySelector('#secciones');
@@ -3439,7 +3439,7 @@ async function loadCatalog() {
   if (creatorSection) {
     sections.hidden = false;
     sections.setAttribute('aria-label', 'Navegación de la colección');
-    sections.append(link('Volver a Creativos de la industria', '?seccion=creativos#catalogo'));
+    sections.append(link('Volver a Desarrolladores', '?seccion=creativos#catalogo'));
     sections.append(link('Leer la ficha general de la serie', creatorUrl(creatorSection) + '&' + new URLSearchParams({lectura: creatorSection.general})));
     const total = document.querySelector('#biblioteca-total');
     total.textContent = relevant.length + ' episodios · ' + relevant.filter(entry => entry.revisado).length + ' fichas revisadas';
@@ -3519,9 +3519,17 @@ async function loadCatalog() {
       shelfCards.set(book, formats);
       sections.append(book);
     }
-    const creatorCard = link('Creativos de la industria', '?seccion=creativos#catalogo');
+    const creatorCard = link('', '?seccion=creativos#catalogo');
     creatorCard.className = 'lomo-coleccion lomo-creativos';
+    const creatorCount = element('span', '');
+    creatorCard.append(element('strong', 'Desarrolladores'), creatorCount);
     sections.append(creatorCard);
+    Promise.all(creatorCollections.map(loadCreatorEntries))
+      .then(collections => {
+        const total = collections.reduce((sum, entries) => sum + entries.length, 0);
+        creatorCount.textContent = total + (total === 1 ? ' ficha' : ' fichas');
+      })
+      .catch(() => {});
     languageFilter.addEventListener('change', refresh);
     clear.addEventListener('click', () => {
       activeCollection = null;

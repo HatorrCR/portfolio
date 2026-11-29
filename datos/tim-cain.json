@@ -1,0 +1,534 @@
+[
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-general",
+    "titulo": "Tim Cain y el diseño de juegos de rol",
+    "tema": "Diseño de sistemas",
+    "formato": "Serie",
+    "resumen": "Una colección de vídeos y charlas de Tim Cain sobre sistemas, elecciones y producción de RPG.",
+    "cuerpo": "Cain cuenta cómo se hicieron juegos como Fallout, Arcanum y The Outer Worlds y dedica otros vídeos a problemas concretos de diseño. Para estudiar sistemas, la colección reúne su explicación de los pilares y el paso de GURPS a SPECIAL. Para estudiar misiones, enlaza decisiones con consecuencias y formas de dar al jugador varias vías de resolución.\n\nLa selección inicial prioriza episodios de diseño y testimonios de desarrollo del canal, con una charla de GDC y una entrevista como recursos complementarios.",
+    "puntosClave": [
+      "Las reglas de un RPG pueden abrir alternativas que una misión no enumera.",
+      "Los casos de producción permiten comparar un diseño inicial con lo que llegó al público."
+    ],
+    "juegos": [
+      {
+        "nombre": "Fallout",
+        "observacion": "Proyecto tratado en la colección."
+      },
+      {
+        "nombre": "Arcanum",
+        "observacion": "Proyecto tratado en la colección."
+      },
+      {
+        "nombre": "The Outer Worlds",
+        "observacion": "Proyecto tratado en la colección."
+      }
+    ],
+    "fuente": "https://www.youtube.com/@CainOnGames",
+    "referencia": "Timothy Cain · Cain on Games"
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-n7b7lfxbz9m",
+    "tema": "Diseño de sistemas",
+    "titulo": "Cómo escribir pilares de diseño",
+    "formato": "Vídeo",
+    "resumen": "Cain explica qué debe expresar un pilar y cómo usarlo para decidir qué entra en un proyecto.",
+    "cuerpo": "Compara ejemplos de Fallout, Arcanum y The Outer Worlds, de modo que un mismo método se puede ver aplicado a juegos con objetivos distintos.",
+    "puntosClave": [
+      "Formula cada pilar como un criterio que permita decidir.",
+      "Comprueba que el equipo pueda aplicarlo a una propuesta concreta."
+    ],
+    "juegos": [
+      {
+        "nombre": "Fallout",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "Arcanum",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "The Outer Worlds",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=N7b7LFXBZ9M",
+    "video": "https://www.youtube.com/watch?v=N7b7LFXBZ9M",
+    "referencia": "Timothy Cain · Cain on Games",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-vlkksy6casu",
+    "tema": "Misiones y consecuencias",
+    "titulo": "Diseñar misiones con varias soluciones",
+    "formato": "Vídeo",
+    "resumen": "Cain usa un caso de Fallout para explicar que algunas soluciones nacen de las reglas que ya existen.",
+    "cuerpo": "Un diseñador puede preparar resultados específicos y también dejar espacio para que el jugador combine sistemas. El interés está en qué situaciones acepta el juego como válidas al llegar a una meta.",
+    "puntosClave": [
+      "Distingue las soluciones escritas de las que surgen de reglas compartidas.",
+      "Prueba qué ocurre si el jugador llega al objetivo por un camino imprevisto."
+    ],
+    "juegos": [
+      {
+        "nombre": "Fallout",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "Arcanum",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=vlkksy6casU",
+    "video": "https://www.youtube.com/watch?v=vlkksy6casU",
+    "referencia": "Timothy Cain · Cain on Games",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-j7jkji21s2c",
+    "tema": "Misiones y consecuencias",
+    "titulo": "Cómo anticipar las consecuencias de una decisión",
+    "formato": "Vídeo",
+    "resumen": "Cain examina formas de dar pistas sobre las consecuencias antes de que el jugador actúe.",
+    "cuerpo": "El vídeo enlaza esta idea con las misiones de varias soluciones y con la respuesta del mundo. Anticipar que una opción implica un coste permite elegir con intención, incluso si el desenlace exacto queda abierto.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "puntosClave": [
+      "Identifica qué necesita saber el jugador para tomar la decisión.",
+      "Distingue una pista previa de la explicación posterior al resultado."
+    ],
+    "juegos": [],
+    "fuente": "https://www.youtube.com/watch?v=J7jkJi21S2c",
+    "video": "https://www.youtube.com/watch?v=J7jkJi21S2c",
+    "referencia": "Timothy Cain · Cain on Games",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-ooj6cddfyiu",
+    "tema": "Misiones y consecuencias",
+    "titulo": "Cuánta agencia puede dar un juego al jugador",
+    "formato": "Vídeo",
+    "resumen": "Cain presenta la agencia como un continuo y comenta qué le gusta incluir en sus juegos.",
+    "cuerpo": "La pregunta sirve para examinar cuánto puede decidir una persona y dónde esas decisiones se vuelven visibles, desde el modo de resolver una situación hasta el rumbo que toma la partida.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "puntosClave": [
+      "Define qué puede cambiar el jugador con sus decisiones.",
+      "Comprueba dónde se hace perceptible ese cambio."
+    ],
+    "juegos": [],
+    "fuente": "https://www.youtube.com/watch?v=OoJ6CDDfYiU",
+    "video": "https://www.youtube.com/watch?v=OoJ6CDDfYiU",
+    "referencia": "Timothy Cain · Cain on Games",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-wco4n6nmxoo",
+    "tema": "Misiones y consecuencias",
+    "titulo": "Narración y agencia en un RPG",
+    "formato": "Vídeo",
+    "resumen": "Cain plantea una decisión temprana de diseño de un RPG de ordenador: qué prioridad dar a contar una historia y cuál a la libertad del jugador.",
+    "cuerpo": "Relaciona el problema con la no linealidad y con las reglas que abren o cierran tramos narrativos.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "puntosClave": [
+      "Determina qué momentos necesitan una secuencia fija.",
+      "Señala qué partes del relato pueden responder a la elección."
+    ],
+    "juegos": [],
+    "fuente": "https://www.youtube.com/watch?v=WCO4n6nMXOo",
+    "video": "https://www.youtube.com/watch?v=WCO4n6nMXOo",
+    "referencia": "Timothy Cain · Cain on Games",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-u0pjn3jpujq",
+    "tema": "Misiones y consecuencias",
+    "titulo": "El origen de la reactividad en los RPG de Cain",
+    "formato": "Vídeo",
+    "resumen": "Cain relaciona su experiencia con juegos de rol de mesa con la importancia que da a las respuestas del mundo en sus videojuegos.",
+    "cuerpo": "El punto de partida es aceptar que un jugador puede intentar algo que el diseñador no anticipó y considerar qué reglas permiten reconocer ese comportamiento.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "puntosClave": [
+      "Observa qué intentos se repiten fuera de la ruta prevista.",
+      "Comprueba si las reglas tienen una respuesta cuando cambia el orden de las acciones."
+    ],
+    "juegos": [],
+    "fuente": "https://www.youtube.com/watch?v=u0pJN3jpUjQ",
+    "video": "https://www.youtube.com/watch?v=u0pJN3jpUjQ",
+    "referencia": "Timothy Cain · Cain on Games",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-zjtctcu6voi",
+    "tema": "Misiones y consecuencias",
+    "titulo": "Implementar las escenas de epílogo",
+    "formato": "Vídeo",
+    "resumen": "Cain explica cómo hicieron diapositivas finales en varios de sus juegos.",
+    "cuerpo": "El formato permite retomar sucesos de una partida a través de una secuencia de cierre. Como lectura de diseño, conviene mirar qué estado necesita recordar el juego para poder presentar un resultado coherente al final.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "puntosClave": [
+      "Relaciona cada epílogo con el estado de la partida que lo justifica.",
+      "Prueba combinaciones de resultados antes de cerrar el montaje."
+    ],
+    "juegos": [],
+    "fuente": "https://www.youtube.com/watch?v=zjtctCu6VoI",
+    "video": "https://www.youtube.com/watch?v=zjtctCu6VoI",
+    "referencia": "Timothy Cain · Cain on Games",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-xbukdo4ik7w",
+    "tema": "Diseño de sistemas",
+    "titulo": "De dónde salieron los diálogos de baja inteligencia",
+    "formato": "Vídeo",
+    "resumen": "Cain recuerda cómo jugar a Dungeons & Dragons influyó en las opciones de conversación de personajes con poca inteligencia en Fallout.",
+    "cuerpo": "El caso conecta una decisión de creación de personaje con la forma de intervenir en una escena, y muestra que un atributo puede afectar a algo distinto del combate.",
+    "puntosClave": [
+      "Observa qué atributo cambia el vocabulario o las opciones disponibles.",
+      "Comprueba si la variante abre una forma reconocible de interpretar al personaje."
+    ],
+    "juegos": [
+      {
+        "nombre": "Fallout",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=xBUkdO4IK7w",
+    "video": "https://www.youtube.com/watch?v=xBUkdO4IK7w",
+    "referencia": "Timothy Cain · Cain on Games",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-zgxw4y-vmq4",
+    "tema": "Misiones y consecuencias",
+    "titulo": "Expresar la personalidad mediante el diálogo",
+    "formato": "Vídeo",
+    "resumen": "Cain habla de ofrecer respuestas que permitan sostener la personalidad que el jugador imagina para su personaje.",
+    "cuerpo": "Varias líneas pueden servir un propósito parecido en una conversación y diferir en cómo lo dice el personaje. El vídeo remite a su episodio sobre diálogos de baja inteligencia.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "puntosClave": [
+      "Revisa qué actitudes permite expresar cada conversación.",
+      "Comprueba si el tono de una opción se entiende antes de seleccionarla."
+    ],
+    "juegos": [],
+    "fuente": "https://www.youtube.com/watch?v=zgXW4Y-Vmq4",
+    "video": "https://www.youtube.com/watch?v=zgXW4Y-Vmq4",
+    "referencia": "Timothy Cain · Cain on Games",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-kgpwfhxibjw",
+    "tema": "Historia del desarrollo",
+    "titulo": "Cómo Fallout pasó de GURPS a SPECIAL",
+    "formato": "Vídeo",
+    "resumen": "Cain reconstruye el cambio de sistema de reglas durante el desarrollo de Fallout.",
+    "cuerpo": "Atribuye la rapidez del cambio al sistema casero de Chris Taylor y a una arquitectura modular. El caso permite observar cómo la relación entre implementación y reglas condiciona el coste de sustituir un sistema central.",
+    "puntosClave": [
+      "Identifica qué partes se apoyaban directamente en las reglas anteriores.",
+      "Conserva el contexto técnico al explicar el cambio de diseño."
+    ],
+    "juegos": [
+      {
+        "nombre": "Fallout",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=kgPwfHXiBjw",
+    "video": "https://www.youtube.com/watch?v=kgPwfHXiBjw",
+    "referencia": "Timothy Cain · Cain on Games",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-jhiabsko26u",
+    "tema": "Historia del desarrollo",
+    "titulo": "Cronología del desarrollo de Fallout",
+    "formato": "Vídeo",
+    "resumen": "Cain usa sus notas para reconstruir el desarrollo del primer Fallout.",
+    "cuerpo": "El recorrido incluye el contexto del prototipo, decisiones tempranas y recursos técnicos de la producción. El vídeo enlaza otras piezas del canal que permiten ampliar hitos concretos sin perder el orden de los acontecimientos.",
+    "puntosClave": [
+      "Sitúa cada decisión en la etapa en que ocurrió.",
+      "Consulta los recursos enlazados para ampliar los hitos técnicos."
+    ],
+    "juegos": [
+      {
+        "nombre": "Fallout",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=jHIabSKo26U",
+    "video": "https://www.youtube.com/watch?v=jHIabSKo26U",
+    "referencia": "Timothy Cain · Cain on Games",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-bnf601iobpc",
+    "tema": "Diseño de sistemas",
+    "titulo": "Qué aprendió Cain de los juegos de rol de mesa",
+    "formato": "Vídeo",
+    "resumen": "Cain conecta episodios de sus partidas de mesa con decisiones que reaparecen en sus RPG de ordenador.",
+    "cuerpo": "Cita Fallout, Arcanum y The Temple of Elemental Evil. La comparación permite seguir una influencia por los comportamientos y situaciones que reaparecen al pasar de un medio al otro.",
+    "puntosClave": [
+      "Rastrea qué experiencia de mesa motivó una decisión.",
+      "Comprueba qué hubo que adaptar al llevarla al ordenador."
+    ],
+    "juegos": [
+      {
+        "nombre": "Fallout",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "Arcanum",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "The Temple of Elemental Evil",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=bNf601IoBpc",
+    "video": "https://www.youtube.com/watch?v=bNf601IoBpc",
+    "referencia": "Timothy Cain · Cain on Games",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-kc7stcqzw7y",
+    "tema": "Diseño de sistemas",
+    "titulo": "Habilidades tecnológicas y planos en Arcanum",
+    "formato": "Vídeo",
+    "resumen": "Cain compara el planteamiento inicial de las habilidades tecnológicas con la versión que llegó al público.",
+    "cuerpo": "También se detiene en el trabajo visual de los planos. El caso permite leer por separado la evolución de las reglas y la manera en que su representación da identidad a la tecnología del mundo.",
+    "puntosClave": [
+      "Compara el diseño inicial con el que se publicó.",
+      "Observa qué comunica el arte de un plano además de su función."
+    ],
+    "juegos": [
+      {
+        "nombre": "Arcanum",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=kC7StCQZW7Y",
+    "video": "https://www.youtube.com/watch?v=kC7StCQZW7Y",
+    "referencia": "Timothy Cain · Cain on Games",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-uzj-1as4uka",
+    "tema": "Producción",
+    "titulo": "Qué pasa con las ideas descartadas por el equipo",
+    "formato": "Vídeo",
+    "resumen": "Cain recuerda propuestas propias que no llegaron a sus juegos, incluso cuando él dirigía.",
+    "cuerpo": "Las referencias del episodio conectan esas historias con Fallout, Arcanum, South Park y The Outer Worlds. Mirar las ideas que quedaron fuera ayuda a entender cómo una versión publicada resulta de decisiones discutidas por varias personas.",
+    "puntosClave": [
+      "Recupera el motivo de un descarte antes de valorarlo.",
+      "Distingue el papel del director del criterio compartido del equipo."
+    ],
+    "juegos": [
+      {
+        "nombre": "Fallout",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "Arcanum",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "South Park: The Stick of Truth",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "The Outer Worlds",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=UZJ-1AS4UKA",
+    "video": "https://www.youtube.com/watch?v=UZJ-1AS4UKA",
+    "referencia": "Timothy Cain · Cain on Games",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-ohhlukj3ntk",
+    "tema": "Producción",
+    "titulo": "Cómo escribe Cain los documentos de diseño",
+    "formato": "Vídeo",
+    "resumen": "Cain explica en qué orden escribe sus documentos y qué información entra en cada uno.",
+    "cuerpo": "El objetivo es que un equipo pueda entender qué juego está haciendo y comprobar cómo las decisiones sobre sistemas encajan con su ambientación y relato a medida que el proyecto se define.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "puntosClave": [
+      "Ordena la documentación por las decisiones que necesita el equipo.",
+      "Comprueba si dos disciplinas interpretarían la propuesta del mismo modo."
+    ],
+    "juegos": [],
+    "fuente": "https://www.youtube.com/watch?v=ohHLUKj3NTk",
+    "video": "https://www.youtube.com/watch?v=ohHLUKj3NTk",
+    "referencia": "Timothy Cain · Cain on Games",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-twti2_bvsnm",
+    "tema": "Diseño de niveles",
+    "titulo": "Ocho pautas para diseñar niveles no lineales",
+    "formato": "Vídeo",
+    "resumen": "Cain repasa pautas de diseño de niveles y advierte contra escribir situaciones que dependen de que el jugador visite un lugar o hable con alguien primero.",
+    "cuerpo": "La secuencia prevista por el diseñador es solo una posibilidad. La revisión debe considerar qué ocurre si la persona explora, cambia de rumbo o llega con información incompleta.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "puntosClave": [
+      "Prueba el nivel en un orden distinto al habitual.",
+      "Localiza las conversaciones o eventos que dan por hecho un paso anterior."
+    ],
+    "juegos": [],
+    "fuente": "https://www.youtube.com/watch?v=TWti2_bVsNM",
+    "video": "https://www.youtube.com/watch?v=TWti2_bVsNM",
+    "referencia": "Timothy Cain · Cain on Games",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-i2pmmw2xzgk",
+    "tema": "Diseño de sistemas",
+    "titulo": "Qué convenciones de los RPG se ven cada vez menos",
+    "formato": "Vídeo",
+    "resumen": "Cain comenta rasgos que observa con menos frecuencia en los RPG y se pregunta qué los reemplaza y por qué.",
+    "cuerpo": "El vídeo sirve como punto de partida para comparar qué decisiones deja cada versión al jugador y qué parte del cambio responde a otras prioridades de diseño.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "puntosClave": [
+      "Compara la función de lo que desaparece con aquello que lo sustituye.",
+      "Lee las tendencias como observaciones de Cain."
+    ],
+    "juegos": [],
+    "fuente": "https://www.youtube.com/watch?v=I2PMmW2xzGk",
+    "video": "https://www.youtube.com/watch?v=I2PMmW2xzGk",
+    "referencia": "Timothy Cain · Cain on Games",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-vqj5rjry4pw",
+    "tema": "Historia del desarrollo",
+    "titulo": "Historias del desarrollo de South Park: The Stick of Truth",
+    "formato": "Vídeo",
+    "resumen": "Cain cuenta episodios de la producción de South Park: The Stick of Truth.",
+    "cuerpo": "La pieza aporta testimonio directo para situar decisiones del juego dentro del trabajo de hacer un RPG basado en una licencia con tono propio. Se puede leer junto a su repaso de las propuestas que quedaron fuera.",
+    "puntosClave": [
+      "Distingue el proceso de producción de lo que muestra la versión publicada.",
+      "Compara las anécdotas con las decisiones que se pueden observar jugando."
+    ],
+    "juegos": [
+      {
+        "nombre": "South Park: The Stick of Truth",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=vQj5rJry4Pw",
+    "video": "https://www.youtube.com/watch?v=vQj5rJry4Pw",
+    "referencia": "Timothy Cain · Cain on Games",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-kh5jmp5_5nq",
+    "tema": "Producción",
+    "titulo": "Qué se aprende de los proyectos que salen mal",
+    "formato": "Vídeo",
+    "resumen": "Cain recuerda situaciones que le enseñaron más al fallar que al funcionar.",
+    "cuerpo": "La pregunta del episodio es cómo convertir un resultado adverso en información para el siguiente proyecto. Para aplicar esa lectura, conviene reconstruir qué esperaba el equipo y qué evidencia cambió su diagnóstico.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "puntosClave": [
+      "Registra la expectativa antes de analizar el fallo.",
+      "Traduce lo aprendido en una prueba que se pueda repetir."
+    ],
+    "juegos": [],
+    "fuente": "https://www.youtube.com/watch?v=Kh5JMp5_5nQ",
+    "video": "https://www.youtube.com/watch?v=Kh5JMp5_5nQ",
+    "referencia": "Timothy Cain · Cain on Games",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-t2oxo-4ylrk",
+    "tema": "Historia del desarrollo",
+    "titulo": "Postmortem de Fallout en GDC",
+    "formato": "Vídeo",
+    "resumen": "En esta charla de GDC, Cain reconstruye la creación del primer Fallout desde su trabajo en producción, programación y diseño.",
+    "cuerpo": "El postmortem sitúa las decisiones de un RPG publicado dentro de las condiciones que tuvo el equipo. Complementa la cronología posterior de su canal.",
+    "puntosClave": [
+      "Lee el postmortem junto a la cronología basada en sus notas.",
+      "Distingue las decisiones del primer juego de la evolución posterior de la serie."
+    ],
+    "juegos": [
+      {
+        "nombre": "Fallout",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=T2OxO-4YLRk",
+    "video": "https://www.youtube.com/watch?v=T2OxO-4YLRk",
+    "referencia": "GDC · charla de Tim Cain",
+    "revisado": true
+  },
+  {
+    "idioma": "Inglés",
+    "juegosAnalizados": true,
+    "id": "tim-cain-afp3wmginj0",
+    "tema": "Entrevistas",
+    "titulo": "Tim Cain sobre el tono y la agencia de un RPG",
+    "formato": "Vídeo",
+    "resumen": "Pistol Shrimp entrevista a Cain sobre su carrera, The Ur-Quan Masters y la narración interactiva.",
+    "cuerpo": "La conversación pasa por cómo encuentra un juego su tono, qué puede aportar el jugador al relato y qué herramientas afectan a esas decisiones. El formato largo permite seguir cada cuestión por capítulos.",
+    "puntosClave": [
+      "Compara el tramo sobre el tono con el de historias impulsadas por el jugador.",
+      "Usa el índice temporal para volver a los ejemplos sobre RPG."
+    ],
+    "juegos": [
+      {
+        "nombre": "The Ur-Quan Masters",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "Fallout",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "Arcanum",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "The Outer Worlds",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      },
+      {
+        "nombre": "Tyranny",
+        "observacion": "Juego tratado o citado en la presentación del vídeo."
+      }
+    ],
+    "fuente": "https://www.youtube.com/watch?v=afp3WMgINJ0",
+    "video": "https://www.youtube.com/watch?v=afp3WMgINJ0",
+    "referencia": "Pistol Shrimp Games · entrevista a Tim Cain",
+    "revisado": true
+  }
+]

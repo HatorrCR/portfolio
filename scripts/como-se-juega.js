@@ -27,7 +27,8 @@ const sourceSections = {
 const sectionKey = params.get('seccion');
 const creatorCollections = [
   {key: 'sakurai', name: 'Masahiro Sakurai', file: 'datos/sakurai.json', general: 'sakurai-serie'},
-  {key: 'steve-lee', name: 'Steve Lee', file: 'datos/steve-lee.json', general: 'steve-lee-general'}
+  {key: 'steve-lee', name: 'Steve Lee', file: 'datos/steve-lee.json', general: 'steve-lee-general'},
+  {key: 'tim-cain', name: 'Tim Cain', file: 'datos/tim-cain.json', general: 'tim-cain-general'}
 ];
 const creatorSection = !isPapers && creatorCollections.find(creator => creator.key === sectionKey);
 const creatorUrl = creator => '?seccion=' + creator.key;
@@ -3429,9 +3430,13 @@ async function loadCatalog() {
     sections.append(creatorShelf);
     function placeCreatorList() {
       if (!creatorShelf.open) return;
-      creatorShelf.classList.remove('creativos-sin-espacio-lateral');
-      const available = document.documentElement.clientWidth - creatorShelf.getBoundingClientRect().right;
-      creatorShelf.classList.toggle('creativos-sin-espacio-lateral', available < creatorList.offsetWidth + 12);
+      const viewport = document.documentElement.clientWidth;
+      const {right} = creatorShelf.getBoundingClientRect();
+      const available = viewport - right - 16;
+      const itemWidth = creatorList.firstElementChild?.getBoundingClientRect().width ?? 0;
+      const stackBelow = available < itemWidth;
+      creatorShelf.classList.toggle('creativos-sin-espacio-lateral', stackBelow);
+      creatorList.style.maxInlineSize = Math.max(0, stackBelow ? right - 12 : available) + 'px';
     }
     creatorShelf.addEventListener('toggle', placeCreatorList);
     window.addEventListener('resize', placeCreatorList);

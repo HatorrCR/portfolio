@@ -3630,28 +3630,10 @@ async function loadCatalog() {
       if (video) card.append(link('Ver vídeo', video.url));
       return card;
     };
-    if (sectionKey === 'conceptos') {
-      const groups = [];
-      for (const [area, label] of Object.entries(conceptLabels)) {
-        const concepts = visible.filter(entry => resourceArea(entry) === area);
-        if (!concepts.length) continue;
-        const group = element('section', '', 'grupo-conceptos');
-        group.dataset.areaDiseno = area;
-        group.append(element('h3', label));
-        const types = [...new Set(concepts.map(entry => entry.tema))].sort((a, b) => a.localeCompare(b, 'es'));
-        for (const type of types) {
-          if (type !== label) group.append(element('h4', type));
-          const cards = element('div', '', 'archivo-guias');
-          cards.append(...concepts.filter(entry => entry.tema === type)
-            .sort((a, b) => a.titulo.localeCompare(b.titulo, 'es')).map(makeCard));
-          group.append(cards);
-        }
-        groups.push(group);
-      }
-      results.replaceChildren(...groups);
-    } else {
-      results.replaceChildren(...visible.map(makeCard));
-    }
+    const ordered = sectionKey === 'conceptos'
+      ? [...visible].sort((a, b) => a.titulo.localeCompare(b.titulo, 'es'))
+      : visible;
+    results.replaceChildren(...ordered.map(makeCard));
     status.textContent = matches.length === 1 ? '1 recurso' : matches.length ? matches.length + ' recursos' :
       editorialView ? 'Todavía no hemos publicado nada aquí.' : 'No encontramos nada con esa búsqueda.';
   }

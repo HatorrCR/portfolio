@@ -1116,9 +1116,5 @@ body { padding-bottom: 60px; }
 .leyenda-conceptos button:is(:hover, [aria-pressed="true"]) { border-color: var(--tema-acento); }
 .leyenda-conceptos button[aria-pressed="true"] { box-shadow: inset 0 -2px var(--tema-acento); font-weight: 700; }
 .leyenda-conceptos button:focus-visible { outline: 2px solid var(--tema-acento); outline-offset: 2px; }
-.grupo-conceptos { padding-block: .9rem; border-block-start: 2px solid var(--tema-linea); }
-.grupo-conceptos > h3 { color: var(--tema-acento); font-size: clamp(1.25rem, 3vw, 1.8rem); }
-.grupo-conceptos > h4 { margin: 1rem 0 .45rem; }
-.grupo-conceptos > .archivo-guias { margin-block: .55rem .9rem; }
 [data-area-diseno="aprendizaje"] { --tema-fondo: #f3ead3; --tema-panel: #fbf4df; --tema-acento: #72520c; --tema-linea: #b6a076; }
 [data-tema="oscuro"] [data-area-diseno="aprendizaje"] { --tema-fondo: #3d3523; --tema-panel: #332c1c; --tema-acento: #eed098; --tema-linea: #7c6a4a; }

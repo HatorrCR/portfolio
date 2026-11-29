@@ -1,0 +1,74 @@
+[
+  {
+    "id": "william-chyr-general",
+    "titulo": "William Chyr",
+    "tema": "Diseño de videojuegos",
+    "formato": "Serie",
+    "idioma": "Inglés",
+    "resumen": "Diseño espacial y proceso de desarrollo de Manifold Garden.",
+    "cuerpo": "## Qué reúne la colección\n\nDiseñar niveles con geometría imposible en Manifold Garden · Tres años de iteración de Manifold Garden",
+    "puntosClave": [
+      "La repetición espacial cambia el valor de las referencias que orientan un recorrido."
+    ],
+    "fuente": "https://williamchyr.com/gdc-post-mortem/",
+    "referencia": "William Chyr"
+  },
+  {
+    "id": "william-chyr-geometria",
+    "titulo": "Diseñar niveles con geometría imposible en Manifold Garden",
+    "tema": "Diseño de niveles",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Chyr explica por qué necesitó adaptar técnicas de diseño de niveles para un mundo que se repite en tres dimensiones.",
+    "cuerpo": "## Qué explica la fuente\n\nChyr explica por qué necesitó adaptar técnicas de diseño de niveles para un mundo que se repite en tres dimensiones. La charla se centra en los problemas de diseñar espacios donde el recorrido puede devolver al jugador a otra copia de una estructura.\n\n## Aplicación al diseño\n\nConstruye una sala que se repita al salir por un borde. Coloca un punto de referencia que se siga reconociendo después del cruce y prueba si otra persona puede anticipar dónde reaparecerá.",
+    "puntosClave": [
+      "La repetición espacial cambia el valor de las referencias que orientan un recorrido."
+    ],
+    "juegos": [
+      {
+        "nombre": "Manifold Garden",
+        "observacion": "Caso tratado o citado en la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://www.youtube.com/watch?v=ed2zmmcEryw",
+    "referencia": "William Chyr",
+    "video": "https://www.youtube.com/watch?v=ed2zmmcEryw",
+    "materiales": [
+      {
+        "nombre": "Recurso complementario",
+        "url": "https://media.gdcvault.com/gdc2016/Presentations/Chyr_William_LevelDesignIn.pdf"
+      }
+    ],
+    "revisado": true
+  },
+  {
+    "id": "william-chyr-timelapse",
+    "titulo": "Tres años de iteración de Manifold Garden",
+    "tema": "Producción",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "El montaje de Chyr recorre versiones de Manifold Garden entre noviembre de 2012 y septiembre de 2015.",
+    "cuerpo": "## Qué explica la fuente\n\nEl montaje de Chyr recorre versiones de Manifold Garden entre noviembre de 2012 y septiembre de 2015. Sirve como registro visual para comparar prototipos de un mismo proyecto y localizar cambios que se pueden contrastar con sus entradas de desarrollo.",
+    "puntosClave": [
+      "El montaje documenta el trabajo en curso durante varios años."
+    ],
+    "juegos": [
+      {
+        "nombre": "Manifold Garden",
+        "observacion": "Caso tratado o citado en la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://www.youtube.com/watch?v=g6HHap6pM7k",
+    "referencia": "William Chyr",
+    "video": "https://www.youtube.com/watch?v=g6HHap6pM7k",
+    "materiales": [
+      {
+        "nombre": "Recurso complementario",
+        "url": "https://williamchyr.com/gdc-talk-portals-and-world-002-wip/"
+      }
+    ],
+    "revisado": true
+  }
+]

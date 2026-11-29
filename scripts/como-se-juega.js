@@ -2997,8 +2997,11 @@ function renderThemedHub(sections, own) {
       const url = isArchive(entry) ? archiveUrl(entry.subtema) : href.split('#')[0] + '&lectura=' + encodeURIComponent(entry.id);
       const item = colorCard(element('article', '', 'ficha-coleccion'), entry);
       const title = element('h3', '');
-      title.append(link(entry.titulo, url));
-      item.append(title, element('p', entry.resumen));
+      const open = link(entry.titulo, url);
+      title.append(open);
+      const arrow = element('span', '→', 'flecha-ficha-diseno');
+      arrow.setAttribute('aria-hidden', 'true');
+      item.append(title, element('p', entry.resumen), arrow);
       content.append(item);
     }
     const openCollection = link('Abrir colección', href);
@@ -3567,6 +3570,7 @@ async function loadCatalog() {
   search.form.hidden = !searchable;
   status.hidden = sectionHub || papersHub || mechanicsView || (editorialView && relevant.length > 0);
   results.hidden = sectionHub || papersHub || mechanicsView;
+  results.classList.toggle('fichas-diseno', Boolean(discipline && category));
   results.classList.toggle('archivo-guias', (editorialView && !sectionHub) || isDiagnosis || Boolean(academicSection));
   results.classList.toggle('rejilla-diagnostico', isDiagnosis);
   if (searchable) {

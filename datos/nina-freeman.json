@@ -1,0 +1,107 @@
+[
+  {
+    "id": "nina-freeman-general",
+    "titulo": "Nina Freeman",
+    "tema": "Diseño de videojuegos",
+    "formato": "Serie",
+    "idioma": "Inglés",
+    "resumen": "Diseño autobiográfico a través de acciones cotidianas, interfaces y situaciones que sitúan al jugador dentro de una experiencia personal.",
+    "cuerpo": "## Qué reúne la colección\n\nDiseño autobiográfico a través de acciones cotidianas, interfaces y situaciones que sitúan al jugador dentro de una experiencia personal.",
+    "puntosClave": [
+      "Las mecánicas forman parte de cómo se interpreta la experiencia de la protagonista."
+    ],
+    "referencia": "Nina Freeman",
+    "fuente": "https://ninasays.so/gdc16/CibeleIGS2016.pdf"
+  },
+  {
+    "id": "nina-freeman-cibele",
+    "titulo": "Interpretar a otra persona a través de las mecánicas de Cibele",
+    "tema": "Diseño narrativo",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Nina Freeman explica cómo diseñó Cibele para que el jugador interprete a una joven en una relación que empieza en línea.",
+    "cuerpo": "## Qué explica la fuente\n\nLa charla se centra en las interacciones que permiten habitar una perspectiva ajena. La transcripción de Freeman aporta el contexto autobiográfico del proyecto y permite estudiar cómo las acciones sostienen la intimidad de la historia.\n\n## Aplicación al diseño\n\nEscribe una escena de dos mensajes y una acción en una interfaz personal. Quita primero la acción y observa qué pierde la escena sin cambiar el diálogo.",
+    "puntosClave": [
+      "Las mecánicas forman parte de cómo se interpreta la experiencia de la protagonista."
+    ],
+    "juegos": [
+      {
+        "nombre": "Cibele",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://www.gdcvault.com/play/1023112/How-Game-Mechanics-Helped-Players",
+    "video": "https://www.gdcvault.com/play/1023112/How-Game-Mechanics-Helped-Players",
+    "referencia": "Nina Freeman",
+    "revisado": true,
+    "materiales": [
+      {
+        "nombre": "Recurso complementario",
+        "url": "https://ninasays.so/gdc16/CibeleIGS2016.pdf"
+      }
+    ]
+  },
+  {
+    "id": "nina-freeman-personal",
+    "titulo": "Cómo hacer juegos a partir de experiencias personales",
+    "tema": "Diseño narrativo",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Freeman habla en el pódcast de GDC sobre el proceso de crear juegos autobiográficos.",
+    "cuerpo": "## Qué explica la fuente\n\nLa conversación usa Cibele y We Met in May como ejemplos de relaciones contadas desde momentos concretos. Los dos casos permiten observar cómo cambia el punto de vista al pasar de una relación en línea a escenas de los primeros días de otra relación.",
+    "puntosClave": [
+      "La entrevista pone el proceso autobiográfico en relación con dos obras concretas."
+    ],
+    "juegos": [
+      {
+        "nombre": "Cibele",
+        "observacion": "Caso o referencia de la fuente."
+      },
+      {
+        "nombre": "We Met in May",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://www.youtube.com/watch?v=x9kMk1Uf0sI",
+    "video": "https://www.youtube.com/watch?v=x9kMk1Uf0sI",
+    "referencia": "Nina Freeman",
+    "revisado": true,
+    "materiales": [
+      {
+        "nombre": "Recurso complementario",
+        "url": "https://gdconf.com/article/making-beautifully-personal-games-with-nina-freeman-gdc-podcast-ep-3/"
+      }
+    ]
+  },
+  {
+    "id": "nina-freeman-nyu",
+    "titulo": "Cibele mientras todavía estaba en desarrollo",
+    "tema": "Producción",
+    "formato": "Vídeo",
+    "idioma": "Inglés",
+    "resumen": "Nina Freeman y Emmett Butler presentan Cibele durante su desarrollo en una charla de NYU Game Center.",
+    "cuerpo": "## Qué explica la fuente\n\nEl proyecto aún estaba en curso cuando se grabó la sesión. Se puede consultar junto a la charla posterior de GDC para distinguir lo que el equipo contaba durante la producción de la lectura retrospectiva sobre las mecánicas del juego publicado.",
+    "puntosClave": [
+      "La sesión documenta el trabajo del equipo de Star Maid Games antes del lanzamiento."
+    ],
+    "juegos": [
+      {
+        "nombre": "Cibele",
+        "observacion": "Caso o referencia de la fuente."
+      }
+    ],
+    "juegosAnalizados": true,
+    "fuente": "https://www.youtube.com/watch?v=r9Ag5JjQSkM",
+    "video": "https://www.youtube.com/watch?v=r9Ag5JjQSkM",
+    "referencia": "Nina Freeman",
+    "revisado": true,
+    "materiales": [
+      {
+        "nombre": "Recurso complementario",
+        "url": "https://gamecenter.nyu.edu/event/indie-tech-talk-24-nina-freeman-emmett-butler/"
+      }
+    ]
+  }
+]

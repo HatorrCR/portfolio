@@ -112,13 +112,8 @@
         "url": "https://research.hva.nl/p/en/research-outputs/simulating-mechanics-to-study-emergence-in-games"
       }
     ],
-    "cuerpo": "## Qué idea plantea\n\nMachinations representa con diagramas cómo se generan, almacenan y gastan recursos. El recurso puede ser tangible, como oro, o abstracto, como puntos de acción. El diagrama permite simular esas reglas sin implementar el juego entero.\n\n## Para qué te sirve\n\nEl comportamiento puede salir de la relación entre varias reglas. Si ganar oro permite comprar una unidad que produce más oro, una ventaja pequeña puede crecer cada turno aunque ninguna regla aislada parezca desbalanceada.\n\n## Qué puedes sacar de aquí\n\nLa simulación hace visible lo que ocurre bajo las reglas y supuestos del modelo. Para saber si una ventaja se percibe como injusta, todavía hace falta observar a jugadores.\n\n## Pruébalo en tu juego\n\nCompara dos partidas simuladas con una diferencia pequeña de oro inicial. Prueba un coste creciente para las unidades productoras y observa si la brecha se abre o se estabiliza.\n\n## Cuándo se dispara la ventaja\n\nSepara lo que ganas, lo que guardas y lo que vuelves a gastar. Si un edificio cuesta 12 y produce 4 por turno, recuperas su coste en tres turnos en un modelo sin gastos. Ahora añade mantenimiento o retrasa un turno cada construcción. Observa en qué ronda puedes comprar la segunda unidad y cuánto se separan dos partidas que empezaron casi igual. Ahí se ve qué regla está amplificando la ventaja.",
-    "juegos": [
-      {
-        "nombre": "Age of Empires II",
-        "observacion": "Observa cómo entrenar más aldeanos acelera la recogida de recursos y permite entrenar a otros."
-      }
-    ],
+    "cuerpo": "## Qué estudia\n\nDormans presenta Machinations como una forma de representar los flujos de recursos tangibles y abstractos antes de implementar un juego completo. Los diagramas permiten examinar qué produce recursos, dónde se almacenan y qué acciones los consumen. Cuando la producción y el consumo se retroalimentan, el comportamiento a lo largo del tiempo puede sorprender aunque cada regla aislada parezca razonable.\n\n## Aplicación al diseño\n\nDibuja una fuente de oro, una reserva y dos gastos que compitan por ella. Simula varias rondas, cambia una tasa y registra cuándo aparece escasez o acumulación. Comprueba luego si el modelo conserva las decisiones reales que toma quien juega.\n\nSepara lo que ganas, lo que guardas y lo que vuelves a gastar. Si un edificio cuesta 12 y produce 4 por turno, recuperas su coste en tres turnos en un modelo sin gastos. Ahora añade mantenimiento o retrasa un turno cada construcción. Observa en qué ronda puedes comprar la segunda unidad y cuánto se separan dos partidas que empezaron casi igual. Ahí se ve qué regla está amplificando la ventaja.\n\n## Juegos mencionados\n\nLa descripción consultada no identifica por título un videojuego como caso central.",
+    "juegos": [],
     "esquemaBiblioteca": {
       "flujo": [
         "Producción",
@@ -126,7 +121,12 @@
         "Reinversión"
       ],
       "pie": "Si reinvertir aumenta la producción, el resultado vuelve al primer paso. Esquema propio a partir de Dormans."
-    }
+    },
+    "puntosClave": [
+      "La economía incluye recursos abstractos además de dinero y objetos.",
+      "La simulación permite comparar escenarios antes de implementar."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "tanagra-smith",
@@ -198,15 +198,23 @@
     "fuente": "https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/",
     "materiales": [
       {
-        "nombre": "Texto completo en PDF (Northwestern University)",
+        "nombre": "Texto completo de los autores",
         "url": "https://www.cs.northwestern.edu/~hunicke/pubs/MDA.pdf"
       }
     ],
-    "cuerpo": "## Qué idea plantea\n\nMDA separa tres planos. Las mecánicas son las reglas y componentes del sistema. Las dinámicas son lo que ocurre al poner esas reglas en marcha durante una partida. La estética se refiere a la experiencia que despierta el juego, como la tensión, el descubrimiento o la sensación de superar un reto.\n\n## Para qué te sirve\n\nEl equipo puede empezar por una regla y preguntarse qué dinámica generará. Quien juega suele encontrarse primero con la experiencia y deducir las reglas conforme interactúa. Mirar el juego en ambos sentidos ayuda a encontrar qué parte del sistema conviene revisar cuando la partida se siente distinta de lo previsto.\n\n## Qué puedes sacar de aquí\n\nEs un marco de análisis. Sirve para formular hipótesis sobre la experiencia. Para comprobarlas necesitas observar partidas y escuchar cómo las describen los jugadores.\n\n## Pruébalo en tu juego\n\nEn La culebrilla, invierte el extremo que controlas cada pocos segundos. La regla puede llevar a planear dónde quedará la cola y producir tensión antes del cambio. Prueba dos intervalos y observa si quien juega empieza a preparar el giro con antelación o solo reacciona al perder el control del extremo anterior.\n\n## De la partida a la regla\n\nPuedes recorrer el marco al revés. Si todos esperan pegados a una pared, anota qué ganan al quedarse ahí y de qué riesgos se libran. Luego cambia una regla y repite. Si ahora se mueven, tendrás una pista sobre qué sostenía la conducta. Para saber cómo se sentía, pregunta también si esperaban por tensión, por prudencia o porque daba igual moverse.",
+    "cuerpo": "## Qué estudia\n\nHunicke, LeBlanc y Zubek organizan el análisis en mecánicas, dinámicas y estéticas. Las primeras describen las reglas y datos, las segundas el comportamiento que emerge durante la interacción y las terceras la experiencia que se intenta provocar. El marco permite recorrer la conexión en ambos sentidos y advertir cuándo ajustar una regla altera situaciones que el diseñador no había previsto.\n\n## Aplicación al diseño\n\nEscribe una regla de escasez y una conducta que esperas observar. Reduce el coste de un recurso y comprueba si la conducta cambia en la dirección esperada. Si el resultado contradice la experiencia buscada, revisa el vínculo entre regla y dinámica antes de añadir más sistemas.",
     "juegos": [
       {
-        "nombre": "Left 4 Dead",
-        "observacion": "Separa las reglas de munición y curación, la forma en que el grupo se organiza y la tensión que resulta."
+        "nombre": "Monopoly",
+        "observacion": "Juego o prototipo mencionado en la fuente."
+      },
+      {
+        "nombre": "Quake",
+        "observacion": "Juego o prototipo mencionado en la fuente."
+      },
+      {
+        "nombre": "The Sims",
+        "observacion": "Juego o prototipo mencionado en la fuente."
       }
     ],
     "esquemaBiblioteca": {
@@ -216,7 +224,12 @@
         "Lo que sientes"
       ],
       "pie": "Recorrido del diseñador, simplificado a partir de MDA."
-    }
+    },
+    "puntosClave": [
+      "Regla, comportamiento y experiencia son niveles distintos.",
+      "La prueba comprueba la relación entre ellos."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "ilusionistas-digitales-atalante",
@@ -731,21 +744,38 @@
     "idioma": "Inglés",
     "formato": "Estudio",
     "resumen": "Una revisión sobre cómo se sienten los controles y cómo el juego responde a cada acción.",
-    "cuerpo": "## Qué aporta\n\nPichlmair y Johansen revisan trabajos académicos y publicaciones de profesionales sobre el tacto del juego. Distinguen entre ajustar las propiedades físicas, amplificar la respuesta audiovisual y facilitar la ejecución para aproximarla a la intención del jugador.\n\n## Cómo llevarlo al salto\n\nPrueba a cambiar solo la respuesta del aterrizaje. En la demo, el polvo, el sonido y la compresión del personaje subrayan el contacto sin alterar el movimiento. Si quieres saber qué señal ayuda más, compáralas por separado. La revisión ofrece vocabulario para plantear la prueba, y el resultado dependerá del juego y de quién lo pruebe.\n\n## Tres maneras de tocar el mismo salto\n\nPuedes cambiar la trayectoria, añadir una confirmación audiovisual al caer o ampliar el margen para captar una pulsación. Las tres intervenciones pueden hacer que el salto se sienta mejor por motivos distintos. Prueba una cada vez y pregunta si el jugador nota que controla mejor el movimiento, entiende mejor lo que pasó o se equivoca menos.",
+    "cuerpo": "## Qué estudia\n\nPichlmair y Johansen revisan investigación y textos de profesionales para organizar técnicas de diseño de la sensación de juego. Agrupan las intervenciones en ajustar cómo se controla, amplificar la respuesta a una acción y dar coherencia al comportamiento del mundo. La revisión sintetiza prácticas que tienen propósitos diferentes y sirve para formular pruebas concretas.\n\n## Aplicación al diseño\n\nAnte un salto que cuesta controlar, conserva los efectos y cambia primero la respuesta del personaje. En otra versión conserva el movimiento y modifica solo el aviso del aterrizaje. Anota cuál de los dos cambios afecta a ejecución y cuál a percepción.\n\nPuedes cambiar la trayectoria, añadir una confirmación audiovisual al caer o ampliar el margen para captar una pulsación. Las tres intervenciones pueden hacer que el salto se sienta mejor por motivos distintos. Prueba una cada vez y pregunta si el jugador nota que controla mejor el movimiento, entiende mejor lo que pasó o se equivoca menos.",
     "referencia": "Martin Pichlmair y Mads Johansen (2022). Designing Game Feel: A Survey. IEEE Transactions on Games, 14(2), 138–152.",
     "fuente": "https://doi.org/10.1109/TG.2021.3072241",
     "materiales": [
       {
         "nombre": "Ficha académica y manuscrito de acceso abierto",
         "url": "https://researcher.itu.dk/p/en/research-outputs/designing-game-feel-a-survey"
+      },
+      {
+        "nombre": "Texto completo de los autores",
+        "url": "https://pure.itu.dk/ws/portalfiles/portal/91131028/TG3072241.pdf"
       }
     ],
     "juegos": [
       {
-        "nombre": "Celeste",
-        "observacion": "Prueba el salto y el dash. Separa qué sientes por el movimiento y qué te cuenta el sonido o la animación."
+        "nombre": "Super Mario Bros. 3",
+        "observacion": "Juego citado en las referencias de la revisión."
+      },
+      {
+        "nombre": "Super Mario Galaxy",
+        "observacion": "Juego citado en las referencias de la revisión."
+      },
+      {
+        "nombre": "Super Mario Bros. 2",
+        "observacion": "Juego citado en las referencias de la revisión."
       }
-    ]
+    ],
+    "puntosClave": [
+      "La sensación se puede estudiar desde el control y desde la respuesta audiovisual.",
+      "Un ajuste exige comprobar qué parte de la interacción cambia."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "salto-3d-mario-64",
@@ -2166,14 +2196,27 @@
     "referencia": "Erik Andersen y colaboradores (2012). The Impact of Tutorials on Games of Varying Complexity. CHI.",
     "fuente": "https://grail.cs.washington.edu/wp-content/uploads/2015/08/andersen2012tio.pdf",
     "resumen": "Compara variantes de tutoriales en juegos de distinta complejidad. Sirve para diseñar pruebas que separen el momento, la presentación y el tipo de instrucción.",
-    "cuerpo": "La comparación importa porque una instrucción puede ser bienvenida cuando una regla cuesta entenderse, e interrumpir cuando la acción se aprende al probarla. Para tu juego, compara una versión con la ayuda que tienes y otra en la que aparezca al llegar a la tarea. Mide por separado si la gente completa la prueba y si recuerda qué hacer después.\n\n## Repite después de quitar la ayuda\n\nMide cuánto tarda el primer intento y vuelve a pedir la acción más adelante sin aviso. Si el primer grupo acaba más deprisa pero necesita que le recuerdes la instrucción, quizá el tutorial resolvió la tarea inmediata. Cambia la colocación o el orden del segundo reto para comprobar que aprendieron la regla y no la secuencia.",
+    "cuerpo": "## Qué estudia\n\nEsta ficha comparte fuente con el estudio de Andersen y colaboradores sobre tutoriales en tres juegos. La versión centrada en diseño de interfaz se fija en la presentación de instrucciones y en cuándo se ofrecen. Los efectos sobre participación dependieron del juego, por lo que un resultado de una variante no se traslada directamente a un género entero.\n\n## Aplicación al diseño\n\nPrueba un aviso que aparece cuando hace falta la mecánica y una explicación anterior con el mismo texto. Registra abandono, tiempo hasta el primer uso correcto y ejecución posterior sin ayuda para detectar interpretaciones que una sola métrica podría ocultar.\n\nMide cuánto tarda el primer intento y vuelve a pedir la acción más adelante sin aviso. Si el primer grupo acaba más deprisa pero necesita que le recuerdes la instrucción, quizá el tutorial resolvió la tarea inmediata. Cambia la colocación o el orden del segundo reto para comprobar que aprendieron la regla y no la secuencia.",
     "idioma": "Inglés",
     "juegos": [
       {
-        "nombre": "Portal",
-        "observacion": "Compara cómo te enseña una regla una cámara temprana y cómo la pone a prueba una sala posterior."
+        "nombre": "Hello Worlds",
+        "observacion": "Juego o prototipo mencionado en la fuente."
+      },
+      {
+        "nombre": "Refraction",
+        "observacion": "Juego o prototipo mencionado en la fuente."
+      },
+      {
+        "nombre": "Foldit",
+        "observacion": "Juego o prototipo mencionado en la fuente."
       }
-    ]
+    ],
+    "puntosClave": [
+      "Comparar el mismo texto en momentos distintos aísla el contexto.",
+      "Un resultado de participación no mide por sí solo comprensión."
+    ],
+    "juegosAnalizados": true
   },
   {
     "id": "ux-xbox-texto",
@@ -8276,7 +8319,18 @@
     "resumen": "Los behavlets representan patrones de conducta ligados a un juego para construir modelos de jugador.",
     "referencia": "Behavlets: a method for practical player modelling using psychology-based player traits and domain specific features",
     "fuente": "https://link.springer.com/article/10.1007/s11257-016-9170-1",
-    "cuerpo": "Los behavlets representan patrones de conducta ligados a un juego para construir modelos de jugador.\n\n## Aplicación al diseño\n\nFormula dos interpretaciones posibles para una misma conducta observable antes de atribuirla a un rasgo personal."
+    "cuerpo": "## Qué estudia\n\nEl artículo propone describir patrones de conducta a partir de secuencias de acciones interpretables. Los autores muestran el proceso con datos de 100 personas que jugaron a un clon de Pac-Man. También realizan un taller con nueve expertos para relacionar patrones de juegos de disparos con posibles indicadores. El vínculo entre una secuencia y un rasgo psicológico exige justificar qué otras causas podrían explicar esa conducta.\n\n## Aplicación al diseño\n\nDefine un patrón de conducta que pueda reconstruirse a partir de una secuencia de partida. Antes de interpretarlo, prepara una situación que fuerce el mismo patrón para saber si se debe a una preferencia o a las restricciones del entorno.",
+    "puntosClave": [
+      "El clon de Pac-Man sirve para ilustrar la construcción de indicadores.",
+      "Una secuencia ofrece más contexto que un simple recuento, pero admite varias explicaciones."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Pac-Man",
+        "observacion": "El estudio recopila datos con un clon de este juego."
+      }
+    ]
   },
   {
     "id": "academico-darken-wayfinding",
@@ -8555,7 +8609,13 @@
     "resumen": "El artículo presenta una escala de satisfacción con el videojuego y describe su desarrollo y validación.",
     "referencia": "The Development and Validation of the Game User Experience Satisfaction Scale (GUESS)",
     "fuente": "https://scispace.com/pdf/the-development-and-validation-of-the-game-user-experience-2qqla4hd1w.pdf",
-    "cuerpo": "El artículo presenta una escala de satisfacción con el videojuego y describe su desarrollo y validación.\n\n## Aplicación al diseño\n\nUtiliza las dimensiones pertinentes para tu hipótesis y combina las respuestas con observaciones de los momentos que causaron fricción."
+    "cuerpo": "## Qué estudia\n\nLa investigación desarrolla y valida la escala GUESS para medir satisfacción con los videojuegos a partir de varias dimensiones. Una puntuación general puede ocultar que una versión cambia la usabilidad, la narrativa o el atractivo audiovisual de maneras distintas. El artículo aporta un instrumento psicométrico, que se utiliza respetando las preguntas y el procedimiento de administración.\n\n## Aplicación al diseño\n\nAntes de un playtest, identifica qué dimensión esperas que cambie. Aplica el cuestionario al terminar una exposición comparable a cada versión. Si deseas explicar una diferencia, relaciona la puntuación con observaciones de tareas concretas y conserva la formulación original de los ítems.\n\nUtiliza las dimensiones pertinentes para tu hipótesis y combina las respuestas con observaciones de los momentos que causaron fricción.\n\n## Juegos mencionados\n\nLa descripción consultada no identifica por título un videojuego como caso central.",
+    "puntosClave": [
+      "La satisfacción tiene varias dimensiones.",
+      "Una puntuación de escala necesita el contexto de la prueba."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-fps-diegetic-ammo",
@@ -8755,7 +8815,13 @@
     "resumen": "El artículo estudia sonidos de interfaz vinculados a la salud y su relación con la experiencia al jugar.",
     "referencia": "The Impact of Health-Related User Interface Sounds on Player Experience",
     "fuente": "https://doi.org/10.1177/1046878116688236",
-    "cuerpo": "El artículo estudia sonidos de interfaz vinculados a la salud y su relación con la experiencia al jugar.\n\n## Aplicación al diseño\n\nCompara una alerta audible con una alerta audiovisual y mide cuándo se toma la decisión de retirarse o curarse."
+    "cuerpo": "## Qué estudia\n\nLos autores hacen dos estudios sobre avisos de salud en la interfaz. En el primero varían la presencia de sonido. En el segundo examinan tipos de sonido que pueden transmitir el mismo estado. Los resultados indican que una señal visual puede coexistir con un aporte relevante del audio y que el tipo de aviso influye en la experiencia percibida.\n\n## Aplicación al diseño\n\nMantén fija la indicación visual y alterna silencio y dos avisos audibles. Registra cuántas veces cada persona detecta la salud baja sin mirar la barra. Pregunta también por urgencia o molestia para distinguir si un aviso claro llega a resultar intrusivo.\n\n## Juegos mencionados\n\nLa descripción consultada no identifica por título un videojuego como caso central.",
+    "puntosClave": [
+      "Presencia y tipo de sonido son variables distintas.",
+      "La redundancia sonora puede aportar información incluso con avisos visibles."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "academico-ambient-character-sound",
@@ -8894,7 +8960,18 @@
     "resumen": "Este trabajo de grado documenta el diseño de interacción y narrativa de un prototipo de aventura.",
     "referencia": "Super Coffee Shop Adventure: Barista’s Journey II. Diseño de interacción, narrativa y prototipado — TFG, UPV",
     "fuente": "https://riunet.upv.es/bitstream/10251/173255/1/Fernandez%20-%20Super%20Coffee%20Shop%20Adventure%20Baristas%20Journey%20II%20Diseno%20de%20interaccion%20narrativa%20y%20pro....pdf",
-    "cuerpo": "Este trabajo de grado documenta el diseño de interacción y narrativa de un prototipo de aventura.\n\n## Aplicación al diseño\n\nSigue una interacción desde la intención narrativa hasta la acción prototipada y señala qué falta por comprobar con jugadores."
+    "cuerpo": "## Qué estudia\n\nEl trabajo de grado documenta un prototipo de aventura y vincula diseño de interacción y narrativa. La memoria permite examinar el proceso desde el planteamiento de una situación hasta las acciones disponibles para atravesarla. Se centra en desarrollar y explicar una propuesta concreta, con alcance de prototipo de producción.\n\n## Aplicación al diseño\n\nToma una escena y registra qué espera hacer el jugador al ver a un personaje, qué opción de interacción encuentra y qué información recibe al usarla. Haz un esquema de la secuencia y comprueba si sigue teniendo sentido al invertir dos acciones permitidas. Comprueba qué información se vuelve a presentar al regresar al mismo lugar después de conversar.",
+    "puntosClave": [
+      "La interacción organiza cómo se accede a la historia.",
+      "Probar el orden de acciones ayuda a detectar dependencias narrativas."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Coffee Shop Adventure: Barista’s Journey II",
+        "observacion": "Juego o prototipo mencionado en la fuente."
+      }
+    ]
   },
   {
     "id": "lenguas-relato-escenario",
@@ -9226,11 +9303,13 @@
     "resumen": "Una memoria teórica sobre los objetivos y métodos del diseño durante la preproducción.",
     "referencia": "Eero Manner. Pelinkehitys ja -suunnittelu esituotannossa. Trabajo teórico, Theseus.",
     "fuente": "https://www.theseus.fi/bitstream/10024/150596/1/Manner_Eero.pdf",
-    "cuerpo": "## Resumen del trabajo\n\nManner describe los roles en desarrollo, el ciclo de producción y los objetivos de la preproducción. Vincula el diseño de juego con prácticas como los prototipos, la iteración y la preparación de una primera versión jugable.\n\n## Puntos clave\n\nEl documento permite distinguir entre decidir qué se quiere probar y planificar el trabajo necesario para construirlo. Una primera versión jugable puede aclarar dependencias entre diseño, arte y programación antes de ampliar el alcance.\n\n## Alcance y aplicación\n\nLa memoria es teórica. Para aplicar sus ideas, define una incertidumbre concreta y decide qué observación permitiría cerrarla. Con un combate, por ejemplo, puedes comprobar si se distingue el aviso del ataque antes de producir más enemigos y animaciones.",
+    "cuerpo": "## Qué estudia\n\nEero Manner presenta una memoria teórica sobre desarrollo y diseño en preproducción. Revisa fuentes para describir las funciones de esta fase, cómo se distribuyen responsabilidades y cómo se afinan objetivos y decisiones antes de la producción. Al tratarse de una síntesis, sus propuestas permiten ordenar un proyecto, pero su idoneidad práctica depende del equipo y el alcance.\n\n## Aplicación al diseño\n\nEscoge una incertidumbre que podría invalidar varias semanas de trabajo. Prepara un prototipo dedicado a resolverla y escribe qué observarías para cambiar de rumbo. El documento de diseño puede recoger la respuesta y dejar constancia de qué decisión continúa abierta.\n\nLa memoria es teórica. Para aplicar sus ideas, define una incertidumbre concreta y decide qué observación permitiría cerrarla. Con un combate, por ejemplo, puedes comprobar si se distingue el aviso del ataque antes de producir más enemigos y animaciones.\n\n## Juegos mencionados\n\nLa descripción consultada no identifica por título un videojuego como caso central.",
     "puntosClave": [
-      "El trabajo es una revisión teórica del papel del diseño en preproducción.",
-      "El prototipo y la primera versión jugable sirven para aclarar incertidumbres distintas."
-    ]
+      "El prototipo puede cerrar una incertidumbre específica.",
+      "La documentación debe distinguir decisiones tomadas y supuestos pendientes."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-inicio-niveles",
@@ -9241,7 +9320,22 @@
     "resumen": "Arhi Makkonen examina la fase introductoria y analiza detalles de dos juegos.",
     "referencia": "Theseus · repositorio de universidades finlandesas",
     "fuente": "https://www.theseus.fi/bitstream/10024/102207/1/Makkonen_Arhi.pdf",
-    "cuerpo": "Arhi Makkonen examina la fase introductoria y analiza detalles de dos juegos.\n\n## Cómo llevarlo a un proyecto\n\nDistingue lo que el nivel explica de lo que obliga a practicar."
+    "cuerpo": "## Qué estudia\n\nArhi Makkonen combina bibliografía de diseño y experiencia profesional con una lectura de los primeros minutos de dos juegos. En las secuencias de apertura observa cómo la geometría, la colocación de obstáculos y la disponibilidad de acciones pueden hacer que la persona descubra una regla a medida que avanza. Es una comparación de diseño, útil para generar hipótesis sobre el aprendizaje.\n\n## Aplicación al diseño\n\nDibuja la primera pantalla de un prototipo e indica qué acción intenta provocar cada obstáculo. Deja margen para equivocarse y busca un segundo reto donde la misma regla aparezca en un entorno distinto. Registra por separado el primer intento y la aplicación posterior.",
+    "puntosClave": [
+      "La apertura establece expectativas sobre las acciones disponibles.",
+      "La comparación permite formular hipótesis que requieren observar a jugadores."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Mario Bros.",
+        "observacion": "Juego o prototipo mencionado en la fuente."
+      },
+      {
+        "nombre": "Portal",
+        "observacion": "Juego o prototipo mencionado en la fuente."
+      }
+    ]
   },
   {
     "id": "lenguas-mda-aplicado",
@@ -9252,7 +9346,18 @@
     "resumen": "Teemu Ranta aborda el uso del modelo MDA.",
     "referencia": "Theseus · repositorio de universidades finlandesas",
     "fuente": "https://www.theseus.fi/bitstream/handle/10024/882180/Ranta_Teemu.pdf.pdf?isAllowed=y&sequence=2",
-    "cuerpo": "Teemu Ranta aborda el uso del modelo MDA.\n\n## Cómo llevarlo a un proyecto\n\nTraza una regla hasta la conducta que provoca antes de atribuirle una experiencia concreta."
+    "cuerpo": "## Qué estudia\n\nTeemu Ranta aplica MDA a un proyecto breve que combina combate contra hordas y cocina. El análisis separa las dos partes para describir qué reglas implementa cada una y qué comportamientos surgen al ejecutarlas. El autor considera que el marco le ayuda a examinar las mecánicas y señala que algunos aspectos del diseño quedan fuera de sus categorías.\n\n## Aplicación al diseño\n\nEn un juego que cambia de actividad, documenta una regla de cada parte y anota qué decisión aparece al pasar de una a otra. Identifica la experiencia que se quería provocar y compárala después con lo que hace la gente en una partida real.",
+    "puntosClave": [
+      "El mismo marco permite describir actividades de géneros distintos.",
+      "La relación entre regla y experiencia es una hipótesis de diseño."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Hailey Seitan",
+        "observacion": "Juego o prototipo mencionado en la fuente."
+      }
+    ]
   },
   {
     "id": "lenguas-aalto-diseno",
@@ -9528,7 +9633,22 @@
     "resumen": "Trabajo comparativo sobre The Witcher 3 y Kingdom Come: Deliverance.",
     "referencia": "Masaryk University · repositorio académico",
     "fuente": "https://is.muni.cz/th/bywtn/",
-    "cuerpo": "Trabajo comparativo sobre The Witcher 3 y Kingdom Come: Deliverance.\n\n## Cómo llevarlo a un proyecto\n\nElige una acción comparable y contrasta las reglas y consecuencias en cada juego."
+    "cuerpo": "## Qué estudia\n\nEl trabajo compara dos RPG de mundo abierto mediante una lectura de sus mecánicas, su diseño y la forma de contar la historia. Parte del contraste entre la fantasía de The Witcher 3 y la aspiración de realismo de Kingdom Come. La comparación busca dónde se materializa esa diferencia dentro de las reglas, además de en la manera de representar el mundo.\n\n## Aplicación al diseño\n\nEscoge una tarea equivalente en ambos juegos. Registra qué información presenta la escena, qué restricciones tiene el personaje y qué rutas permite la misión. Atribuye cada diferencia a una decisión observable antes de usar el realismo como explicación general.",
+    "puntosClave": [
+      "El mundo abierto ofrece margen para comparar recorridos distintos.",
+      "La ambientación puede expresarse a través de las reglas."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "The Witcher 3: Wild Hunt",
+        "observacion": "Juego o prototipo mencionado en la fuente."
+      },
+      {
+        "nombre": "Kingdom Come: Deliverance",
+        "observacion": "Juego o prototipo mencionado en la fuente."
+      }
+    ]
   },
   {
     "id": "lenguas-poesia",
@@ -9572,7 +9692,18 @@
     "resumen": "Lukáš Pařil documenta la creación de Elinor’s Journey en Unity.",
     "referencia": "Theses.cz · repositorio universitario",
     "fuente": "https://theses.cz/id/38427w/",
-    "cuerpo": "Lukáš Pařil documenta la creación de Elinor’s Journey en Unity.\n\n## Cómo llevarlo a un proyecto\n\nContrasta cada principio descrito con una situación concreta del prototipo."
+    "cuerpo": "## Qué estudia\n\nLukáš Pařil utiliza el desarrollo de Elinor’s Journey, un plataformas 2D de Unity, para explicar un proceso de implementación. El trabajo incluye problemas observados durante el proyecto y describe aspectos como gráficos y animación. Es una memoria de producción que permite relacionar decisiones sobre la acción y su representación sin extrapolar desde una comparación experimental.\n\n## Aplicación al diseño\n\nRecorre un salto desde la entrada hasta el aterrizaje y anota en qué fotograma cambia el estado lógico. Después localiza cuándo lo comunica la animación. Si la señal llega tarde, prueba el mismo recorrido modificando solo la transición visual para separar sensación y movimiento. Registra también si la señal conserva su sentido al aterrizar en una pendiente.",
+    "puntosClave": [
+      "La memoria reúne diseño e implementación del mismo proyecto.",
+      "El cambio lógico y su representación visual se pueden comprobar por separado."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Elinor’s Journey",
+        "observacion": "Juego o prototipo mencionado en la fuente."
+      }
+    ]
   },
   {
     "id": "lenguas-plataformas-unity",
@@ -9627,7 +9758,18 @@
     "resumen": "Memoria sobre un proyecto en Unreal Editor for Fortnite.",
     "referencia": "Repositorio de la Universidad Jaguelónica",
     "fuente": "https://ruj.uj.edu.pl/entities/publication/b401408a-9ccc-41c6-b0e2-f758de025c5f",
-    "cuerpo": "Memoria sobre un proyecto en Unreal Editor for Fortnite.\n\n## Cómo llevarlo a un proyecto\n\nComprueba qué decisiones condiciona la plataforma y cuáles se pueden probar de forma independiente."
+    "cuerpo": "## Qué estudia\n\nLa memoria describe el desarrollo de una experiencia con Unreal Editor for Fortnite. Incluye construcción de nivel, configuración de mecánicas y lógica basada en dispositivos, con una fase de pruebas de usuario. El proyecto muestra que se puede obtener una experiencia funcional combinando módulos de Fortnite Creative. El resultado corresponde a ese proyecto y a las herramientas que utilizó.\n\n## Aplicación al diseño\n\nEn un prototipo con dispositivos, dibuja qué evento activa cada objetivo y en qué orden. Prueba que se pueda reiniciar la partida sin conservar estados de la ronda anterior. Registra aparte las reglas que se pueden explicar desde el nivel y las que solo se conocen por la interfaz.",
+    "puntosClave": [
+      "Configurar dispositivos forma parte del diseño de reglas.",
+      "El reinicio ayuda a detectar dependencias entre eventos."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Fortnite",
+        "observacion": "Ecosistema en que se creó el proyecto, mediante UEFN."
+      }
+    ]
   },
   {
     "id": "lenguas-logros",
@@ -9660,7 +9802,13 @@
     "resumen": "Memoria de diseño e implementación de un simulador de mercado en un juego de granja.",
     "referencia": "Repositorio de la Universidad Jaguelónica",
     "fuente": "https://ruj.uj.edu.pl/entities/publication/0b74e0b4-38ec-4420-b468-8b113a0ef7d6",
-    "cuerpo": "Memoria de diseño e implementación de un simulador de mercado en un juego de granja.\n\n## Cómo llevarlo a un proyecto\n\nTraza de qué acciones depende el capital que vuelve al bucle principal."
+    "cuerpo": "## Qué estudia\n\nLa memoria integra un mercado de productos agrícolas en un prototipo de granja hecho en Godot. Las cotizaciones reaccionan a eventos, clima y actividad comercial. La venta de una gran cantidad puede generar sobreoferta. Para revisar estabilidad, el trabajo combina pruebas automatizadas, simulaciones prolongadas y pruebas manuales. Un límite reconocido es que aumentar el capital reduce la importancia del riesgo financiero.\n\n## Aplicación al diseño\n\nSimula dos ciclos de cultivo con el mismo clima y concentra la venta en un solo producto en uno de ellos. Compara ingresos y cotización futura. Después repite desde un patrimonio mayor para comprobar si una pérdida comparable sigue afectando a las decisiones.\n\n## Juegos mencionados\n\nLa descripción consultada no identifica por título un videojuego como caso central.",
+    "puntosClave": [
+      "Las ventas del jugador pueden afectar al siguiente precio.",
+      "La importancia del riesgo cambia con el capital disponible."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-mecanicas-motivacion",
@@ -9814,7 +9962,13 @@
     "resumen": "Memoria sobre un desarrollo de juego para Android.",
     "referencia": "Universidad de Tartu · DSpace",
     "fuente": "https://dspace.ut.ee/items/25c3be97-9ddb-47f6-a0e0-5c05cd17e021",
-    "cuerpo": "Memoria sobre un desarrollo de juego para Android.\n\n## Cómo llevarlo a un proyecto\n\nÚsala para examinar qué límites del dispositivo afectan al diseño de interacción."
+    "cuerpo": "## Qué estudia\n\nEl trabajo documenta un juego musical para Android capaz de utilizar música del jugador. La memoria presta atención al trabajo en hilos y a detectar cuándo se produce un ataque sonoro, dos problemas que condicionan cómo se prepara la interacción al partir de un archivo musical. El prototipo incorpora los elementos descritos y el autor deja pendiente el acabado comercial.\n\n## Aplicación al diseño\n\nCompara una pista con ataques claros y otra con entradas progresivas. Registra qué eventos estima el detector y si coinciden con los instantes que una persona anticipa. Anota también qué hace la interfaz mientras se analiza el archivo para evitar confundir espera con bloqueo.\n\n## Juegos mencionados\n\nLa descripción consultada no identifica por título un videojuego como caso central.",
+    "puntosClave": [
+      "La detección de ataques musicales genera referencias temporales.",
+      "La variedad de archivos condiciona la respuesta del prototipo."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-battle-success",
@@ -9836,7 +9990,22 @@
     "resumen": "Proyecto de juego orientado a desarrollar vocabulario estonio.",
     "referencia": "Universidad de Tartu · DSpace",
     "fuente": "https://dspace.ut.ee/items/2f58648d-0944-41ab-8145-902b19abbb5a",
-    "cuerpo": "Proyecto de juego orientado a desarrollar vocabulario estonio.\n\n## Cómo llevarlo a un proyecto\n\nSepara acertar por reconocimiento de poder recuperar la palabra sin pistas."
+    "cuerpo": "## Qué estudia\n\nEl proyecto de Tartu desarrolla un juego de vocabulario estonio para personas con dominio avanzado o nativo. Su resumen identifica Figgerits como una referencia para la estructura del puzle. Las definiciones y términos se extraen de recursos de la lengua estonia, lo que hace que la selección léxica sea parte del diseño del sistema y no solo de la presentación.\n\n## Aplicación al diseño\n\nCompara dos puzles con un número parecido de pistas pero distinto grado de familiaridad de las palabras. Registra cuándo una letra deducida ayuda a descubrir un término y cuándo la definición solo permite resolverlo si ya se conocía de antemano.",
+    "puntosClave": [
+      "El público previsto condiciona el vocabulario.",
+      "Una pista puede ayudar a aprender una palabra o limitarse a comprobar que se conoce."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Täherik",
+        "observacion": "Juego o prototipo mencionado en la fuente."
+      },
+      {
+        "nombre": "Figgerits",
+        "observacion": "Juego o prototipo mencionado en la fuente."
+      }
+    ]
   },
   {
     "id": "lenguas-historia-web",
@@ -9847,7 +10016,13 @@
     "resumen": "Trabajo sobre un juego web histórico.",
     "referencia": "Universidad de Tartu · DSpace",
     "fuente": "https://dspace.ut.ee/items/d7351201-70d7-4c41-a0bb-3d42c3484c5b",
-    "cuerpo": "Trabajo sobre un juego web histórico.\n\n## Cómo llevarlo a un proyecto\n\nIdentifica qué elementos se comunican como información del mundo y cuáles se convierten en decisiones."
+    "cuerpo": "## Qué estudia\n\nLa memoria describe un juego web en que el usuario intenta averiguar el lugar y el momento de una fotografía histórica. El material procede de museos o Wikimedia y todas las imágenes se tomaron en Estonia. El propósito educativo se plasma en una tarea concreta de observación y estimación, con la que se conectan los documentos históricos y la interacción web.\n\n## Aplicación al diseño\n\nEscoge una imagen y enumera qué señales pueden ayudar a situarla en el tiempo o en el espacio. Al mostrar la solución, explica en qué archivo se conserva y qué detalle visible apoyaba una estimación razonable. Registra fecha y procedencia para mantener el contexto histórico.\n\n## Juegos mencionados\n\nLa descripción consultada no identifica por título un videojuego como caso central.",
+    "puntosClave": [
+      "La fotografía funciona como evidencia para jugar.",
+      "La procedencia forma parte de la explicación posterior."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-etica-gamificacion",
@@ -9869,7 +10044,13 @@
     "resumen": "Trabajo sobre soluciones de marketing para juegos de ordenador.",
     "referencia": "Universidad de Tartu · DSpace",
     "fuente": "https://dspace.ut.ee/items/8d04f258-0cb4-4a0d-b814-8068a259f4e2/full",
-    "cuerpo": "Trabajo sobre soluciones de marketing para juegos de ordenador.\n\n## Cómo llevarlo a un proyecto\n\nLee el planteamiento como apoyo para evaluar a quién se comunica un prototipo durante producción."
+    "cuerpo": "## Qué estudia\n\nEl trabajo de grado de Tartu produce una guía y una herramienta de edición y preparación de clips para promocionar juegos de ordenador. Su autor estudió qué métodos utilizaban desarrolladores independientes y empleó esa información para revisar la guía. El proyecto termina con una evaluación de la idoneidad de ambos recursos para facilitar ese trabajo.\n\n## Aplicación al diseño\n\nSelecciona un fragmento que permita explicar una acción del juego en pocos segundos. Compáralo con otro que dependa del contexto anterior y registra qué se entiende sin conocer el prototipo. Separa la facilidad de preparar el vídeo de si transmite bien lo que puede hacer quien juega.\n\n## Juegos mencionados\n\nLa descripción consultada no identifica por título un videojuego como caso central.",
+    "puntosClave": [
+      "El proyecto produce dos recursos y los evalúa.",
+      "El clip promocional debe comunicar una acción fuera del contexto de partida."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-espacio-croata",
@@ -9979,7 +10160,13 @@
     "resumen": "Jere Stenius compara un sistema de árboles de comportamiento de Unity con una máquina de estados en C#.",
     "referencia": "Theseus · repositorio universitario",
     "fuente": "https://www.theseus.fi/bitstream/handle/10024/895577/Stenius_Jere.pdf?sequence=2",
-    "cuerpo": "Jere Stenius compara un sistema de árboles de comportamiento de Unity con una máquina de estados en C#.\n\n## Cómo llevarlo a un proyecto\n\nExpresa una misma regla de comportamiento en ambas representaciones y compara dónde se vuelve difícil de mantener."
+    "cuerpo": "## Qué estudia\n\nJere Stenius documenta dos implementaciones de IA en Unity: un árbol de comportamiento con el sistema de Unity 6 y una máquina de estados escrita en C#. El valor de la comparación está en cómo se expresan las reacciones al entorno y cómo se organiza cada implementación. La memoria construye dos sistemas que pueden utilizarse como base para decidir qué arquitectura se adapta a un proyecto similar.\n\n## Aplicación al diseño\n\nPlantea la misma secuencia de patrulla, detección y retirada en ambos modelos. Registra en qué parte se cambia la prioridad ante dos estímulos simultáneos. Luego añade un comportamiento para comprobar si la organización anterior facilita entender qué regla gana.\n\n## Juegos mencionados\n\nLa descripción consultada no identifica por título un videojuego como caso central.",
+    "puntosClave": [
+      "Las dos estructuras representan el comportamiento de manera distinta.",
+      "El coste de añadir un caso ayuda a valorar la mantenibilidad."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "lenguas-perfiles-rpg",

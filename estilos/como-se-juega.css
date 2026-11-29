@@ -449,12 +449,15 @@ footer { border-top: 1px solid var(--linea); }
   white-space: nowrap;
 }
 .lomo-coleccion span { color: #fff0ce; font-size: .76rem; }
-.lomo-coleccion:nth-child(7n+2) { --cubierta: #844534; }
-.lomo-coleccion:nth-child(7n+3) { --cubierta: #48556a; }
-.lomo-coleccion:nth-child(7n+4) { --cubierta: #715330; }
-.lomo-coleccion:nth-child(7n+5) { --cubierta: #57496a; }
-.lomo-coleccion:nth-child(7n+6) { --cubierta: #3e5e58; }
-.lomo-coleccion:nth-child(7n) { --cubierta: #854c3f; }
+.estanteria > .lomo-coleccion:nth-child(2) { --cubierta: #844534; }
+.estanteria > .lomo-coleccion:nth-child(3) { --cubierta: #405b82; }
+.estanteria > .lomo-coleccion:nth-child(4) { --cubierta: #765324; }
+.estanteria > .lomo-coleccion:nth-child(5) { --cubierta: #624776; }
+.estanteria > .lomo-coleccion:nth-child(6) { --cubierta: #286467; }
+.estanteria > .lomo-coleccion:nth-child(7) { --cubierta: #763648; }
+.estanteria > .lomo-coleccion:nth-child(8) { --cubierta: #515c27; }
+.estanteria > .lomo-coleccion:nth-child(9) { --cubierta: #49417b; }
+.coleccion-creativos > .lomo-coleccion { --cubierta: #53535e; }
 .lomo-coleccion:hover, .lomo-coleccion[aria-pressed="true"] { translate: 0 -5px; }
 .lomo-coleccion[aria-pressed="true"], .lomo-coleccion:focus-visible {
   outline: 2px solid #edc591;

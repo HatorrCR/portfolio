@@ -3156,7 +3156,15 @@ const startingRoutes = [
   ['interfaz', '¿Se entiende qué está pasando?', [
     ['prioridad-hud', 'Identifica el dato que necesitas para tomar la siguiente decisión en el laboratorio.'],
     ['estado-de-accion', 'Comprueba cómo sabes si una acción sigue en curso, ha terminado o ha fallado.']
-  ], 'Elige una acción de tu prototipo y pídele a alguien que la ejecute. Pregúntale cómo supo que había terminado.']
+  ], 'Elige una acción de tu prototipo y pídele a alguien que la ejecute. Pregúntale cómo supo que había terminado.'],
+  ['aprendizaje', '¿El tutorial enseña algo que luego se usa?', [
+    ['tutoriales-laberinto', 'Prueba cómo se aprende qué puerta abre un interruptor.'],
+    ['metodo-evaluar-tutorial', 'Comprueba si la regla se aplica en un reto nuevo sin instrucciones.']
+  ], 'Enséñale a alguien una regla en la primera sala. En la siguiente, cambia la posición de la puerta y retira el aviso. Anota qué intenta antes de pedir ayuda.'],
+  ['dificultad', '¿Qué hace que quieras volver a intentarlo?', [
+    ['reinicio-tras-fallar', 'Compara cuánto tardas en volver al obstáculo con un atajo o un punto de control.'],
+    ['diagnostico-reinicio-desanima', 'Distingue la dificultad del obstáculo de la espera que impone el reinicio.']
+  ], 'Prueba el mismo reto con un reinicio al comienzo y otro justo antes del obstáculo. Mide el tiempo hasta el nuevo intento y observa cuándo se abandona.']
 ];
 
 function showStartingRoutes(entries) {
@@ -3178,13 +3186,14 @@ function showStartingRoutes(entries) {
     }
     const practice = element('details', '', 'ruta-practica');
     practice.append(element('summary', 'Ejercicio práctico'), element('p', exercise));
-    card.append(element('p', disciplines[area][0], 'ruta-inicio-area'), element('h2', question), list, practice);
+    card.append(element('p', (disciplines[area]?.[0] ?? {aprendizaje: 'Tutoriales y aprendizaje', dificultad: 'Dificultad y reintentos'}[area]), 'ruta-inicio-area'), element('h2', question), list, practice);
     grid.append(card);
   }
   document.title = 'Empieza aquí · Cómo se juega';
   document.querySelector('.portada').hidden = true;
   document.querySelector('#catalogo').hidden = true;
   document.querySelector('.barra a[href="?seccion=empieza"]').setAttribute('aria-current', 'page');
+  reading.classList.add('lectura-rutas');
   reading.append(heading, element('p', 'Elige una ruta. Cada una incluye dos recursos y un ejercicio.', 'descripcion-seccion'), grid);
   reading.hidden = false;
 }

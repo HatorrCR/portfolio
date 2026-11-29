@@ -4640,703 +4640,1293 @@
   },
   {
     "id": "sakurai-k_z28rqwdu4",
-    "titulo": "Fighter Reveal Videos",
+    "titulo": "Presentar a un luchador con su propio vídeo",
     "tema": "Marketing",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai cuenta cómo incorporó vídeos de presentación que cualquiera podía ver sin avanzar en el juego.",
+    "cuerpo": "Describe el proceso desde el argumento y el guion gráfico hasta la animática, la imagen final y el sonido. Las repeticiones y herramientas de depuración también ayudan a grabar planos de la partida.",
     "referencia": "Masahiro Sakurai on Creating Games · Fighter Reveal Videos",
     "fuente": "https://www.youtube.com/watch?v=K_z28RqWDU4",
     "video": "https://www.youtube.com/watch?v=K_z28RqWDU4",
     "episodioOriginal": "Fighter Reveal Videos",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Decide el orden y el ritmo de los planos antes de producirlos.",
+      "Reserva herramientas de captura para mostrar acciones concretas."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros. Brawl",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Super Smash Bros. for Nintendo 3DS / Wii U",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Super Smash Bros. Ultimate",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-plpr6-gqemc",
-    "titulo": "Making Sequels",
+    "titulo": "Diseñar una secuela que justifique volver",
     "tema": "Planificación y diseño",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Una secuela parte con sistemas, herramientas y experiencia acumulada.",
+    "cuerpo": "Sakurai propone usar esa ventaja para ampliar las posibilidades del juego y dar a quienes conocen la primera entrega un motivo concreto para volver. Sus observaciones sobre ventas se presentan como criterio profesional, sujeto al resultado y la recepción del original.",
     "referencia": "Masahiro Sakurai on Creating Games · Making Sequels",
     "fuente": "https://www.youtube.com/watch?v=plPR6-Gqemc",
     "video": "https://www.youtube.com/watch?v=plPR6-Gqemc",
     "episodioOriginal": "Making Sequels",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Identifica qué trabajo de la primera entrega libera tiempo.",
+      "Explica qué experiencia nueva encontrará alguien que ya jugó al original."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros. for Nintendo 3DS / Wii U",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Super Smash Bros. Ultimate",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-wkq2v9kno9i",
-    "titulo": "Odds and Ends of Supervising",
+    "titulo": "Revisar el juego con ejemplos visuales",
     "tema": "Gráficos",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai muestra cómo comunica correcciones con retoques, esquemas y comparaciones.",
+    "cuerpo": "Cuando un ataque parece fallar de forma injusta, revisa tanto el gesto como la colisión. También observa si el personaje y las plataformas siguen distinguiéndose en los escenarios oscuros y desde distintos encuadres.",
     "referencia": "Masahiro Sakurai on Creating Games · Odds and Ends of Supervising",
     "fuente": "https://www.youtube.com/watch?v=wKQ2v9kno9I",
     "video": "https://www.youtube.com/watch?v=wKQ2v9kno9I",
     "episodioOriginal": "Odds and Ends of Supervising",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Dibuja sobre la imagen para ubicar el cambio.",
+      "Revisa colisión y animación cuando el contacto contradiga lo que se ve."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros. Ultimate",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Minecraft",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Castlevania",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Final Fantasy VII",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Final Fantasy VII: Advent Children",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Doom",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-tuhl7ex-rh8",
-    "titulo": "Facial Animations",
+    "titulo": "Hacer legible una expresión facial a distancia",
     "tema": "Animación",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai explica por qué una cara pequeña en pantalla necesita gestos más marcados para que la expresión llegue.",
+    "cuerpo": "Se puede ajustar la apertura de los ojos o la posición de la boca sin perder los rasgos del personaje. Si la cara apenas se mueve en la obra original, el cuerpo puede asumir parte de la actuación.",
     "referencia": "Masahiro Sakurai on Creating Games · Facial Animations",
     "fuente": "https://www.youtube.com/watch?v=TUHL7Ex-RH8",
     "video": "https://www.youtube.com/watch?v=TUHL7Ex-RH8",
     "episodioOriginal": "Facial Animations",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Prueba la expresión a la escala habitual de juego.",
+      "Conserva las limitaciones expresivas que identifican al personaje."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros. Ultimate",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai--nwjt49-cds",
-    "titulo": "Strong Attack, Light Reverb",
+    "titulo": "Dar fuerza al golpe sin alargar su sonido",
     "tema": "Sonido",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "En una pelea con muchos contactos seguidos, un sonido de impacto debe aparecer pronto y dejar espacio al siguiente.",
+    "cuerpo": "Sakurai explica cómo recortar la cola de reverberación y ajustar los golpes rápidos para que la sucesión siga siendo legible. En golpes potentes puede hacer coincidir el sonido con la pausa de impacto.",
     "referencia": "Masahiro Sakurai on Creating Games · Strong Attack, Light Reverb",
     "fuente": "https://www.youtube.com/watch?v=-nWjT49-cds",
     "video": "https://www.youtube.com/watch?v=-nWjT49-cds",
     "episodioOriginal": "Strong Attack, Light Reverb",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Juzga el ataque del sonido en el instante de contacto.",
+      "Escucha juntas las señales que pueden sucederse muy deprisa."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros.",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-8jla5yg16qm",
-    "titulo": "Game & Watch Designs",
+    "titulo": "Adaptar los diseños originales de Game & Watch",
     "tema": "Temas variados",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai enseña patrones de la pantalla LCD que Nintendo facilitó al equipo de Smash.",
+    "cuerpo": "Esos diseños muestran cómo las figuras se construían con posiciones y formas fijas. Consultar ese material ayuda a entender qué rasgos debe mantener Mr. Game & Watch al pasar a un juego con otras posibilidades de animación.",
     "referencia": "Masahiro Sakurai on Creating Games · Game & Watch Designs",
     "fuente": "https://www.youtube.com/watch?v=8JLA5YG16QM",
     "video": "https://www.youtube.com/watch?v=8JLA5YG16QM",
     "episodioOriginal": "Game & Watch Designs",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Busca material de producción cuando adaptes una obra anterior.",
+      "Identifica qué rasgos nacieron de las limitaciones del soporte original."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Game & Watch",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Super Smash Bros.",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai--_3znsiwlnc",
-    "titulo": "I Want to Choose Fast!",
+    "titulo": "Permitir que elegir en un menú sea rápido",
     "tema": "Interfaz",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai revisa cómo el mando y las convenciones de navegación condicionan el tiempo que lleva encontrar una opción.",
+    "cuerpo": "La cruceta puede resolver bien una lista cuando una inclinación de stick exige repetir gestos poco precisos. Un atajo útil para jugadores habituales debe convivir con una ruta fácil de entender.",
     "referencia": "Masahiro Sakurai on Creating Games · I Want to Choose Fast!",
     "fuente": "https://www.youtube.com/watch?v=-_3ZnSiwlnc",
     "video": "https://www.youtube.com/watch?v=-_3ZnSiwlnc",
     "episodioOriginal": "I Want to Choose Fast!",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Mide cuántas entradas exige llegar a una opción frecuente.",
+      "Conserva una ruta visible para quien todavía no conoce los atajos."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros. Melee",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-g7nc6nttmik",
-    "titulo": "The Pros and Cons of Leaderboards",
+    "titulo": "Qué aportan y qué esconden las clasificaciones",
     "tema": "Fundamentos del juego",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai examina cómo un marcador puede dar una meta y ayudar a emparejar a jugadores.",
+    "cuerpo": "En Smash comenta una escala cuya cifra aumenta al superar a más participantes. El diseño de la clasificación cambia cómo se interpreta una posición, y el emparejamiento debe equilibrar cercanía de nivel con tiempo de espera.",
     "referencia": "Masahiro Sakurai on Creating Games · The Pros and Cons of Leaderboards",
     "fuente": "https://www.youtube.com/watch?v=g7nC6NtTMIk",
     "video": "https://www.youtube.com/watch?v=g7nC6NtTMIk",
     "episodioOriginal": "The Pros and Cons of Leaderboards",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Decide qué información ayuda a interpretar el progreso.",
+      "Ajusta el margen de búsqueda sin perder de vista la espera."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros. Ultimate",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-qi39ahhzncy",
-    "titulo": "The Power of Suggestion",
+    "titulo": "Usar la sensación de urgencia para empezar",
     "tema": "Práctica profesional",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai cuenta una anécdota en la que imaginar que alguien le perseguía cambió su manera de correr.",
+    "cuerpo": "Traslada esa imagen a los plazos de trabajo: imaginar que queda poco puede empujar a empezar y dar ritmo a una sesión. La urgencia se plantea como ejercicio mental antes de llegar a la fecha límite.\n\n## Juegos mencionados\n\nSin títulos confirmados en la revisión.",
     "referencia": "Masahiro Sakurai on Creating Games · The Power of Suggestion",
     "fuente": "https://www.youtube.com/watch?v=QI39AHhZNcY",
     "video": "https://www.youtube.com/watch?v=QI39AHhZNcY",
     "episodioOriginal": "The Power of Suggestion",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Acota qué puedes resolver en un bloque de tiempo.",
+      "Usa la urgencia como estímulo para empezar con margen."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "sakurai-s5u7vqdl-1i",
-    "titulo": "How Multiple People Work on One File",
+    "titulo": "Coordinar cambios de varias personas en un archivo",
     "tema": "Programación y tecnología",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "En equipos grandes, dos ediciones pueden competir por el mismo recurso.",
+    "cuerpo": "Sakurai explica cómo un sistema de gestión ayuda a bloquear archivos cuando corresponde, combinar cambios compatibles y recuperar versiones. Cuando la combinación automática deja discrepancias, alguien debe revisar qué pretendía cada edición.\n\n## Juegos mencionados\n\nSin títulos confirmados en la revisión.",
     "referencia": "Masahiro Sakurai on Creating Games · How Multiple People Work on One File",
     "fuente": "https://www.youtube.com/watch?v=s5u7VqDl-1I",
     "video": "https://www.youtube.com/watch?v=s5u7VqDl-1I",
     "episodioOriginal": "How Multiple People Work on One File",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Acuerda cuándo reservar un archivo para una edición exclusiva.",
+      "Conserva versiones que permitan recuperar trabajo perdido."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "sakurai-icl-jmlz1iy",
-    "titulo": "Teaching Players How to Play",
+    "titulo": "Enseñar los controles durante la partida",
     "tema": "Detalles de diseño",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai explica que una instrucción cobra sentido cuando el jugador puede aplicarla mientras avanza.",
+    "cuerpo": "Un texto largo o una sala de práctica separada pueden retrasar ese momento. Recuerda como oportunidad perdida el tutorial práctico que no llegó a la versión final de Ultimate.",
     "referencia": "Masahiro Sakurai on Creating Games · Teaching Players How to Play",
     "fuente": "https://www.youtube.com/watch?v=Icl-jMlz1iY",
     "video": "https://www.youtube.com/watch?v=Icl-jMlz1iY",
     "episodioOriginal": "Teaching Players How to Play",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Da una razón jugable para practicar cada control.",
+      "Reserva tiempo de producción para diseñar y probar el tutorial."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros.",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Super Smash Bros. Ultimate",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-omefox21-wc",
-    "titulo": "Making Things Look Miniature",
+    "titulo": "Qué hace que un escenario parezca una miniatura",
     "tema": "Gráficos",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "El desenfoque con poca profundidad de campo puede evocar una fotografía de maqueta.",
+    "cuerpo": "Sakurai añade que la saturación y el color de los elementos lejanos también alteran la escala que percibimos. La escena completa es la referencia para comprobar si una montaña, edificio o vehículo parece tener el tamaño esperado.",
     "referencia": "Masahiro Sakurai on Creating Games · Making Things Look Miniature",
     "fuente": "https://www.youtube.com/watch?v=omeFOX21-wc",
     "video": "https://www.youtube.com/watch?v=omeFOX21-wc",
     "episodioOriginal": "Making Things Look Miniature",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Prueba el desenfoque con el encuadre final.",
+      "Ajusta el color de los elementos lejanos junto al primer plano."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros.",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-anerciyfjjo",
-    "titulo": "It’s Easier If They Already Know",
+    "titulo": "Aprovechar los controles que el público ya conoce",
     "tema": "Planificación y diseño",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Una convención conocida puede reducir el tiempo necesario para empezar a jugar.",
+    "cuerpo": "Sakurai recuerda que también habrá personas nuevas en el género y propone enseñarles lo necesario y ofrecer reasignación. Algunos juegos dependen de grados de inclinación del stick y deben tenerse en cuenta al ofrecer alternativas.",
     "referencia": "Masahiro Sakurai on Creating Games · It’s Easier If They Already Know",
     "fuente": "https://www.youtube.com/watch?v=ANerCiyfJjo",
     "video": "https://www.youtube.com/watch?v=ANerCiyfJjo",
     "episodioOriginal": "It’s Easier If They Already Know",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Identifica qué controles se pueden reconocer por experiencia previa.",
+      "Ensaya la configuración con personas que llegan por primera vez al género."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros.",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Chelnov",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-pb4mcvedyog",
-    "titulo": "Creators Change, Too",
+    "titulo": "Cómo cambian de rumbo quienes crean videojuegos",
     "tema": "Temas variados",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai reflexiona sobre las personas que dejan de publicar videojuegos y continúan su trabajo en otros ámbitos.",
+    "cuerpo": "La experiencia adquirida puede abrir proyectos que el público anterior desconoce. El episodio propone entender esos cambios como decisiones de carrera y dar espacio a la curiosidad personal.\n\n## Juegos mencionados\n\nSin títulos confirmados en la revisión.",
     "referencia": "Masahiro Sakurai on Creating Games · Creators Change, Too",
     "fuente": "https://www.youtube.com/watch?v=pb4MCvedyOg",
     "video": "https://www.youtube.com/watch?v=pb4MCvedyOg",
     "episodioOriginal": "Creators Change, Too",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Una etapa nueva puede aprovechar lo aprendido en la anterior.",
+      "La relación del público con una obra cuenta solo una parte de la carrera de su autor."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "sakurai-j1qlm0yfouy",
-    "titulo": "Finish Everything Within the Day",
+    "titulo": "Responder a las revisiones dentro del día",
     "tema": "Gestión de equipos",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai describe un flujo de trabajo en el que responde a solicitudes de revisión el mismo día y por orden de llegada.",
+    "cuerpo": "Una decisión retrasada puede detener el trabajo de otras personas. También reserva horas sin revisiones para poder avanzar en tareas propias que requieren atención continua.\n\n## Juegos mencionados\n\nSin títulos confirmados en la revisión.",
     "referencia": "Masahiro Sakurai on Creating Games · Finish Everything Within the Day",
     "fuente": "https://www.youtube.com/watch?v=j1qLM0yfOuY",
     "video": "https://www.youtube.com/watch?v=j1qLM0yfOuY",
     "episodioOriginal": "Finish Everything Within the Day",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Haz visible por dónde entran las solicitudes.",
+      "Protege un bloque de concentración sin dejar revisiones pendientes de forma indefinida."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "sakurai-g5uoouqdxxs",
-    "titulo": "What is “Play”?",
+    "titulo": "Cuatro formas de entender el juego con Caillois",
     "tema": "Fundamentos del juego",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai recurre a la competición, el azar, la imitación y el vértigo como formas de examinar por qué jugamos.",
+    "cuerpo": "Relaciona su idea de tensión y respuesta con la competición, y observa cómo el azar o la sensación física pueden modificar la experiencia. Las categorías ayudan a reconocer ingredientes que pueden coexistir en una misma partida.\n\n## Juegos mencionados\n\nSin títulos confirmados en la revisión.",
     "referencia": "Masahiro Sakurai on Creating Games · What is “Play”?",
     "fuente": "https://www.youtube.com/watch?v=g5uooUqdXXs",
     "video": "https://www.youtube.com/watch?v=g5uooUqdXXs",
     "episodioOriginal": "What is “Play”?",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Identifica qué papel tiene cada forma de juego en el prototipo.",
+      "Examinar una partida permite distinguir qué parte depende de decidir, imitar o adaptarse."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "sakurai-x0gdwg2q7z8",
-    "titulo": "Blade Trails",
+    "titulo": "Dibujar el recorrido de una hoja al atacar",
     "tema": "Efectos",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "La estela ayuda a ver hacia dónde se movió el arma y cuánto abarcó el golpe.",
+    "cuerpo": "Sakurai muestra cómo construirla con una cinta que pierde opacidad y cómo recurrir a una imagen plana si el movimiento sucede en un fotograma. También ajusta la animación para que el recorrido de la estela se entienda.",
     "referencia": "Masahiro Sakurai on Creating Games · Blade Trails",
     "fuente": "https://www.youtube.com/watch?v=X0GdWg2Q7z8",
     "video": "https://www.youtube.com/watch?v=X0GdWg2Q7z8",
     "episodioOriginal": "Blade Trails",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Adapta la forma de la estela al arma.",
+      "Comprueba que gesto y efecto describen la misma trayectoria."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros.",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-y4-es6ezui8",
-    "titulo": "Let Them Skip, Let Them Pause",
+    "titulo": "Permitir saltar y pausar las secuencias",
     "tema": "Interfaz",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai propone dar control sobre logotipos, intermedios y escenas cuando la partida se detiene.",
+    "cuerpo": "Saltar una secuencia completa y pasar una línea de diálogo son necesidades distintas. La pausa también importa si la persona quiere ver la escena y necesita interrumpirla momentáneamente.\n\n## Juegos mencionados\n\nSin títulos confirmados en la revisión.",
     "referencia": "Masahiro Sakurai on Creating Games · Let Them Skip, Let Them Pause",
     "fuente": "https://www.youtube.com/watch?v=Y4-eS6Ezui8",
     "video": "https://www.youtube.com/watch?v=Y4-eS6Ezui8",
     "episodioOriginal": "Let Them Skip, Let Them Pause",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Permite saltos acordes con el tipo de contenido.",
+      "Incluye una pausa para las escenas largas."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "sakurai-tjdmdxnwu5g",
-    "titulo": "Flipped Animation",
+    "titulo": "Reflejar animaciones sin perder la expresión",
     "tema": "Animación",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "En una vista lateral, girar un personaje puede ocultar parte de la cara.",
+    "cuerpo": "Reflejar las poses permite conservar la lectura, pero también cambia la mano que sostiene un arma y altera elementos asimétricos. Sakurai propone prever esas excepciones y ajustar el ángulo de las poses cuando sea necesario.",
     "referencia": "Masahiro Sakurai on Creating Games · Flipped Animation",
     "fuente": "https://www.youtube.com/watch?v=TJDMDxnWU5g",
     "video": "https://www.youtube.com/watch?v=TJDMDxnWU5g",
     "episodioOriginal": "Flipped Animation",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Comprueba qué se pierde al mostrar el lado contrario.",
+      "Identifica accesorios y gestos que necesitan una animación propia."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros.",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Super Smash Bros. Brawl",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Street Fighter II",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Street Fighter IV",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Super Street Fighter II",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Kirby",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-rwe-een3hyu",
-    "titulo": "Customization Lets Your Imagination Play",
+    "titulo": "Hacer que personalizar sea parte de la diversión",
     "tema": "Planificación y diseño",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai plantea que un sistema de equipo o piezas también se juega mientras se comparan opciones.",
+    "cuerpo": "Mostrar el efecto, señalar ventajas y desventajas y permitir una prueba inmediata convierte la elección en una exploración. El orden y los iconos ayudan a volver a encontrar lo que se quiere cambiar.\n\n## Juegos mencionados\n\nSin títulos confirmados en la revisión.",
     "referencia": "Masahiro Sakurai on Creating Games · Customization Lets Your Imagination Play",
     "fuente": "https://www.youtube.com/watch?v=rwE-EEn3hYU",
     "video": "https://www.youtube.com/watch?v=rwE-EEn3hYU",
     "episodioOriginal": "Customization Lets Your Imagination Play",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Permite probar una variación antes de comprometerse con ella.",
+      "Haz visibles las diferencias además de sus valores numéricos."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "sakurai-5pjc1ylmbhk",
-    "titulo": "Long Ago, Numbers Were Used to Draw Pixel Art",
+    "titulo": "Cuando el pixel art se introducía con números",
     "tema": "Temas variados",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai recuerda cómo algunos microordenadores representaban los píxeles mediante dígitos hexadecimales.",
+    "cuerpo": "Cada valor podía describir un patrón diminuto y varias capas permitían combinar colores. El episodio muestra cómo se almacenaban imágenes con muy poca memoria y por qué convenía codificar de forma compacta las repeticiones.\n\n## Juegos mencionados\n\nSin títulos confirmados en la revisión.",
     "referencia": "Masahiro Sakurai on Creating Games · Long Ago, Numbers Were Used to Draw Pixel Art",
     "fuente": "https://www.youtube.com/watch?v=5pJC1YLMbhk",
     "video": "https://www.youtube.com/watch?v=5pJC1YLMbhk",
     "episodioOriginal": "Long Ago, Numbers Were Used to Draw Pixel Art",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Un patrón de bits puede representar varios píxeles.",
+      "La forma de almacenar el dibujo condicionó las herramientas de la época."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "sakurai-240nq--7xvu",
-    "titulo": "Dealing With Color Disparity",
+    "titulo": "Alinear el color entre monitores del equipo",
     "tema": "Gráficos",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "El mismo archivo puede verse distinto en dos pantallas y bajo luces diferentes.",
+    "cuerpo": "Sakurai propone comparar el material con una referencia compartida y revisar las condiciones de iluminación. El objetivo es que arte y supervisión puedan discutir una diferencia de color sin confundirla con lo que añade la pantalla.\n\n## Juegos mencionados\n\nSin títulos confirmados en la revisión.",
     "referencia": "Masahiro Sakurai on Creating Games · Dealing With Color Disparity",
     "fuente": "https://www.youtube.com/watch?v=240NQ--7xvU",
     "video": "https://www.youtube.com/watch?v=240NQ--7xvU",
     "episodioOriginal": "Dealing With Color Disparity",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Acuerda una pantalla de referencia visible para el equipo.",
+      "Revisa el efecto de la iluminación de la sala al comparar colores."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "sakurai-b9cokyq2tes",
-    "titulo": "Giving Feedback for Sound Effects",
+    "titulo": "Dar indicaciones útiles sobre un efecto sonoro",
     "tema": "Sonido",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Describir un sonido solo con una onomatopeya deja abiertas cuestiones como su duración, textura y función.",
+    "cuerpo": "Sakurai recomienda explicar qué debe comunicar y añadir comparaciones o grabaciones que se puedan escuchar. La decisión final depende de cómo funciona el sonido al encontrarse con la acción.\n\n## Juegos mencionados\n\nSin títulos confirmados en la revisión.",
     "referencia": "Masahiro Sakurai on Creating Games · Giving Feedback for Sound Effects",
     "fuente": "https://www.youtube.com/watch?v=B9CokyQ2Tes",
     "video": "https://www.youtube.com/watch?v=B9CokyQ2Tes",
     "episodioOriginal": "Giving Feedback for Sound Effects",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Describe el papel del sonido antes de sugerir su timbre.",
+      "Adjunta referencias que permitan escuchar la diferencia que buscas."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "sakurai--4opgnbnjci",
-    "titulo": "Show the Actual Game!",
+    "titulo": "Enseñar el juego real pronto en un tráiler",
     "tema": "Marketing",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai se fija en el tiempo que tarda un vídeo promocional en mostrar una partida.",
+    "cuerpo": "Presentar antes los logotipos o la historia puede demorar la razón por la que alguien jugaría. Esto pesa especialmente cuando el público aún desconoce la obra y necesita una muestra concreta para situarla.\n\n## Juegos mencionados\n\nSin títulos confirmados en la revisión.",
     "referencia": "Masahiro Sakurai on Creating Games · Show the Actual Game!",
     "fuente": "https://www.youtube.com/watch?v=-4oPgNbnJCI",
     "video": "https://www.youtube.com/watch?v=-4oPgNbnJCI",
     "episodioOriginal": "Show the Actual Game!",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Mide cuánto tarda en aparecer la primera acción representativa.",
+      "Escoge imágenes de juego que permitan entender la propuesta."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "sakurai-2lvpc7biywm",
-    "titulo": "Staying True to Your Concept",
+    "titulo": "Mantener un concepto claro durante la producción",
     "tema": "Práctica profesional",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "El concepto reúne el atractivo que el equipo quiere desarrollar y ayuda a decidir qué merece crecer.",
+    "cuerpo": "Sakurai propone reconocer los hallazgos que aparecen al probar el juego y valorar si refuerzan esa dirección. Un giro amplio y tardío puede inutilizar meses de trabajo que respondían a otra idea.\n\n## Juegos mencionados\n\nSin títulos confirmados en la revisión.",
     "referencia": "Masahiro Sakurai on Creating Games · Staying True to Your Concept",
     "fuente": "https://www.youtube.com/watch?v=2LvPC7bIywM",
     "video": "https://www.youtube.com/watch?v=2LvPC7bIywM",
     "episodioOriginal": "Staying True to Your Concept",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Usa el concepto para evaluar lo que aparece en las pruebas.",
+      "Considera qué trabajo se pierde antes de cambiar la dirección general."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "sakurai-eguvh3ymvcm",
-    "titulo": "Faithfulness Comes First in Licensed Games",
+    "titulo": "Trasladar una licencia a situaciones jugables",
     "tema": "Fundamentos del juego",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai explica que el público de una licencia puede llegar buscando personajes, lugares o comportamientos concretos.",
+    "cuerpo": "La adaptación puede partir de momentos de la obra que ya sugieren acciones y aprovechar zonas poco descritas para inventar. El criterio es que esas decisiones mantengan reconocible la experiencia que atrajo a sus seguidores.",
     "referencia": "Masahiro Sakurai on Creating Games · Faithfulness Comes First in Licensed Games",
     "fuente": "https://www.youtube.com/watch?v=EgUvH3YMVCM",
     "video": "https://www.youtube.com/watch?v=EgUvH3YMVCM",
     "episodioOriginal": "Faithfulness Comes First in Licensed Games",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Busca escenas que se puedan convertir en decisiones jugables.",
+      "Detecta qué partes permiten ampliar la obra sin romper sus convenciones."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Megami Tensei",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Persona",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Naruto",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Super Smash Bros.",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-e9v_fwugowy",
-    "titulo": "Randomness Spices Games Up",
+    "titulo": "Introducir azar que obligue a adaptarse",
     "tema": "Detalles de diseño",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai distingue variaciones que mantienen fresca una partida repetida de resultados donde apenas se puede intervenir.",
+    "cuerpo": "La aleatoriedad puede pedir que se cambie de estrategia ante una situación nueva. En una competición que pretende medir habilidades concretas, conviene comprobar cuánto pesa ese componente en el desenlace.",
     "referencia": "Masahiro Sakurai on Creating Games · Randomness Spices Games Up",
     "fuente": "https://www.youtube.com/watch?v=e9v_FwUGOwY",
     "video": "https://www.youtube.com/watch?v=e9v_FwUGOwY",
     "episodioOriginal": "Randomness Spices Games Up",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Da tiempo o herramientas para reaccionar al resultado aleatorio.",
+      "Revisa si el jugador puede explicar qué habría podido hacer de otra forma."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Wizardry",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Super Smash Bros.",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-cb85ohwd9o8",
-    "titulo": "Turning Gift-Giving Into a Game",
+    "titulo": "Convertir un reparto de regalos en un juego",
     "tema": "Temas variados",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai cuenta cómo repartía juegos y dispositivos entre compañeros mediante sorteos o pequeñas competiciones.",
+    "cuerpo": "El formato convertía un reparto rutinario en un encuentro informal. El episodio sitúa esa práctica dentro de la relación cotidiana entre quien dirige y las personas que hacen el juego.",
     "referencia": "Masahiro Sakurai on Creating Games · Turning Gift-Giving Into a Game",
     "fuente": "https://www.youtube.com/watch?v=CB85OhWD9o8",
     "video": "https://www.youtube.com/watch?v=CB85OhWD9o8",
     "episodioOriginal": "Turning Gift-Giving Into a Game",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "El valor de la actividad puede estar en compartir un momento.",
+      "Un juego breve facilita la participación sin prolongar el reparto."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros.",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Samurai Kirby",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-nawungpydi4",
-    "titulo": "Don’t Put Decisions Off",
+    "titulo": "Resolver una decisión antes de dejar al equipo esperando",
     "tema": "Gestión de equipos",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Una reunión puede terminar con una cuestión abierta que impide avanzar a varias personas.",
+    "cuerpo": "Sakurai propone que quien tiene autoridad decida cuando dispone de información suficiente. Si las pruebas muestran que la decisión falla, se puede corregir el aspecto concreto sin dejar indefinido todo el trabajo.\n\n## Juegos mencionados\n\nSin títulos confirmados en la revisión.",
     "referencia": "Masahiro Sakurai on Creating Games · Don’t Put Decisions Off",
     "fuente": "https://www.youtube.com/watch?v=NaWuNgpYDi4",
     "video": "https://www.youtube.com/watch?v=NaWuNgpYDi4",
     "episodioOriginal": "Don’t Put Decisions Off",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Lleva datos y opciones a quien puede decidir.",
+      "Haz explícito qué se puede revisar después de probar."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "sakurai-xagkrtpaufi",
-    "titulo": "Motion Blur",
+    "titulo": "Usar desenfoque para explicar el movimiento",
     "tema": "Gráficos",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "El desenfoque puede hacer visible el recorrido entre fotogramas, desde una textura dibujada para una pieza que gira hasta un efecto calculado.",
+    "cuerpo": "Sakurai advierte que el exceso dificulta reconocer qué está ocurriendo. La intensidad adecuada depende del movimiento, el encuadre y cuánto detalle debe seguir identificándose.",
     "referencia": "Masahiro Sakurai on Creating Games · Motion Blur",
     "fuente": "https://www.youtube.com/watch?v=xAgkRtpAUFI",
     "video": "https://www.youtube.com/watch?v=xAgkRtpAUFI",
     "episodioOriginal": "Motion Blur",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Prueba el efecto en la acción que necesita comunicar.",
+      "Valora un ajuste de intensidad cuando cambie la legibilidad."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Kirby Air Ride",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Super Smash Bros. Ultimate",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "The Matrix tech demo",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-ezwcc2_8ozu",
-    "titulo": "Game Essence in Action Games",
+    "titulo": "Leer el riesgo de cada acción en un juego de acción",
     "tema": "Fundamentos del juego",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai analiza acciones como saltar, esquivar o parar un golpe según lo que permiten ganar y el peligro que abren.",
+    "cuerpo": "Una parada puede dar una gran ventaja a cambio de acertar un momento comprometido. El episodio invita a trasladar esa decisión de diseño, incluso cuando la forma de ejecutarla cambia.\n\n## Juegos mencionados\n\nSin títulos confirmados en la revisión.",
     "referencia": "Masahiro Sakurai on Creating Games · Game Essence in Action Games",
     "fuente": "https://www.youtube.com/watch?v=EzwCc2_8OzU",
     "video": "https://www.youtube.com/watch?v=EzwCc2_8OzU",
     "episodioOriginal": "Game Essence in Action Games",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Describe qué se gana y cuándo aparece la exposición.",
+      "Compara el alcance de una acción con los recursos que consume."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "sakurai-hyhajz0wbfu",
-    "titulo": "Animation Blending",
+    "titulo": "Mezclar animaciones sin perder el ritmo de la acción",
     "tema": "Animación",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Una transición puede partir de varias poses si el jugador tiene permitido cancelar un movimiento.",
+    "cuerpo": "La mezcla ayuda a enlazar el estado actual con el siguiente, aunque una transición larga puede restar claridad al gesto de entrada. Sakurai recomienda decidir su duración según lo que la acción necesita hacer visible.",
     "referencia": "Masahiro Sakurai on Creating Games · Animation Blending",
     "fuente": "https://www.youtube.com/watch?v=HYHajZ0wBfU",
     "video": "https://www.youtube.com/watch?v=HYHajZ0wBfU",
     "episodioOriginal": "Animation Blending",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Prueba la transición desde distintas poses de origen.",
+      "Acorta la mezcla si retrasa el momento que confirma la acción."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros.",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-adbccqtuatc",
-    "titulo": "Debug Mode",
+    "titulo": "Diseñar un modo de depuración que ahorre trabajo",
     "tema": "Programación y tecnología",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai describe herramientas internas que permiten preparar situaciones y estudiar el estado del juego sin repetir toda una partida.",
+    "cuerpo": "Usarlas desde el mando facilita probar el resultado en su contexto habitual. La utilidad del modo depende tanto de qué funciones ofrece como de lo rápido que se pueden localizar.",
     "referencia": "Masahiro Sakurai on Creating Games · Debug Mode",
     "fuente": "https://www.youtube.com/watch?v=AdBcCQtuATc",
     "video": "https://www.youtube.com/watch?v=AdBcCQtuATc",
     "episodioOriginal": "Debug Mode",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Identifica qué preparación se repite en cada prueba.",
+      "Organiza los controles de depuración según su frecuencia de uso."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros.",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-bo_q72ug1ea",
-    "titulo": "Crafting “Similar” Games",
+    "titulo": "Cómo dar carácter propio a un juego parecido a otro",
     "tema": "Planificación y diseño",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai reconoce que partir de una obra conocida puede ayudar a entender un género y completar un primer proyecto.",
+    "cuerpo": "Durante el desarrollo, la propuesta necesita adquirir situaciones y atractivos que el referente no ofrece. Conviene comparar obras jugables para descubrir qué razones tendría alguien para dedicar tiempo a la nueva.\n\n## Juegos mencionados\n\nSin títulos confirmados en la revisión.",
     "referencia": "Masahiro Sakurai on Creating Games · Crafting “Similar” Games",
     "fuente": "https://www.youtube.com/watch?v=BO_q72ug1eA",
     "video": "https://www.youtube.com/watch?v=BO_q72ug1eA",
     "episodioOriginal": "Crafting “Similar” Games",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Define qué ventaja propia ofrece la versión terminada.",
+      "Prueba si las diferencias cambian cómo se juega."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "sakurai-8nfmt4og6hg",
-    "titulo": "Button Settings",
+    "titulo": "Diseñar una pantalla de reasignación de botones",
     "tema": "Interfaz",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai propone representar el mando de forma gráfica para relacionar cada botón con su función.",
+    "cuerpo": "Una misma orden puede tener varias entradas y se pueden guardar configuraciones para recuperarlas. La pantalla debería hacer evidente qué cambia en cada reasignación y facilitar probar el resultado.",
     "referencia": "Masahiro Sakurai on Creating Games · Button Settings",
     "fuente": "https://www.youtube.com/watch?v=8nfMt4oG6hg",
     "video": "https://www.youtube.com/watch?v=8nfMt4oG6hg",
     "episodioOriginal": "Button Settings",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Muestra la posición física del botón al configurarlo.",
+      "Permite recuperar una distribución guardada."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros.",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-fwwwelxiaew",
-    "titulo": "Competition and Abundance",
+    "titulo": "Competir en un catálogo que sigue creciendo",
     "tema": "Práctica profesional",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai observa que una obra comercial disputa horas tanto con estrenos como con juegos de otras épocas.",
+    "cuerpo": "Los servicios de suscripción hacen más visible esa convivencia. El episodio también se detiene en la ventaja para quien juega: puede aprender de una oferta amplia, fruto de muchos proyectos que asumieron ese riesgo.\n\n## Juegos mencionados\n\nSin títulos confirmados en la revisión.",
     "referencia": "Masahiro Sakurai on Creating Games · Competition and Abundance",
     "fuente": "https://www.youtube.com/watch?v=fWWwELXIAEw",
     "video": "https://www.youtube.com/watch?v=fWWwELXIAEw",
     "episodioOriginal": "Competition and Abundance",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Ten en cuenta los juegos antiguos que siguen atrayendo al público.",
+      "Distingue dónde se descubre la obra de por qué alguien se queda jugando."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "sakurai-gjjt8yoxu_u",
-    "titulo": "A World Without Footprints",
+    "titulo": "Jugar sin saber qué viene después",
     "tema": "Temas variados",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai propone probar de vez en cuando una obra sin tráilers, guías ni opiniones ajenas.",
+    "cuerpo": "Así puede observar qué información recibe durante la partida y cómo interpreta una sorpresa en el momento previsto. Después se pueden contrastar esas primeras impresiones con lecturas o experiencias de otras personas.\n\n## Juegos mencionados\n\nSin títulos confirmados en la revisión.",
     "referencia": "Masahiro Sakurai on Creating Games · A World Without Footprints",
     "fuente": "https://www.youtube.com/watch?v=GJJT8Yoxu_U",
     "video": "https://www.youtube.com/watch?v=GJJT8Yoxu_U",
     "episodioOriginal": "A World Without Footprints",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Anota lo que el propio juego te permite deducir.",
+      "Deja la comparación con otras impresiones para después de jugar."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "sakurai-feekebw26ai",
-    "titulo": "Presenting Scores",
+    "titulo": "Dar significado a la unidad de puntuación",
     "tema": "Planificación y diseño",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Una cifra cambia de sentido si se presenta como dinero, edad o nivel de poder.",
+    "cuerpo": "Sakurai invita a elegir una unidad que encaje con la actividad y a mostrar cómo aumenta. Un recuento visible puede dar tiempo para percibir la ganancia y vincularla con la acción que la produjo.",
     "referencia": "Masahiro Sakurai on Creating Games · Presenting Scores",
     "fuente": "https://www.youtube.com/watch?v=FeekeBW26AI",
     "video": "https://www.youtube.com/watch?v=FeekeBW26AI",
     "episodioOriginal": "Presenting Scores",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Decide qué representa la cifra dentro del juego.",
+      "Ajusta cómo y cuándo se presenta el aumento."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Brain Age",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Wii Fit",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Mighty Bomb Jack",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Solomon's Key",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Burnout",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Super Smash Bros.",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-rxwo0qckjdk",
-    "titulo": "Making Effects the Right Size",
+    "titulo": "Ajustar el tamaño de los efectos al entorno",
     "tema": "Efectos",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Una llama grande puede parecer pequeña si está formada por pocos detalles que crecen todos a la vez.",
+    "cuerpo": "Sakurai propone aumentar la densidad con partículas menores o patrones superpuestos. La escala depende de cómo el efecto se relaciona con el escenario y de qué se reconoce al verlo en movimiento.",
     "referencia": "Masahiro Sakurai on Creating Games · Making Effects the Right Size",
     "fuente": "https://www.youtube.com/watch?v=rXwo0qcKJDk",
     "video": "https://www.youtube.com/watch?v=rXwo0qcKJDk",
     "episodioOriginal": "Making Effects the Right Size",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Prueba el efecto junto a objetos de tamaño conocido.",
+      "Ajusta la densidad antes de aumentar el tamaño de toda la imagen."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros. Ultimate",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai--aa_mjpcpmg",
-    "titulo": "Handicap Systems",
+    "titulo": "Cuánto compensar la diferencia de habilidad",
     "tema": "Detalles de diseño",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai examina cómo los sistemas de ayuda cambian una competición.",
+    "cuerpo": "En una partida informal pueden repartir oportunidades entre personas con experiencia desigual. En un modo que pretende reflejar dominio, los objetos, escenarios o ajustes opcionales permiten decidir qué grado de compensación entra en juego.",
     "referencia": "Masahiro Sakurai on Creating Games · Handicap Systems",
     "fuente": "https://www.youtube.com/watch?v=-aA_mjpCPMg",
     "video": "https://www.youtube.com/watch?v=-aA_mjpCPMg",
     "episodioOriginal": "Handicap Systems",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Decide qué pretende medir cada modo competitivo.",
+      "Prueba si la ayuda todavía deja margen para elegir y anticipar."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Mario Kart",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Super Smash Bros.",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Super Smash Bros. Brawl",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Super Smash Bros. Ultimate",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-4sfoo23m-bi",
-    "titulo": "Making \"Work\" Games Fun",
+    "titulo": "Construir un juego alrededor de un trabajo cotidiano",
     "tema": "Fundamentos del juego",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai describe experiencias que interesan por representar labores reconocibles aunque apenas haya enfrentamiento.",
+    "cuerpo": "El ingreso obtenido puede financiar una mejora que cambia cómo se realiza la tarea siguiente. La continuidad depende de que el trabajo, la ganancia y el siguiente objetivo se conecten sin agotar pronto las posibilidades.",
     "referencia": "Masahiro Sakurai on Creating Games · Making \"Work\" Games Fun",
     "fuente": "https://www.youtube.com/watch?v=4SFOO23m-bI",
     "video": "https://www.youtube.com/watch?v=4SFOO23m-bI",
     "episodioOriginal": "Making \"Work\" Games Fun",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Dibuja el recorrido entre completar una tarea y poder mejorar.",
+      "Comprueba qué opción nueva abre cada mejora."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Car Mechanic Simulator",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Cookie Clicker",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "House Flipper",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "PowerWash Simulator",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-jagi6uk1cu0",
-    "titulo": "Balancing Ambient Sounds",
+    "titulo": "Mezclar el sonido ambiente sin tapar avisos",
     "tema": "Sonido",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai coloca el ambiente por debajo de las señales que el jugador necesita distinguir.",
+    "cuerpo": "El ruido continuo ayuda a dar presencia al lugar, incluso con imágenes estilizadas, pero puede competir con un aviso breve. La prueba consiste en escuchar qué información destaca cuando todas las capas suenan juntas.",
     "referencia": "Masahiro Sakurai on Creating Games · Balancing Ambient Sounds",
     "fuente": "https://www.youtube.com/watch?v=jAgi6Uk1CU0",
     "video": "https://www.youtube.com/watch?v=jAgi6Uk1CU0",
     "episodioOriginal": "Balancing Ambient Sounds",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Da prioridad a los efectos que informan una decisión.",
+      "Ajusta la capa de ambiente mientras sucede la acción más ruidosa."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros.",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-bvepp5n-yse",
-    "titulo": "Making the Imaginary Feel Real",
+    "titulo": "Dar presencia física a un mundo inventado",
     "tema": "Gráficos",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai se fija en qué comunica el material, cómo le afecta la luz y dónde aparece colocado cada objeto.",
+    "cuerpo": "El peso y la función se deducen de su respuesta y de su relación con el lugar. Fuerzas invisibles, como una ráfaga de viento, pueden hacerse perceptibles al afectar a varias cosas de manera coherente.",
     "referencia": "Masahiro Sakurai on Creating Games · Making the Imaginary Feel Real",
     "fuente": "https://www.youtube.com/watch?v=bVEPp5n-ysE",
     "video": "https://www.youtube.com/watch?v=bVEPp5n-ysE",
     "episodioOriginal": "Making the Imaginary Feel Real",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Decide cómo se usa un objeto antes de colocarlo en la escena.",
+      "Haz visible el efecto compartido de la luz o el viento."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros.",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-zwis1l6qvy0",
-    "titulo": "Using Parameters to Establish Characters",
+    "titulo": "Diferenciar personajes mediante parámetros",
     "tema": "Planificación y diseño",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai parte de un personaje neutro y modifica valores hasta que aparecen diferencias que se entienden jugando.",
+    "cuerpo": "Una identidad clara ayuda a escoger qué estadísticas o mecánicas necesita cada integrante del reparto. Las acciones propias también pueden exigir programación específica y deben entrar en el alcance.",
     "referencia": "Masahiro Sakurai on Creating Games · Using Parameters to Establish Characters",
     "fuente": "https://www.youtube.com/watch?v=zwiS1L6QVY0",
     "video": "https://www.youtube.com/watch?v=zwiS1L6QVY0",
     "episodioOriginal": "Using Parameters to Establish Characters",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Usa una base comparable para probar contrastes.",
+      "Presupuesta el trabajo de las mecánicas exclusivas."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Kirby series",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      },
+      {
+        "nombre": "Super Smash Bros. Ultimate",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-j6pnwcup78g",
-    "titulo": "Playing Games in Front of Other People",
+    "titulo": "Preparar una partida de demostración en directo",
     "tema": "Marketing",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai propone pensar qué movimientos, situaciones y decisiones debería ver el público durante una partida mostrada en directo.",
+    "cuerpo": "Un enfrentamiento equilibrado deja espacio para que se vean opciones de las dos partes. Imaginar la presentación también ayuda a detectar qué hace falta explicar antes de enseñar el prototipo.",
     "referencia": "Masahiro Sakurai on Creating Games · Playing Games in Front of Other People",
     "fuente": "https://www.youtube.com/watch?v=j6pnwcuP78g",
     "video": "https://www.youtube.com/watch?v=j6pnwcuP78g",
     "episodioOriginal": "Playing Games in Front of Other People",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Planifica momentos que permitan mostrar cada acción importante.",
+      "Ensaya el ritmo de la demostración con situaciones realmente jugables."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros. Ultimate",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-mqjewmmzuta",
-    "titulo": "Bug Testing Systems",
+    "titulo": "Organizar las pruebas con versiones y tickets",
     "tema": "Gestión de equipos",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai describe un proceso en el que las pruebas se hacen sobre una versión reciente y los fallos reproducibles se registran con gravedad y responsable.",
+    "cuerpo": "Los tickets resueltos conservan el historial para recuperar contexto. Después de una corrección se vuelve a probar porque puede haber cambiado otro comportamiento.",
     "referencia": "Masahiro Sakurai on Creating Games · Bug Testing Systems",
     "fuente": "https://www.youtube.com/watch?v=mQJEWMmZutA",
     "video": "https://www.youtube.com/watch?v=mQJEWMmZutA",
     "episodioOriginal": "Bug Testing Systems",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Identifica la versión al registrar un fallo.",
+      "Conserva pasos, estado y responsable para verificar la corrección."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros.",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-l2ypietspdw",
-    "titulo": "1986: The Year of Legend",
+    "titulo": "Por qué 1986 marcó una etapa del videojuego",
     "tema": "Temas variados",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai repasa lanzamientos de 1986 que iniciaron o consolidaron series duraderas.",
+    "cuerpo": "Los soportes con mayor capacidad permitieron ampliar lo que se podía producir, mientras crecía la competencia por el público. Comenta también cómo ciertos secretos eran atractivos para quien los conocía y barreras para quien jugaba sin pistas.",
     "referencia": "Masahiro Sakurai on Creating Games · 1986: The Year of Legend",
     "fuente": "https://www.youtube.com/watch?v=l2yPIetSPDw",
     "video": "https://www.youtube.com/watch?v=l2yPIetSPDw",
     "episodioOriginal": "1986: The Year of Legend",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Relaciona el aumento de capacidad con los proyectos que llegaron al público.",
+      "Observa cómo circulaba la información necesaria para descubrir los secretos."
+    ],
+    "juegosAnalizados": true,
+    "juegos": [
+      {
+        "nombre": "Super Smash Bros.",
+        "observacion": "Título recogido en el índice de referencias del episodio."
+      }
+    ]
   },
   {
     "id": "sakurai-ncvdmqkrjf8",
-    "titulo": "Portraying Fingers",
+    "titulo": "Posar los dedos para agarrar un objeto",
     "tema": "Animación",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai muestra cómo un agarre diagonal puede seguir la geometría de la mano y el antebrazo al blandir un objeto.",
+    "cuerpo": "En modelos con presupuesto limitado, se pueden reutilizar poses de mano para gestos secundarios. El detalle tiene más valor cuando el objeto ocupa un lugar visible en la acción.\n\n## Juegos mencionados\n\nSin títulos confirmados en la revisión.",
     "referencia": "Masahiro Sakurai on Creating Games · Portraying Fingers",
     "fuente": "https://www.youtube.com/watch?v=nCvdmQKrjf8",
     "video": "https://www.youtube.com/watch?v=nCvdmQKrjf8",
     "episodioOriginal": "Portraying Fingers",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Comprueba el agarre junto con el ángulo del antebrazo.",
+      "Reserva articulación adicional para las manos que deban verse de cerca."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "sakurai-ckxsiux5l_s",
-    "titulo": "Advancing Text",
+    "titulo": "Dejar que cada persona avance el diálogo a su ritmo",
     "tema": "Interfaz",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai señala que la velocidad de lectura cambia de una persona a otra y que pasar cada línea permite seguir una escena sin esperar toda la locución.",
+    "cuerpo": "En otras situaciones, se puede oír el diálogo mientras el jugador conserva el control. La solución depende de cuánto necesita mirar o escuchar para entender lo que ocurre.\n\n## Juegos mencionados\n\nSin títulos confirmados en la revisión.",
     "referencia": "Masahiro Sakurai on Creating Games · Advancing Text",
     "fuente": "https://www.youtube.com/watch?v=CkXSIUX5l_s",
     "video": "https://www.youtube.com/watch?v=CkXSIUX5l_s",
     "episodioOriginal": "Advancing Text",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Permite avanzar cada intervención cuando se lea antes de que termine la voz.",
+      "Comprueba qué información se pierde si el diálogo acompaña a la partida."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "sakurai-sbefyooj0y8",
-    "titulo": "Say It, and It Might Come True",
+    "titulo": "Convertir un juicio derrotista en una pregunta útil",
     "tema": "Práctica profesional",
     "formato": "Vídeo",
     "idioma": "Inglés",
-    "resumen": "Ficha editorial pendiente de revisión.",
-    "cuerpo": "Este episodio ya se puede ver aquí. El resumen, los puntos clave y los juegos citados se incorporarán tras la revisión.",
+    "resumen": "Sakurai reflexiona sobre cómo expresar un problema puede afectar a la disposición con la que se afronta.",
+    "cuerpo": "Propone reformular una queja como una pregunta sobre qué se podría mejorar. El episodio presenta una práctica personal de trabajo y subraya el efecto de compartir conclusiones negativas cuando aún queda margen de actuar.\n\n## Juegos mencionados\n\nSin títulos confirmados en la revisión.",
     "referencia": "Masahiro Sakurai on Creating Games · Say It, and It Might Come True",
     "fuente": "https://www.youtube.com/watch?v=sbEFYooj0Y8",
     "video": "https://www.youtube.com/watch?v=sbEFYooj0Y8",
     "episodioOriginal": "Say It, and It Might Come True",
-    "revisado": false
+    "revisado": true,
+    "puntosClave": [
+      "Describe el problema de forma que permita buscar una acción.",
+      "Separa lo que ya observaste de lo que todavía se puede cambiar."
+    ],
+    "juegosAnalizados": true,
+    "juegos": []
   },
   {
     "id": "sakurai-g3eacneqdv0",

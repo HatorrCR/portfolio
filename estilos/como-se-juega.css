@@ -1164,6 +1164,7 @@ main.marco :is(.ficha, .tarjeta-editorial, .ficha-coleccion, .ruta-inicio) :is(h
   background: var(--tema-panel);
   box-shadow: none;
 }
+#catalogo .contenido-coleccion > .descripcion-seccion + .ficha-coleccion { margin-block-start: 1rem; }
 #catalogo .contenido-coleccion > .ficha-coleccion + .ficha-coleccion { margin-block-start: .55rem; }
 #catalogo .contenido-coleccion > .ficha-coleccion h3,
 #catalogo .fichas-diseno > .tarjeta-editorial h3 { font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.2; }

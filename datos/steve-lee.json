@@ -74,7 +74,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee revisita su charla de GDC sobre cómo distintas disciplinas contribuyen a un nivel.",
-    "cuerpo": "## Qué explica la fuente\n\nEl montaje actualizado permite observar cómo se relacionan el espacio, las acciones y lo que el jugador entiende de la situación, con referencias a otros juegos.\n\n## Aplicación al diseño\n\nEstudia el espacio junto a las acciones que permite. Prueba un recorrido completo y marca dónde se entiende la ruta, se duda o se cambia de plan.",
+    "cuerpo": "## Qué explica la fuente\n\nEl montaje actualizado permite observar cómo se relacionan el espacio, las acciones y lo que el jugador entiende de la situación, con referencias a otros juegos.",
     "puntosClave": [
       "Estudia el espacio junto a las acciones que permite.",
       "La charla se puede recorrer por capítulos."
@@ -102,7 +102,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee explica el diseño del mundo de Alba: A Wildlife Adventure desde su experiencia en el proyecto.",
-    "cuerpo": "## Qué explica la fuente\n\nEl caso permite estudiar un espacio abierto de escala reducida y comparar qué aporta recorrerlo con las actividades que le dan sentido.\n\n## Aplicación al diseño\n\nRelaciona la exploración con lo que se puede descubrir. Prueba un recorrido completo y marca dónde se entiende la ruta, se duda o se cambia de plan.",
+    "cuerpo": "## Qué explica la fuente\n\nEl caso permite estudiar un espacio abierto de escala reducida y comparar qué aporta recorrerlo con las actividades que le dan sentido.",
     "puntosClave": [
       "Estudia la escala en función de las actividades.",
       "Relaciona la exploración con lo que se puede descubrir."
@@ -126,7 +126,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee escribe objetivos, inventaría elementos y ordena momentos de un nivel de Half-Life 2.",
-    "cuerpo": "## Qué explica la fuente\n\nLa secuencia puerta-llave sirve para mostrar por qué importa qué ve primero el jugador. El plan conserva preguntas que pueden resolverse al probar el mapa.\n\n## Aplicación al diseño\n\nUsa el texto para comprobar el orden de la información. Haz una versión mínima que permita probarlo. Anota qué se descubre al recorrerla y qué habría quedado sin comprobar sobre el papel.",
+    "cuerpo": "## Qué explica la fuente\n\nLa secuencia puerta-llave sirve para mostrar por qué importa qué ve primero el jugador. El plan conserva preguntas que pueden resolverse al probar el mapa.",
     "puntosClave": [
       "Ordena primero los objetivos y las acciones.",
       "Usa el texto para comprobar el orden de la información."
@@ -150,7 +150,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee cuestiona lo que se puede aprender al ver únicamente una construcción acelerada.",
-    "cuerpo": "## Qué explica la fuente\n\nEl tema permite distinguir las decisiones sobre qué va a hacer el jugador del trabajo visible de colocar piezas en el editor.\n\n## Aplicación al diseño\n\nMira qué preguntas se resolvieron antes de construir. Haz una versión mínima que permita probarlo. Anota qué se descubre al recorrerla y qué habría quedado sin comprobar sobre el papel.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "cuerpo": "## Qué explica la fuente\n\nEl tema permite distinguir las decisiones sobre qué va a hacer el jugador del trabajo visible de colocar piezas en el editor.",
     "puntosClave": [
       "Mira qué preguntas se resolvieron antes de construir.",
       "Pide una demostración jugable para evaluar las decisiones."
@@ -169,7 +169,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee responde preguntas sobre su experiencia como diseñador de niveles en Dishonored 2.",
-    "cuerpo": "## Qué explica la fuente\n\nEl formato sitúa las decisiones del nivel dentro de un equipo y permite relacionar el oficio con un proyecto publicado.\n\n## Aplicación al diseño\n\nUsa las preguntas para localizar el aspecto profesional que te interese. Pide a alguien que revise el caso sin contexto previo. Anota qué decisión puede explicar después de verlo.",
+    "cuerpo": "## Qué explica la fuente\n\nEl formato sitúa las decisiones del nivel dentro de un equipo y permite relacionar el oficio con un proyecto publicado.",
     "puntosClave": [
       "Lee el caso desde el papel del diseñador dentro del equipo.",
       "Usa las preguntas para localizar el aspecto profesional que te interese."
@@ -193,7 +193,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee compara la época en que editaba niveles de FPS con el uso actual de motores generales.",
-    "cuerpo": "## Qué explica la fuente\n\nDefiende que un nivel completo y jugable permite valorar el diseño de un candidato y que un vídeo de la partida cuenta cosas que se pierden en una captura de un bloqueado vacío.\n\n## Aplicación al diseño\n\nSustituye una captura de tu portfolio por una partida comentada de un minuto. Pide que te indiquen qué decisión de nivel pudieron evaluar al verla.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "cuerpo": "## Qué explica la fuente\n\nDefiende que un nivel completo y jugable permite valorar el diseño de un candidato y que un vídeo de la partida cuenta cosas que se pierden en una captura de un bloqueado vacío.\n\n## Aplicación al diseño\n\nSustituye una captura de tu portfolio por una partida comentada de un minuto. Pide que te indiquen qué decisión de nivel pudieron evaluar al verla.",
     "puntosClave": [
       "Construye con las reglas de un juego que se pueda probar.",
       "Enseña una partida para que se vean las decisiones."
@@ -212,7 +212,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee reúne problemas recurrentes del trazado de niveles.",
-    "cuerpo": "## Qué explica la fuente\n\nEl vídeo sirve para revisar un mapa provisional desde lo que puede hacer y entender el jugador a lo largo del recorrido.\n\n## Aplicación al diseño\n\nRevisa el trazado antes de invertir tiempo en su acabado. Prueba un recorrido completo y marca dónde se entiende la ruta, se duda o se cambia de plan.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "cuerpo": "## Qué explica la fuente\n\nEl vídeo sirve para revisar un mapa provisional desde lo que puede hacer y entender el jugador a lo largo del recorrido.",
     "puntosClave": [
       "Contrasta un problema con lo que ocurre en la partida.",
       "Revisa el trazado antes de invertir tiempo en su acabado."
@@ -231,7 +231,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee analiza un nivel de Dishonored desde su experiencia profesional en la secuela.",
-    "cuerpo": "## Qué explica la fuente\n\nEl formato de crítica permite seguir una revisión sobre una obra jugable y observar qué preguntas surgen al recorrerla.\n\n## Aplicación al diseño\n\nConsidera qué información tiene el jugador desde su posición. Prueba un recorrido completo y marca dónde se entiende la ruta, se duda o se cambia de plan.",
+    "cuerpo": "## Qué explica la fuente\n\nEl formato de crítica permite seguir una revisión sobre una obra jugable y observar qué preguntas surgen al recorrerla.",
     "puntosClave": [
       "Sitúa cada observación en un punto del recorrido.",
       "Considera qué información tiene el jugador desde su posición."
@@ -259,7 +259,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee plantea preguntas de autoevaluación para quienes diseñan niveles.",
-    "cuerpo": "## Qué explica la fuente\n\nSe pueden aplicar a un mapa en curso y responder con ejemplos del recorrido, de las acciones disponibles y de lo que ya se ha comprobado en prueba.\n\n## Aplicación al diseño\n\nAnota qué respuestas requieren observar a otra persona jugar. Prueba un recorrido completo y marca dónde se entiende la ruta, se duda o se cambia de plan.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "cuerpo": "## Qué explica la fuente\n\nSe pueden aplicar a un mapa en curso y responder con ejemplos del recorrido, de las acciones disponibles y de lo que ya se ha comprobado en prueba.",
     "puntosClave": [
       "Lleva cada pregunta a una situación jugable.",
       "Anota qué respuestas requieren observar a otra persona jugar."
@@ -278,7 +278,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee introduce el diseño ortogonal como forma de crear opciones que se distinguen por lo que hacen.",
-    "cuerpo": "## Qué explica la fuente\n\nLa lente sirve para revisar si dos herramientas abren decisiones diferentes ante un problema.\n\n## Aplicación al diseño\n\nComprueba si el comportamiento cambia el plan del jugador. Compara dos variantes con la misma situación inicial. Anota si cambia la decisión disponible o su consecuencia.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "cuerpo": "## Qué explica la fuente\n\nLa lente sirve para revisar si dos herramientas abren decisiones diferentes ante un problema.",
     "puntosClave": [
       "Compara para qué situación sirve cada opción.",
       "Comprueba si el comportamiento cambia el plan del jugador."
@@ -297,7 +297,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee repasa obras que han orientado su práctica.",
-    "cuerpo": "## Qué explica la fuente\n\nLa pieza permite estudiar la influencia profesional de un juego preguntando qué problema deja ver y qué decisión concreta merece observarse en partida.\n\n## Aplicación al diseño\n\nRelaciona cada influencia con una decisión de diseño. Pide a alguien que revise el caso sin contexto previo. Anota qué decisión puede explicar después de verlo.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "cuerpo": "## Qué explica la fuente\n\nLa pieza permite estudiar la influencia profesional de un juego preguntando qué problema deja ver y qué decisión concreta merece observarse en partida.",
     "puntosClave": [
       "Relaciona cada influencia con una decisión de diseño.",
       "El repertorio de juegos se puede seguir en el vídeo."
@@ -316,7 +316,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee reúne ideas de producción alrededor de una pregunta concreta: cómo llegar a una entrega jugable en el plazo previsto.",
-    "cuerpo": "## Qué explica la fuente\n\nLa ficha sirve para revisar el alcance y comprobar qué trabajo separa una idea de una versión que se pueda enseñar o entregar.\n\n## Aplicación al diseño\n\nRevisa el alcance frente al tiempo disponible. Elige una entrega pequeña y comprueba qué resultado se puede verificar antes de ampliar el alcance.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "cuerpo": "## Qué explica la fuente\n\nLa ficha sirve para revisar el alcance y comprobar qué trabajo separa una idea de una versión que se pueda enseñar o entregar.",
     "puntosClave": [
       "Define qué debe estar listo para considerar cerrada la entrega.",
       "Revisa el alcance frente al tiempo disponible."
@@ -335,7 +335,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee enseña dos partes de The Terminal, el encuentro con un Strider y la estación.",
-    "cuerpo": "## Qué explica la fuente\n\nDespués explica qué aporta a un portfolio usar el editor de un juego existente, limitar el alcance y mostrar el trabajo de scripting y diseño dentro de la partida.\n\n## Aplicación al diseño\n\nMuestra el diseño y el scripting en funcionamiento. Pide a alguien que revise el caso sin contexto previo. Anota qué decisión puede explicar después de verlo.",
+    "cuerpo": "## Qué explica la fuente\n\nDespués explica qué aporta a un portfolio usar el editor de un juego existente, limitar el alcance y mostrar el trabajo de scripting y diseño dentro de la partida.",
     "puntosClave": [
       "Usa un alcance que puedas llevar hasta un nivel jugable.",
       "Muestra el diseño y el scripting en funcionamiento."
@@ -359,7 +359,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee recupera el nivel que preparó con Unreal en el proceso para trabajar en BioShock Infinite.",
-    "cuerpo": "## Qué explica la fuente\n\nEs una pieza útil para estudiar qué puede enseñar un ejercicio jugable sobre el criterio de quien diseña un espacio.\n\n## Aplicación al diseño\n\nUsa el mapa para mostrar decisiones que se puedan recorrer. Pide a alguien que revise el caso sin contexto previo. Anota qué decisión puede explicar después de verlo.",
+    "cuerpo": "## Qué explica la fuente\n\nEs una pieza útil para estudiar qué puede enseñar un ejercicio jugable sobre el criterio de quien diseña un espacio.",
     "puntosClave": [
       "Distingue el ejercicio de selección del juego comercial.",
       "Usa el mapa para mostrar decisiones que se puedan recorrer."
@@ -383,7 +383,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee reúne consejos de seis responsables de diseño de niveles.",
-    "cuerpo": "## Qué explica la fuente\n\nLa ficha permite comparar criterios de distintas personas con experiencia revisando candidaturas y pensar qué debe poder comprobarse al abrir una pieza del portfolio.\n\n## Aplicación al diseño\n\nPiensa qué puede evaluar alguien al ver tu pieza por primera vez. Pide a alguien que revise el caso sin contexto previo. Anota qué decisión puede explicar después de verlo.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "cuerpo": "## Qué explica la fuente\n\nLa ficha permite comparar criterios de distintas personas con experiencia revisando candidaturas y pensar qué debe poder comprobarse al abrir una pieza del portfolio.",
     "puntosClave": [
       "Compara qué aspectos se repiten en las respuestas.",
       "Piensa qué puede evaluar alguien al ver tu pieza por primera vez."
@@ -402,7 +402,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee usa un nivel de Portal 2 para mostrar cómo empezar con texto.",
-    "cuerpo": "## Qué explica la fuente\n\nEnumera las mecánicas, pregunta qué las hace interesantes y divide las ideas en momentos de juego. El proceso deja una secuencia que se puede probar aunque el trazado inicial todavía esté abierto.\n\n## Aplicación al diseño\n\nPrueba qué relación tiene cada momento con el siguiente. Haz una versión mínima que permita probarlo. Anota qué se descubre al recorrerla y qué habría quedado sin comprobar sobre el papel.",
+    "cuerpo": "## Qué explica la fuente\n\nEnumera las mecánicas, pregunta qué las hace interesantes y divide las ideas en momentos de juego. El proceso deja una secuencia que se puede probar aunque el trazado inicial todavía esté abierto.",
     "puntosClave": [
       "Haz un inventario de mecánicas antes de cerrar el plano.",
       "Prueba qué relación tiene cada momento con el siguiente."
@@ -426,7 +426,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "La demostración breve muestra a Lee construyendo un puzle en Portal 2.",
-    "cuerpo": "## Qué explica la fuente\n\nSirve para observar qué parte de la idea puede probarse con los elementos del editor antes de ampliar el nivel o llevarlo a una presentación final.\n\n## Aplicación al diseño\n\nPrueba qué necesita entender el jugador para resolverla. Haz una versión mínima que permita probarlo. Anota qué se descubre al recorrerla y qué habría quedado sin comprobar sobre el papel.",
+    "cuerpo": "## Qué explica la fuente\n\nSirve para observar qué parte de la idea puede probarse con los elementos del editor antes de ampliar el nivel o llevarlo a una presentación final.",
     "puntosClave": [
       "Reduce la idea a una interacción que pueda construirse enseguida.",
       "Prueba qué necesita entender el jugador para resolverla."
@@ -450,7 +450,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "En la primera parte de su ejercicio con Doom, Lee prepara el nivel y dibuja el trazado.",
-    "cuerpo": "## Qué explica la fuente\n\nEs un punto de partida para seguir cómo las ideas de una partida empiezan a tomar forma espacial antes de abrir la siguiente fase de construcción.\n\n## Aplicación al diseño\n\nUsa el croquis para revisar orden y conexiones. Haz una versión mínima que permita probarlo. Anota qué se descubre al recorrerla y qué habría quedado sin comprobar sobre el papel.",
+    "cuerpo": "## Qué explica la fuente\n\nEs un punto de partida para seguir cómo las ideas de una partida empiezan a tomar forma espacial antes de abrir la siguiente fase de construcción.",
     "puntosClave": [
       "Anota qué debe ocurrir en el nivel antes de construirlo.",
       "Usa el croquis para revisar orden y conexiones."
@@ -474,7 +474,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "La segunda parte lleva al editor el nivel que Lee había planificado y esbozado.",
-    "cuerpo": "## Qué explica la fuente\n\nEl paso del dibujo a un espacio concreto permite revisar cómo se conectan los lugares y qué preguntas aparecen al intentar poner el plan en juego.\n\n## Aplicación al diseño\n\nDeja que el bloqueado revele qué conviene revisar. Haz una versión mínima que permita probarlo. Anota qué se descubre al recorrerla y qué habría quedado sin comprobar sobre el papel.",
+    "cuerpo": "## Qué explica la fuente\n\nEl paso del dibujo a un espacio concreto permite revisar cómo se conectan los lugares y qué preguntas aparecen al intentar poner el plan en juego.",
     "puntosClave": [
       "Compara el boceto con lo que permite hacer el primer mapa.",
       "Deja que el bloqueado revele qué conviene revisar."
@@ -498,7 +498,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "La conversación recorre los kits modulares, la colaboración entre diseño y arte y la división entre diseño de niveles y misiones.",
-    "cuerpo": "## Qué explica la fuente\n\nTambién explica por qué el bloqueado gris no se ajustaba a parte de su proceso y recupera lugares concretos como Blackreach.\n\n## Aplicación al diseño\n\nDistingue responsabilidades de nivel, misión y arte. Contrasta el consejo con un proyecto propio y registra qué condiciones coinciden y cuáles requieren adaptarlo.",
+    "cuerpo": "## Qué explica la fuente\n\nTambién explica por qué el bloqueado gris no se ajustaba a parte de su proceso y recupera lugares concretos como Blackreach.",
     "puntosClave": [
       "Examina cómo el kit condiciona lo que se puede construir.",
       "Distingue responsabilidades de nivel, misión y arte."
@@ -534,7 +534,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee entrevista a dos responsables de diseño de Respawn sobre Titanfall y su secuela.",
-    "cuerpo": "## Qué explica la fuente\n\nEs una conversación sobre las dificultades de encontrar la forma de dos proyectos y complementa la charla en la que los mismos invitados explican cómo trabajaban en Modern Warfare 2.\n\n## Aplicación al diseño\n\nConsulta la conversación complementaria para comparar procesos. Contrasta el consejo con un proyecto propio y registra qué condiciones coinciden y cuáles requieren adaptarlo.",
+    "cuerpo": "## Qué explica la fuente\n\nEs una conversación sobre las dificultades de encontrar la forma de dos proyectos y complementa la charla en la que los mismos invitados explican cómo trabajaban en Modern Warfare 2.",
     "puntosClave": [
       "Relaciona las dificultades de producción con las decisiones del proyecto.",
       "Consulta la conversación complementaria para comparar procesos."
@@ -566,7 +566,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Los invitados reconstruyen cómo se repartían diseño de nivel y scripting en Modern Warfare 2.",
-    "cuerpo": "## Qué explica la fuente\n\nCliffhanger permite seguir qué estaba previsto en el trazado y qué apareció durante el trabajo de scripting, desde la escalada inicial hasta la persecución en moto de nieve.\n\n## Aplicación al diseño\n\nCompara Cliffhanger con el precedente que mencionan, All Ghillied Up. Contrasta el consejo con un proyecto propio y registra qué condiciones coinciden y cuáles requieren adaptarlo.",
+    "cuerpo": "## Qué explica la fuente\n\nCliffhanger permite seguir qué estaba previsto en el trazado y qué apareció durante el trabajo de scripting, desde la escalada inicial hasta la persecución en moto de nieve.",
     "puntosClave": [
       "Identifica qué parte se resolvió en el trazado y cuál con scripting.",
       "Compara Cliffhanger con el precedente que mencionan, All Ghillied Up."
@@ -634,7 +634,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee aborda cómo un espacio puede acoger varios estilos de juego y usa Dishonored como referencia.",
-    "cuerpo": "## Qué explica la fuente\n\nLa pregunta para el diseño es qué posibilidades se abren cuando el jugador cambia de enfoque dentro del mismo espacio.\n\n## Aplicación al diseño\n\nPrueba el nivel desde estilos distintos para detectar rutas dominantes. Prueba un recorrido completo y marca dónde se entiende la ruta, se duda o se cambia de plan.",
+    "cuerpo": "## Qué explica la fuente\n\nLa pregunta para el diseño es qué posibilidades se abren cuando el jugador cambia de enfoque dentro del mismo espacio.",
     "puntosClave": [
       "Identifica qué enfoques se pueden sostener durante un recorrido.",
       "Prueba el nivel desde estilos distintos para detectar rutas dominantes."
@@ -658,7 +658,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee vuelve sobre su propio trabajo y lo revisa como si tuviera que prepararlo para un juego comercial.",
-    "cuerpo": "## Qué explica la fuente\n\nEs una segunda lectura de la pieza del portfolio que permite comparar qué demostró el original y qué habría que mejorar para una entrega más exigente.\n\n## Aplicación al diseño\n\nDistingue qué funcionó en el portfolio de lo que exigiría una entrega. Prueba un recorrido completo y marca dónde se entiende la ruta, se duda o se cambia de plan.",
+    "cuerpo": "## Qué explica la fuente\n\nEs una segunda lectura de la pieza del portfolio que permite comparar qué demostró el original y qué habría que mejorar para una entrega más exigente.",
     "puntosClave": [
       "Recorre el nivel como si lo hubiera hecho otra persona.",
       "Distingue qué funcionó en el portfolio de lo que exigiría una entrega."
@@ -682,7 +682,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee construye en Hammer una primera versión del nivel de huida que ya se puede jugar de principio a fin.",
-    "cuerpo": "## Qué explica la fuente\n\nEmpieza por conectar el inicio y la salida para probar el recorrido antes de ampliarlo. Después añade el vehículo, una ventana resistente y un primer bloqueado del edificio. Al jugar descubre problemas concretos, como el tamaño del conducto por el que tiene que pasar el jugador. El objetivo de esta versión es hacer visibles esas preguntas pronto.\n\n## Aplicación al diseño\n\nComprueba las dimensiones del mapa recorriéndolo con el personaje. Haz una versión mínima que permita probarlo. Anota qué se descubre al recorrerla y qué habría quedado sin comprobar sobre el papel.",
+    "cuerpo": "## Qué explica la fuente\n\nEmpieza por conectar el inicio y la salida para probar el recorrido antes de ampliarlo. Después añade el vehículo, una ventana resistente y un primer bloqueado del edificio. Al jugar descubre problemas concretos, como el tamaño del conducto por el que tiene que pasar el jugador. El objetivo de esta versión es hacer visibles esas preguntas pronto.",
     "puntosClave": [
       "Conecta el principio y el final antes de añadir complejidad.",
       "Comprueba las dimensiones del mapa recorriéndolo con el personaje."
@@ -706,7 +706,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "La tercera parte de la serie del nivel de huida muestra el bloqueado del acto final.",
-    "cuerpo": "## Qué explica la fuente\n\nSe puede seguir junto al plan escrito del primer vídeo para observar cómo una secuencia descrita en papel se transforma en un lugar que el jugador debe recorrer.\n\n## Aplicación al diseño\n\nUsa el bloqueado para comprobar qué momentos del plan llegan al jugador. Haz una versión mínima que permita probarlo. Anota qué se descubre al recorrerla y qué habría quedado sin comprobar sobre el papel.",
+    "cuerpo": "## Qué explica la fuente\n\nSe puede seguir junto al plan escrito del primer vídeo para observar cómo una secuencia descrita en papel se transforma en un lugar que el jugador debe recorrer.",
     "puntosClave": [
       "Prueba el cierre como parte del recorrido completo.",
       "Usa el bloqueado para comprobar qué momentos del plan llegan al jugador."
@@ -730,7 +730,7 @@
     "formato": "Vídeo",
     "idioma": "Inglés",
     "resumen": "Lee dedica el vídeo al papel del bloqueado en diseño de niveles.",
-    "cuerpo": "## Qué explica la fuente\n\nLa etapa permite revisar recorridos y escalas con geometría provisional y descubrir qué conviene cambiar antes de producir el aspecto final.\n\n## Aplicación al diseño\n\nEvalúa el bloqueado con preguntas de diseño concretas. Haz una versión mínima que permita probarlo. Anota qué se descubre al recorrerla y qué habría quedado sin comprobar sobre el papel.\n\n## Juegos mencionados\n\nSin títulos confirmados en la información consultada.",
+    "cuerpo": "## Qué explica la fuente\n\nLa etapa permite revisar recorridos y escalas con geometría provisional y descubrir qué conviene cambiar antes de producir el aspecto final.",
     "puntosClave": [
       "Usa geometría provisional para poder iterar.",
       "Evalúa el bloqueado con preguntas de diseño concretas."

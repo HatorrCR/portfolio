@@ -16,7 +16,28 @@ body { margin: 0; background: var(--papel); color: var(--tinta); font: 1rem/1.65
 .marco { width: min(1120px, calc(100% - 42px)); margin-inline: auto; }
 a { color: var(--acento); text-underline-offset: .2em; }
 .cabecera { border-top: 6px solid var(--acento); border-bottom: 1px solid var(--linea); }
-.identidad { padding-block: clamp(18px, 4vw, 36px); }
+.identidad {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-block: clamp(18px, 4vw, 36px);
+}
+.redes-cabecera { display: flex; flex-shrink: 0; gap: 8px; }
+.red-social {
+  display: grid;
+  place-items: center;
+  inline-size: 44px;
+  block-size: 44px;
+  border: 1px solid #ffffff3d;
+  border-radius: 12px;
+  color: #fff;
+  text-decoration: none;
+}
+.red-social--instagram { background: linear-gradient(145deg, #712ca2, #a72360 55%, #a84a2a); }
+.red-social--x { background: #202226; }
+.red-social:hover { filter: brightness(1.18); }
+.red-social:focus-visible { outline: 2px solid currentColor; outline-offset: -5px; }
 .marca { display: inline-flex; align-items: center; gap: clamp(10px, 2vw, 19px); color: var(--tinta); font: 700 clamp(2.35rem, 7.5vw, 5.4rem)/1 var(--titulares); letter-spacing: -.08em; text-decoration: none; }
 .marca em { color: var(--acento); font-style: normal; }
 .marca-icono { display: grid; place-items: center; inline-size: .62em; aspect-ratio: 1; flex: none; border: 1px solid var(--acento); border-radius: 3px; background: #f0e8d9; }

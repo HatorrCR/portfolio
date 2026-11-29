@@ -3418,6 +3418,7 @@ async function loadCatalog() {
     sections.append(creatorShelf);
     function placeCreatorList() {
       if (!creatorShelf.open) return;
+      creatorShelf.classList.remove('creativos-sin-espacio-lateral');
       const available = document.documentElement.clientWidth - creatorShelf.getBoundingClientRect().right;
       creatorShelf.classList.toggle('creativos-sin-espacio-lateral', available < creatorList.offsetWidth + 12);
     }

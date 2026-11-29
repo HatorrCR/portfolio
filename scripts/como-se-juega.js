@@ -32,7 +32,11 @@ const creatorCollections = [
   {key: 'mark-brown', name: 'Mark Brown', file: 'datos/mark-brown.json', general: 'mark-brown-general'},
   {key: 'josh-sawyer', name: 'Josh Sawyer', file: 'datos/josh-sawyer.json', general: 'josh-sawyer-general'},
   {key: 'raph-koster', name: 'Raph Koster', file: 'datos/raph-koster.json', general: 'raph-koster-general'},
-  {key: 'daniel-mullins', name: 'Daniel Mullins', file: 'datos/daniel-mullins.json', general: 'daniel-mullins-general'}
+  {key: 'daniel-mullins', name: 'Daniel Mullins', file: 'datos/daniel-mullins.json', general: 'daniel-mullins-general'},
+  {key: 'enrique-colinet', name: 'Enrique Colinet', file: 'datos/enrique-colinet.json', general: 'enrique-colinet-general'},
+  {key: 'jon-ingold', name: 'Jon Ingold', file: 'datos/jon-ingold.json', general: 'jon-ingold-general'},
+  {key: 'nina-freeman', name: 'Nina Freeman', file: 'datos/nina-freeman.json', general: 'nina-freeman-general'},
+  {key: 'lucas-pope', name: 'Lucas Pope', file: 'datos/lucas-pope.json', general: 'lucas-pope-general'}
 ];
 const creatorSection = !isPapers && creatorCollections.find(creator => creator.key === sectionKey);
 const creatorUrl = creator => '?seccion=' + creator.key;

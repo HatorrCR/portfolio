@@ -6,6 +6,8 @@ from pathlib import Path
 import subprocess
 from urllib.request import Request, urlopen
 
+from ficha_diaria import CATALOGS, enqueue, revision_digest, verified_catalog
+
 QUEUE = Path(".github/publicacion-social.json")
 CREATE = """
 mutation Create($input: CreatePostInput!) {
@@ -65,14 +67,18 @@ def save(queue, message, asset=None):
             raise RuntimeError(f"No se pudo guardar el estado de publicación: {push.stderr.strip()}")
         subprocess.run(["git", "fetch", "origin", "main"], check=True)
         comparison = subprocess.run(
-            ["git", "diff", "--quiet", "HEAD^", "FETCH_HEAD", "--", str(QUEUE)]
+            ["git", "diff", "--quiet", "HEAD^", "FETCH_HEAD", "--", str(QUEUE), *(str(path) for path in CATALOGS)]
         )
         if comparison.returncode != 0:
-            raise RuntimeError("La cola cambió durante la ejecución. Revisa el último intento en Buffer.")
+            raise RuntimeError("La cola o el catálogo cambiaron durante la ejecución. Revisa el último intento en Buffer.")
         subprocess.run(["git", *identity, "rebase", "--onto", "FETCH_HEAD", "HEAD^"], check=True)
 
 
 def submit(queue, job, network, channel):
+    entry = verified_catalog().get((job.get("seccion", ""), job["id"]))
+    if entry is None or job.get("huella_verificada") != revision_digest(entry):
+        print(f"Publicación bloqueada por revisión de Obsidian: {job['id']}.")
+        return
     data = job[network]
     assets = [{"image": {"url": url}} for url in data.get("imagenes", [])]
     post = {
@@ -132,15 +138,22 @@ def discover_channels():
 def main():
     queue = json.loads(QUEUE.read_text(encoding="utf-8"))
     if os.environ.get("PREPARAR_FICHA") == "true":
-        from ficha_diaria import enqueue
         enqueue(queue, save)
-    if not queue or all(
-        job["x"].get("estado") == "publicado" for job in queue
-    ):
+    verified = verified_catalog()
+    queue_to_process = []
+    for job in queue:
+        if job["x"].get("estado") == "publicado":
+            continue
+        entry = verified.get((job.get("seccion", ""), job["id"]))
+        if any(job[network].get("estado") == "enviado" for network in ("instagram", "x")) or (
+            entry is not None and job.get("huella_verificada") == revision_digest(entry)
+        ):
+            queue_to_process.append(job)
+    if not queue_to_process:
         return
     organization, instagram, x = discover_channels()
     os.environ["BUFFER_ORGANIZATION_ID"] = organization
-    for job in queue:
+    for job in queue_to_process:
         if job.get("reedicion", 1) > 1 and any(
             earlier.get("reedicion", 0) and earlier["reedicion"] < job["reedicion"]
             and earlier["x"].get("estado") != "publicado" for earlier in queue

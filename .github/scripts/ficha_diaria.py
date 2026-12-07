@@ -1,11 +1,31 @@
 from datetime import date, datetime
 from pathlib import Path
+import hashlib
 import json
 import re
 from urllib.parse import urlencode
 from zoneinfo import ZoneInfo
 
 CATALOG = Path("datos/como-se-juega.json")
+COLLECTIONS = (
+    "sakurai",
+    "steve-lee",
+    "tim-cain",
+    "mark-brown",
+    "josh-sawyer",
+    "raph-koster",
+    "daniel-mullins",
+    "enrique-colinet",
+    "jon-ingold",
+    "nina-freeman",
+    "lucas-pope",
+    "maddy-thorson",
+    "kelsey-beachum",
+    "william-chyr",
+    "bennett-foddy",
+    "arturo-monedero",
+)
+CATALOGS = [CATALOG, *(CATALOG.parent / f"{key}.json" for key in COLLECTIONS)]
 FIRST_DAY = date(2026, 11, 27)
 USED = {"bufer-de-salto", "salto-2d-guia", "dash-2d", "dash-2d-guia"}
 SITE = "https://hatorrcr.github.io/portfolio/como-se-juega.html"
@@ -32,13 +52,34 @@ def short(text, limit):
     return text[:limit - 1].rsplit(" ", 1)[0].rstrip(".,;:") + "…"
 
 
+def revision_digest(entry):
+    fields = [entry.get(key) for key in ("titulo", "resumen", "cuerpo", "tema", "formato")]
+    payload = json.dumps(fields, ensure_ascii=False, separators=(",", ":"))
+    return hashlib.sha256(payload.encode("utf-8")).hexdigest()
+
+
+def verified_catalog():
+    verified = {}
+    for path in CATALOGS:
+        section = "" if path == CATALOG else path.stem
+        for entry in json.loads(path.read_text(encoding="utf-8")):
+            revision = entry.get("revisionObsidian") or {}
+            if (
+                revision.get("revisada") is True
+                and revision.get("aprobada") is True
+                and revision.get("huella") == revision_digest(entry)
+            ):
+                verified[section, entry["id"]] = entry
+    return verified
+
+
 def choose(catalog, queue):
     used_ids = USED | {job["id"] for job in queue}
     used_titles = {job.get("titulo", "").casefold() for job in queue}
     last_used = {job.get("tema"): index for index, job in enumerate(queue)}
     eligible = [
         entry for entry in catalog
-        if re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", entry.get("id", ""))
+        if re.fullmatch(r"[a-zA-Z0-9_-]+", entry.get("id", ""))
         and entry["id"] not in used_ids
         and entry.get("titulo", "").strip()
         and entry["titulo"].strip().casefold() not in used_titles
@@ -104,18 +145,23 @@ def enqueue(queue, save, now=None):
         return
     if any(job.get("fecha") == day.isoformat() for job in queue):
         return
-    catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
+    catalog = [dict(entry, seccion_redes=section) for (section, _), entry in verified_catalog().items()]
     entry = choose(catalog, queue)
     if entry is None:
-        print("No quedan fichas inéditas en el catálogo.")
+        print("No hay fichas inéditas verificadas en Obsidian.")
         return
 
     slug = entry["id"]
     title = entry["titulo"].strip()
     summary = " ".join(entry["resumen"].split())
     topic = entry.get("tema") or "Diseño de videojuegos"
-    path = Path("social/fichas") / f"{slug}.png"
-    url = SITE + "?" + urlencode({"lectura": slug})
+    section = entry["seccion_redes"]
+    filename = f"{section}-{slug}" if section else slug
+    path = Path("social/fichas") / f"{filename}.png"
+    params = {"lectura": slug}
+    if section:
+        params["seccion"] = section
+    url = SITE + "?" + urlencode(params)
     content_format = (entry.get("formato") or "Ficha").strip() or "Ficha"
     artwork(path, title, topic, summary, content_format)
     image_url = RAW + path.as_posix()
@@ -123,6 +169,8 @@ def enqueue(queue, save, now=None):
     tweet = short(f"{title}\n\n{summary}", 220) + "\n" + url
     queue.append({
         "id": slug,
+        "seccion": section,
+        "huella_verificada": revision_digest(entry),
         "fecha": day.isoformat(),
         "titulo": title,
         "tema": topic,
